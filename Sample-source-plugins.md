@@ -4,4 +4,4 @@ I/Q samples are retrieved from a hardware device, a file or the network using pl
 
 ## SDRdaemon plugin
 
-This plugin is used to get the I/Q data from a distant instance of the [SDRdaemon utility](https://github.com/f4exb/sdrdaemon) over UDP. THe interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrdaemon/readme.md)
+This plugin is used to get the I/Q data from a distant instance of the [SDRdaemon utility](https://github.com/f4exb/sdrdaemon) over UDP. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrdaemon/readme.md)
