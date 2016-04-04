@@ -1,6 +1,6 @@
 # Sample source plugins
 
-I/Q samples are retrieved from a hardware device, a file or the network using plugins. These plugins are:
+I/Q samples to be processed in SDRangel are retrieved from a hardware device, a file or the network using plugins. The plugins documented here are:
 
 ## SDRdaemon plugin
 
