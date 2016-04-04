@@ -8,7 +8,7 @@ The plugins documented here are:
 
 ## NFM demod plugin
 
-This plugin is used to listen to a narrow band FM. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/nfmdemod/readme.md)
+This plugin is used to listen to a narrow band FM. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/demodnfm/readme.md)
 
 ## UDP source plugin
 
