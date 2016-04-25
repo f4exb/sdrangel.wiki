@@ -17,7 +17,7 @@ This plugin is used to listen to digital voice transmissions. At present it cove
   - DMR/MOTOTRBO
   - D-Star
 
-More information and user interface description can be founr [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/demoddsd/readme.md)
+More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/demoddsd/readme.md)
 
 ## UDP source plugin
 
