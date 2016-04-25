@@ -1,3 +1,3 @@
 ## Brief introduction
 
-SDRangel uses [sample source plugins](/f4exb/sdrangel/wiki/Sample-source-plugins) to collect I/Q samples from a hardware device. Then in the passband returned possibly decimated one or more channel plugins can be used to demodulate, decode or visualize some part of this spectrum.
+SDRangel uses [sample source plugins](/f4exb/sdrangel/wiki/Sample-source-plugins) to collect I/Q samples from a hardware device. Then in the passband returned possibly decimated one or more [channel plugins](/f4exb/sdrangel/wiki/Channel-source-plugins) can be used to demodulate, decode or analyze some part of this spectrum.
