@@ -22,3 +22,25 @@ More information and user interface description can be found [here](https://gith
 ## UDP source plugin
 
 This plugin can be used to send samples to a listening application over the network using UDP blocks. For example this can be used to make a connection to GNUradio using its UDP source block. Optionally the audio at 48kHz sample rate can be returned to this plugin to be incorporated in the audio mix. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/udpsrc/readme.md)
+
+# Undocumented (yet) plugins
+
+## AM demod plugin
+
+This plugin is used to listen to AM stations such as air traffic or AM broadcast
+
+## Broadcast FM demod plugin
+
+This plugin is used to listen to broadcast FM stations with possible stereo output and RDS decoding
+
+## Channel analyzer plugin
+
+This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. 
+
+## SSB demod plugin
+
+This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amateur Radio
+
+## TCP source plugin
+
+This serves more or less the same purpose as the UDP source plugin but is less well maintained. You should rather use the UDP plugin
