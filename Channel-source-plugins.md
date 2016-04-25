@@ -10,6 +10,15 @@ The plugins documented here are:
 
 This plugin is used to listen to a narrow band FM station such as PMR or Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/demodnfm/readme.md)
 
+## DSD (Digital Speech Decoder) demod plugin
+
+This plugin is used to listen to digital voice transmissions. At present it covers the following digital speech formats:
+
+  - DMR/MOTOTRBO
+  - D-Star
+
+More information and user interface description can be founr [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/demoddsd/readme.md)
+
 ## UDP source plugin
 
 This plugin can be used to send samples to a listening application over the network using UDP blocks. For example this can be used to make a connection to GNUradio using its UDP source block. Optionally the audio at 48kHz sample rate can be returned to this plugin to be incorporated in the audio mix. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/udpsrc/readme.md)
