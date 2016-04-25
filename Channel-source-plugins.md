@@ -44,3 +44,7 @@ This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amate
 ## TCP source plugin
 
 This serves more or less the same purpose as the UDP source plugin but is less well maintained. You should rather use the UDP plugin
+
+## WFM demod plugin
+
+It is just the wideband version of the NFM demod plugin. It has no de-emphasis nor possibility of stereo output. If you plan to listen to wideband broadcast FM you should rather use the Broadcast FM demod plugin.
