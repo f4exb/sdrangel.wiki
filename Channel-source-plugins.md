@@ -37,6 +37,10 @@ This plugin is used to listen to broadcast FM stations with possible stereo outp
 
 This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. 
 
+## LoRa demod plugin
+
+This plugin can be used to visualize and decode LoRa (Long Range) modulation designed by Semtech. It comes from the original source code and decoding technique has been preserved as is. It has been reported that it works in some cases but there is no formal support for it.
+
 ## SSB demod plugin
 
 This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amateur Radio
