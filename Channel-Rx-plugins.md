@@ -1,6 +1,6 @@
-# Channel source plugins
+# Channel Rx plugins
 
-By "source" this means that the plugin can be used as a source of audio (media in general) or display (i.e. analyzer). That is they live on the reception side. They work on the data received in a "channel" that is a piece of spectrum carved into the spectrum received from the input plugin.
+These plugins live on the reception (Rx) side. The plugin can be used as a source of audio (media in general) or display (i.e. analyzer). They work on the data received in a "channel" that is a piece of spectrum carved into the spectrum received from the input plugin.
 
 One nice thing about this approach is that any number of different channels can be accommodated within the reception spectrum. Of course your computer hardware will set the limit.
 
