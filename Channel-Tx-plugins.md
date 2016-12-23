@@ -18,5 +18,5 @@ This plugin is used to produce SSB (or DSB, or CW) signal often used by Amateur 
 
 ## WFM modulator plugin
 
-This plugin is used to produce a wide band FM signal (1 to 2500 kHz) with deviation up to 100kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modwfm/readme.md)
+This plugin is used to produce a wide band FM signal (1 to 250 kHz) with deviation up to 100kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modwfm/readme.md)
 
