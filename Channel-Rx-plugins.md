@@ -29,6 +29,10 @@ For the moment only the type can be detected for the following protocols:
 
 More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demoddsd/readme.md)
 
+## SSB demod plugin
+
+This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodssb/readme.md)
+
 ## UDP source plugin
 
 This plugin can be used to send samples to a listening application over the network using UDP blocks. For example this can be used to make a connection to GNUradio using its UDP source block. Optionally the audio at 48kHz sample rate can be returned to this plugin to be incorporated in the audio mix. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/udpsrc/readme.md)
@@ -46,10 +50,6 @@ This plugin has no audio output and is used to visualize and analyze signals. It
 ## LoRa demod plugin
 
 This plugin can be used to visualize and decode LoRa (Long Range) modulation designed by Semtech. It comes from the original source code and decoding technique has been preserved as is. It has been reported that it works in some cases but there is no formal support for it.
-
-## SSB demod plugin
-
-This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amateur Radio
 
 ## TCP source plugin
 
