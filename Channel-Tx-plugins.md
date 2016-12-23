@@ -12,3 +12,6 @@ This plugin is used to produce a relatively narrowband (1 to 40 kHz) AM modulate
 
 This plugin is used to produce a narrow band FM signal (1 to 40 kHZ). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modnfm/readme.md)
 
+## SSB modulator plugin
+
+This plugin is used to produce SSB (or DSB, or CW) signal often used by Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modssb/readme.md)
