@@ -6,6 +6,10 @@ One nice thing about this approach is that any number of different channels can 
 
 The plugins documented here are:
 
+## AM demod plugin
+
+This plugin is used to listen to AM stations such as air traffic or AM broadcast. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/demodam/readme.md)
+
 ## NFM demod plugin
 
 This plugin is used to listen to a narrow band FM station such as PMR or Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/demodnfm/readme.md)
@@ -30,10 +34,6 @@ More information and user interface description can be found [here](https://gith
 This plugin can be used to send samples to a listening application over the network using UDP blocks. For example this can be used to make a connection to GNUradio using its UDP source block. Optionally the audio at 48kHz sample rate can be returned to this plugin to be incorporated in the audio mix. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channel/udpsrc/readme.md)
 
 # Undocumented (yet) plugins
-
-## AM demod plugin
-
-This plugin is used to listen to AM stations such as air traffic or AM broadcast
 
 ## Broadcast FM demod plugin
 
