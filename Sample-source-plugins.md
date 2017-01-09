@@ -9,3 +9,7 @@ This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF
 ## SDRdaemon plugin
 
 This plugin is used to get the I/Q data from a distant instance of the [SDRdaemon utility](https://github.com/f4exb/sdrdaemon) over UDP. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrdaemon/readme.md)
+
+## SDRdaemon plugin
+
+Based on the same [SDRdaemon utility](https://github.com/f4exb/sdrdaemon) mentioned above this plugin fetches the I/Q data over UDP from a distant instance of the SDRdaemon utility with FEC protection. The user interface signficantly different than the plain SDRdaemon  one is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrdaemonfec/readme.md)
