@@ -6,6 +6,10 @@ SDRangel can produce I/Q samples to be sent to a hardware device or a file. The 
 
 This plugin is used to send the I/Q data to the transmitter (Tx) side of a BladeRF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/bladerfoutput/readme.md)
 
+## HackRF Output plugin
+
+This plugin is used to send the I/Q data to the transmitter (Tx) side of a HackRF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/hackrfoutput/readme.md)
+
 ## File Sink plugin
 
 This plugin is used to write the generated I/Q data to a file in .sdriq format i.e. S16LE complex samples with a header giving the center frequency (arbitrary), sample rate and starting time stamp. More information with a description of the user interface can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/filesink/readme.md)
