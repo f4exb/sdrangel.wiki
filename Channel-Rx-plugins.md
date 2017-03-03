@@ -33,9 +33,9 @@ More information and user interface description can be found [here](https://gith
 
 This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodssb/readme.md)
 
-## Channel analyzer plugin
+## Channel analyzer plugin NG
 
-This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/chanalyzerng/readme.md)
+NG stands for "New Generation" it supercedes the former Channel Analyzer plugin. This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/chanalyzerng/readme.md)
 
 ## UDP source plugin
 
@@ -47,9 +47,9 @@ This plugin can be used to send samples to a listening application over the netw
 
 This plugin is used to listen to broadcast FM stations with possible stereo output and RDS decoding
 
-## Channel analyzer plugin NG
+## Channel analyzer plugin
 
-NG stands for "New Generation" it supercedes the former Channel Analyzer plugin. This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. 
+This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. 
 
 ## LoRa demod plugin
 
