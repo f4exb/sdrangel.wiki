@@ -49,7 +49,7 @@ This plugin is used to listen to broadcast FM stations with possible stereo outp
 
 ## Channel analyzer plugin
 
-This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. 
+This plugin has been superceded by the Channel analyzer NG described above. 
 
 ## LoRa demod plugin
 
