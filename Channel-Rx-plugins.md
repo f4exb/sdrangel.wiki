@@ -12,7 +12,7 @@ This plugin is used to listen to AM stations such as air traffic or AM broadcast
 
 ## ATV demod plugin
 
-This plugin can be used to watch amateur analog television (ATV). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodatv/readme.md)
+This plugin can be used to watch amateur analog television (ATV). This is black and white and there is no sound carrier. Low refresh rates (FPS) and small number of lines are implemented to support NBTV (Narrow Band TV). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodatv/readme.md)
 
 ## NFM demod plugin
 
