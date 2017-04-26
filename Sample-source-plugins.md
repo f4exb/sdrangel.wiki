@@ -10,6 +10,10 @@ This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF
 
 This plugin is used to get the I/Q data from a HackRF device in Rx mode. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/hackrfinput/readme.md)
 
+## LimeSDR Input plugin
+
+This plugin is used to get the I/Q data from a LimeSDR device in Rx mode. Both Rx channels can run concurrently in the same instance of SDRangel. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/limesdrinput/readme.md)
+
 ## RTL-SDR plugin
 
 This plugin is used to get the I/Q data from a RTL-SDR device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/rtlsdr/readme.md)
