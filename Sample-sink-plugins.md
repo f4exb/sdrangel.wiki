@@ -10,6 +10,10 @@ This plugin is used to send the I/Q data to the transmitter (Tx) side of a Blade
 
 This plugin is used to send the I/Q data to the transmitter (Tx) side of a HackRF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/hackrfoutput/readme.md)
 
+## LimeSDR Output plugin
+
+This plugin is used to send the I/Q data to the transmitter (Tx) side of a LimeSDR device. Both Tx channels can run concurrently in the same SDRangel instance. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/limesdroutput/readme.md)
+
 ## File Sink plugin
 
 This plugin is used to write the generated I/Q data to a file in .sdriq format i.e. S16LE complex samples with a header giving the center frequency (arbitrary), sample rate and starting time stamp. More information with a description of the user interface can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/filesink/readme.md)
