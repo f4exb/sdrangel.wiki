@@ -45,7 +45,7 @@ NG stands for "New Generation" it supercedes the former Channel Analyzer plugin.
 
 This plugin can be used to send samples to a listening application over the network using UDP blocks. For example this can be used to make a connection to GNUradio using its UDP source block. Optionally the audio at 48kHz sample rate can be returned to this plugin to be incorporated in the audio mix. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/udpsrc/readme.md)
 
-For an example of usage with `multimon-ng` to decode APRS look at issue #25.
+For an example of usage with `multimon-ng` to decode APRS look at https://github.com/f4exb/sdrangel/issues/25
 
 ## WFM demod plugin
 
