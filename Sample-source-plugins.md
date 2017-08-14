@@ -2,6 +2,10 @@
 
 I/Q samples to be processed in SDRangel are retrieved from a hardware device, a file or the network using plugins. The plugins documented here are:
 
+## Airspy Input plugin
+
+This plugin is used to get the I/Q data from an Airspy or Airspy Mini device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/airspy/readme.md)
+
 ## BladeRF Input plugin
 
 This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerfinput/readme.md)
@@ -32,7 +36,6 @@ This plugin is used to get the I/Q data from a SDRplay RSP1 device. Please note 
 
 ## Undocumented yet plugins
 
-  - Airspy
   - FCDPro
   - FCDPRo+
   - File Source
