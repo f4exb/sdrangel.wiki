@@ -20,7 +20,7 @@ This plugin is used to get the I/Q data from a RTL-SDR device. The user interfac
 
 ## SDRdaemon source plugin
 
-This plugin is used to get the I/Q data from a distant instance of the [SDRdaemon utility](https://github.com/f4exb/sdrdaemon) over UDP with FEC protection. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrdaemonsource/readme.md)
+This plugin is used to get the I/Q data from a distant instance of the [SDRdaemon utility](https://github.com/f4exb/sdrdaemon) over UDP with FEC protection. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrdaemonsource/readme.md). Please note that this works in Linux only.
 
 ## SDRplay RSP1
 
