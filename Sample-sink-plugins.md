@@ -20,4 +20,4 @@ This plugin is used to write the generated I/Q data to a file in .sdriq format i
 
 ## SDRdaemon sink plugin
 
-This plugin is used to send the generated I/Q data to a distant instance of the [SDRdaemon utility](https://github.com/f4exb/sdrdaemon) over UDP with FEC protection. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/sdrdaemonsink/readme.md)
+This plugin is used to send the generated I/Q data to a distant instance of the [SDRdaemon utility](https://github.com/f4exb/sdrdaemon) over UDP with FEC protection. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/sdrdaemonsink/readme.md). Please note that this works in Linux only.
