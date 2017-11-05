@@ -6,4 +6,4 @@ Conversely SDRangel uses [sample sink plugins](/f4exb/sdrangel/wiki/Sample-sink-
 
 Some pictures and videos can be found [here](/f4exb/sdrangel/wiki/SDRangel)
 
-The Main Window interface is described [here](https://github.com/f4exb/sdrangel/blob/master/sdrbase/readme.md)
+The Main Window interface is described [here](https://github.com/f4exb/sdrangel/blob/master/sdrgui/readme.md)
