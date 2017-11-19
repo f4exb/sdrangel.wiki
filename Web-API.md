@@ -1,0 +1,1 @@
+The web API is experimental. API documentation is at https://github.com/f4exb/sdrangel/blob/master/swagger/sdrangel/code/html2/index.html
