@@ -1,7 +1,7 @@
 As of now (since v3.9.0) this is an experimental proof of concept. It should be fully functonal but with limited support:
 
 Sampling devices:
-* HakRF (Rx/Tx)
+* HackRF (Rx/Tx)
 * LimeSDR (Rx/Tx)
 * RTLSDR
 
