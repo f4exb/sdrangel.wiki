@@ -14,6 +14,10 @@ This plugin is used to get the I/Q data from a HackRF device in Rx mode. The use
 
 This plugin is used to get the I/Q data from a LimeSDR device in Rx mode. Both Rx channels can run concurrently in the same instance of SDRangel. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/limesdrinput/readme.md)
 
+## Perseus plugin
+
+This plugin is used to get the I/Q data from a Perseus device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/perseus/readme.md). Because this devices communicates using 24 bit I/Q samples it is only present if the RX_SAMPLE_24BIT cmake option is set. Linux packages are build this way and therefore have this plugin present.
+
 ## PlutoSDR Input plugin
 
 This plugin is used to get the I/Q data from a PlutoSDR device in Rx mode. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/plutosdrinput/readme.md)
