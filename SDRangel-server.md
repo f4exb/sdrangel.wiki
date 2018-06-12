@@ -9,8 +9,12 @@ The most graphical plugins: Channel analyzer and ATV related demods are not part
 
 It is implemented as a new binary `sdrangelsrv` that is similar to `sdrangel` but does not fire up a GUI. This server mode binary has therefore no dependency on Qt Widgets nor OpenGL. Since it has no GUI its control is left entirely up to the web REST API interface. It also uses a different set of plugins with their GUI parts removed. These are placed in the `lib/pluginssrv` directory.
 
-It can serve two main purposes:
-* running headless on systems with lower CPU power than a laptop or desktop computer like the Raspberry Pi3. Thanks to the web API it can be remotely controlled also and thus can be at the heart of a complex multi mode transponder or repeater infrastructure.
-* the web REST API can be used in a client-server configuration with the client implementing a custom and possibly simplified GUI. In this configuration the standard GUI becomes useless and can be removed to save CPU.
+The main motivations are:
+
+* be able to run SDRangel on hardware with less CPU/GPU requirements in particular without OpenGL suport.
+* be used in sophisticated remote transponders or repeaters in a headless server configuration.
+* possibility to use Docker technology to host SDRangel server instances in a distributed environment.
+* using SDRdaemon for the RF device interface even more distributed architectures can be supported to share workload in a cluster.
+* open to third party development for custom GUI implementation thanks to the RET API.
 
 This is distributed only in Linux packages.
