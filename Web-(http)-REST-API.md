@@ -4,4 +4,6 @@ The documentation is available online when either the `sdrangel` or `sdrangelsrv
 
 The documentation home page has links to two flavors of documentation:
 * A plain HTML (HTML2) based documentation that has some client coding snippets examples for various languages
-* A Swagger UI instance that can directly interact with the API so that you can try it online with the live application
+* A [Swagger UI](https://swagger.io/tools/swagger-ui/) instance that can directly interact with the API so that you can try it online with the live application
+
+This API is based on version 2 of the [Open API](https://swagger.io/solutions/getting-started-with-oas/) specification.
