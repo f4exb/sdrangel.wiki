@@ -1,3 +1,7 @@
-The web API is experimental. API documentation is at http://htmlpreview.github.io/?https://github.com/f4exb/sdrangel/blob/master/swagger/sdrangel/code/html2/index.html
+Since version 4 (v4.0.0) the Web (http) REST API is fully implemented and allows complete interaction with the SDRangel application. Only a few plugins (same as for the server instance) are not supported. 
 
-Alternatively if you fire up `sdrangel` or `sdrangelsrv` you can get this documentation at http://127.0.0.1:8091
+The documentation is available online when either the `sdrangel` or `sdrangelsrv` programs are fired up. You can control the network interface being listened to and the port with the appropriate option (see `-h` for help). With the default values it will be available at http://127.0.0.1:8091
+
+The documentation home page has links to two flavors of documentation:
+* A plain HTML (HTML2) based documentation that has some client coding snippets examples for various languages
+* A Swagger UI instance that can directly interact with the API so that you can try it online with the live application
