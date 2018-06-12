@@ -7,3 +7,5 @@ The documentation home page has links to two flavors of documentation:
 * A [Swagger UI](https://swagger.io/tools/swagger-ui/) instance that can directly interact with the API so that you can try it online with the live application
 
 This API is based on version 2 of the [Open API](https://swagger.io/solutions/getting-started-with-oas/) specification.
+
+The Swagger source code of the API and a few examples of clients written in Python are available in this section of the repository: https://github.com/f4exb/sdrangel/tree/master/swagger/sdrangel
