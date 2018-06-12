@@ -1,6 +1,6 @@
 Since version 4 (v4.0.0) the Web (http) REST API is fully implemented and allows complete interaction with the SDRangel application. Only a few plugins (same as for the server instance) are not supported. 
 
-The documentation is available online when either the `sdrangel` or `sdrangelsrv` programs are fired up. You can control the network interface being listened to and the port with the appropriate option (see `-h` for help). With the default values it will be available at http://127.0.0.1:8091
+The documentation is available online when either the `sdrangel` or `sdrangelsrv` programs are fired up. You can control the network interface being listened to and the port with the appropriate options (see `-h` for help). With the default values it will be available at http://127.0.0.1:8091
 
 The documentation home page has links to two flavors of documentation:
 * A plain HTML (HTML2) based documentation that has some client coding snippets examples for various languages
