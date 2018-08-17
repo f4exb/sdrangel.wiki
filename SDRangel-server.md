@@ -11,10 +11,10 @@ It is implemented as a new binary `sdrangelsrv` that is similar to `sdrangel` bu
 
 The main motivations are:
 
-* be able to run SDRangel on hardware with less CPU/GPU requirements in particular without OpenGL suport.
+* open to third party development for custom GUI implementation thanks to the REST API.
+* be able to run SDRangel on hardware without graphics (server).
 * be used in sophisticated remote transponders or repeaters in a headless server configuration.
 * possibility to use Docker technology to host SDRangel server instances in a distributed environment.
 * using SDRdaemon for the RF device interface even more distributed architectures can be supported to share workload in a cluster.
-* open to third party development for custom GUI implementation thanks to the RET API.
 
 This is distributed only in Linux packages.
