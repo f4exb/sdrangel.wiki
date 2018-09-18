@@ -165,4 +165,4 @@ loglevel = debug
 
 # Running 
 
-You can access supervisor interface at http:\\192.168.1.38:9001
+You can access supervisor interface at `http:\\192.168.1.38:9001`
