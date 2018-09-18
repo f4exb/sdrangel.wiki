@@ -114,3 +114,49 @@ supervisor.rpcinterface_factory = supervisor.rpcinterface:make_main_rpcinterface
 [include]
 files = /etc/supervisor/conf.d/sdrangelsrv.conf
 </pre>
+
+# Config file to run sdrangel 
+
+Assumes SDRangel is compiled from source and installed in /opt/install/sdrangel
+
+`mkdir ~/log`
+
+Create `/etc/supervisor/conf.d/sdrangelsrv.conf` with this content:
+
+/!\ Pay attention to environment. You need all variables for pulseaudio dependency.
+Adjust -a, HOSTNAME, USER, HOME, LOGNAME, PATH according to your network interface address, user and host
+
+<pre>
+[program:sdrangelsrv]
+command = /opt/install/sdrangel/bin/sdrangelsrv -a 192.168.1.38
+process_name = sdrangelsrv
+user = f4exb
+stopsignal = INT
+autostart = false
+autorestart = false
+environment =
+    HOSTTYPE=aarch64,
+    HOSTNAME=rpi3p01,
+    AUDIODRIVER=pulseaudio,
+    ALSA_CONFIG_PATH="/etc/alsa-pulse.conf",
+    MACHTYPE="aarch64-suse-linux",
+    QEMU_AUDIO_DRV=pa,
+    USER=f4exb,
+    HOME="/home/f4exb",
+    OSTYPE=linux,
+    XDG_DATA_DIRS="/usr/share",
+    SHELL="/bin/bash",
+    PYTHONSTARTUP="/etc/pythonstart",
+    LOGNAME=f4exb,
+    DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/1000/bus",
+    XDG_RUNTIME_DIR="/run/user/1000",
+    XDG_CONFIG_DIRS="/etc/xdg",
+    PATH="/home/f4exb/bin:/usr/local/bin:/usr/bin:/bin",
+    SDL_AUDIODRIVER=pulse,
+    CPU=aarch64
+redirect_stderr = true
+stdout_logfile = /home/f4exb/log/sdrangelsrv.log
+stdout_logfile_maxbytes = 10MB
+stdout_logfile_backups = 3
+loglevel = debug
+</pre>
