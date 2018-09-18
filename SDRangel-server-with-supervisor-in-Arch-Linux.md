@@ -2,6 +2,8 @@
 
 Assumes user is `f4exb`, server address is `192.168.1.50` and SDRangel is installed in `/opt/install/sdrangel`
 
+This was tested on Raspberry Pi 3B Arch Linux ARM aarch64
+
 <pre>
 sudo pacman -Sy supervisor
 cd /etc
