@@ -162,3 +162,7 @@ stdout_logfile_maxbytes = 10MB
 stdout_logfile_backups = 3
 loglevel = debug
 </pre>
+
+# Running 
+
+You can access supervisor interface at http:\\192.168.1.38:9001
