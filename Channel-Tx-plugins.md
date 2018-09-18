@@ -26,10 +26,12 @@ This plugin is used to produce a wide band FM signal (1 to 250 kHz) with deviati
 
 ## Daemon source plugin
 
-This plugin receives I/Q samples from UDP and copies them to the baseband to be transmitted by the sink output device. It can use the FEC protection sent in the stream to restore lost data blocks. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channeltx/daemonsource/readme.md)
+This plugin receives I/Q samples from UDP and copies them to the baseband to be transmitted by the sink output device. It can use the FEC protection sent in the stream to restore lost data blocks. It can use a half-band interpolator (thus in powers of two) to interpolate the stream so that it matches the baseband rate. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channeltx/daemonsource/readme.md)
 
 The code of this plugin has been migrated from the former SDRdaemon project.
 
 ## UDP source plugin
 
 This plugin can be used to receive samples from an application over the network using UDP blocks. For example this can be used to make a connection from GNUradio using its UDP sink block. It can also be used with a UDP source block in a transponder configuration within SDRangel. Also some of the Rx plugins provide an optional UDP output with their audio that can be used for a similar purpose. Note that only the UDP source provides I/Q samples and is therefore suitable for a linear transponder. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/udpsink/readme.md)
+
+This is different from the Daemon sink which purpose is to send the full baseband with no further filtering and no interpolation other than powers of two.
