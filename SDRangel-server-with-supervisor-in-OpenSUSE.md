@@ -1,5 +1,5 @@
 Supervisor is a Python package that makes it very easy to manage processes using a simple web interface
-This was tested on a Raspberry Pi 3B under OpenSUSE LEAP 15.0
+This was tested on a Raspberry Pi 3B under OpenSUSE LEAP 15.0 64 bit ARM
 
 Assumes user is `f4exb` and server IP address is `192.168.1.38`. Change it to your own.
 
