@@ -16,7 +16,7 @@ The main motivations are:
 * be able to run SDRangel on hardware without graphics (server).
 * be used in sophisticated remote transponders or repeaters in a headless server configuration.
 * possibility to use Docker technology to host SDRangel server instances in a distributed environment.
-* using SDRangel with a Daemon channel for the RF device interface even more distributed architectures can be supported to share workload in a cluster.
+* using another instance of SDRangel with a Daemon channel for the RF device interface even more distributed architectures can be supported to share workload in a cluster.
 
 This is distributed only in Linux packages.
 
