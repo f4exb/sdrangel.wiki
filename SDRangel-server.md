@@ -85,3 +85,20 @@ case $1 in
         ;;
 esac
 </pre>
+
+give it execution permission:
+<pre>
+sudo chmod +x /etc/init.d/supervisord
+</pre>
+
+Setup the service
+<pre>
+sudo mkdir /var/log/supervisor
+sudo systemctl enable supervisord
+</pre>
+
+### Configuration:
+
+`sudo mkdir -p /etc/supervisor/conf.d`
+
+Create `/etc/supervisor/supervisord.conf` with this content:
