@@ -119,14 +119,14 @@ files = /etc/supervisor/conf.d/sdrangelsrv.conf
 
 # Config file to run sdrangel 
 
-Assumes SDRangel is compiled from source and installed in /opt/install/sdrangel
+Assumes SDRangel is compiled from source and installed in `/opt/install/sdrangel`
 
 `mkdir ~/log`
 
 Create `/etc/supervisor/conf.d/sdrangelsrv.conf` with this content:
 
 /!\ Pay attention to environment. You need all variables for pulseaudio dependency.
-Adjust -a, HOSTNAME, USER, HOME, LOGNAME, PATH according to your network interface address, user and host
+Adjust `-a, HOSTNAME, USER, HOME, LOGNAME, PATH` according to your network interface address, user and host
 
 <pre>
 [program:sdrangelsrv]
