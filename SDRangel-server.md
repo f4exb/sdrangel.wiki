@@ -35,11 +35,11 @@ sudo zypper in python2-pip
 sudo pip install supervisor
 </pre>
 
-This creates /usr/bin/supervisorctl and /usr/bin/supervisord and is only the bare minimum.
+This creates `/usr/bin/supervisorctl` and `/usr/bin/supervisord` and is only the bare minimum.
 
 ### Create the service
 
-Create /etc/init.d/supervisord with this content:
+Create `/etc/init.d/supervisord` with this content:
 
 <pre>
 #!/bin/sh
@@ -102,3 +102,42 @@ sudo systemctl enable supervisord
 `sudo mkdir -p /etc/supervisor/conf.d`
 
 Create `/etc/supervisor/supervisord.conf` with this content:
+<pre>
+; supervisor config file
+
+[unix_http_server]
+file=/var/run/supervisor.sock   ; (the path to the socket file)
+chmod=0700                       ; sockef file mode (default 0700)
+
+[supervisord]
+user=root
+logfile=/var/log/supervisor/supervisord.log ; (main log file;default $CWD/supervisord.log)
+pidfile=/var/run/supervisord.pid ; (supervisord pidfile;default supervisord.pid)
+childlogdir=/var/log/supervisor            ; ('AUTO' child log dir, default $TEMP)
+logfile_maxbytes = 10MB
+logfile_backups = 3
+loglevel = info
+
+[inet_http_server]
+port = *:9001
+;username = admin
+;password = admin
+
+[supervisorctl]
+serverurl=unix:///var/run/supervisor.sock ; use a unix:// URL  for a unix socket
+
+; the below section must remain in the config file for RPC
+; (supervisorctl/web interface) to work, additional interfaces may be
+; added by defining them in separate rpcinterface: sections
+[rpcinterface:supervisor]
+supervisor.rpcinterface_factory = supervisor.rpcinterface:make_main_rpcinterface
+
+; The [include] section can just contain the "files" setting.  This
+; setting can list multiple files (separated by whitespace or
+; newlines).  It can also contain wildcards.  The filenames are
+; interpreted as relative to this file.  Included files *cannot*
+; include files themselves.
+
+[include]
+files = /etc/supervisor/conf.d/sdrangelsrv.conf
+</pre>
