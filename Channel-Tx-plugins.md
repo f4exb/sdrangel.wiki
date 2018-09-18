@@ -26,7 +26,9 @@ This plugin is used to produce a wide band FM signal (1 to 250 kHz) with deviati
 
 ## Daemon source plugin
 
-This plugin receives I/Q samples from UDP and copies them to the baseband to be transmitted by the sink output device. It can use the FEC protection sent in the stream to restore lost data blocks.
+This plugin receives I/Q samples from UDP and copies them to the baseband to be transmitted by the sink output device. It can use the FEC protection sent in the stream to restore lost data blocks. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channeltx/daemonsource/readme.md)
+
+The code of this plugin has been migrated from the former SDRdaemon project.
 
 ## UDP source plugin
 
