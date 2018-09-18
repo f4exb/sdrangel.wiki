@@ -1,3 +1,4 @@
+# Introduction
 Starting with version 4 (v4.0.0) it is a fully implemented feature with support of nearly all plugins:
 
 * Channel Rx: AM, BFM, DSD, NFM, SSB, WFM demodulators and UDP source.
@@ -18,3 +19,69 @@ The main motivations are:
 * using SDRdaemon for the RF device interface even more distributed architectures can be supported to share workload in a cluster.
 
 This is distributed only in Linux packages.
+
+# Controlling the process with supervisor
+
+Supervisor is a Python package that makes it very easy to manage processes using a simple web interface
+
+## In OpenSUSE
+
+This was tested on a Raspberry Pi 3B under OpenSUSE LEAP 15.0
+
+### Install supervisor
+
+<pre>
+sudo zypper in python2-pip
+sudo pip install supervisor
+</pre>
+
+This creates /usr/bin/supervisorctl and /usr/bin/supervisord and is only the bare minimum.
+
+### Create the service
+
+Create /etc/init.d/supervisord with this content:
+
+<pre>
+#!/bin/sh
+### BEGIN INIT INFO
+# Provides:        supervisord
+# Required-Start:  $network $syslog
+# Required-Stop:   $network $syslog
+# Default-Start:   2 3 4 5
+# Default-Stop:    0 1 6
+# Short-Description: Supervisor daemon
+### END INIT INFO
+# Do 'sudo systemctl daemon-reload' to implement and after each change to this file
+
+. /lib/lsb/init-functions
+DAEMON=/usr/bin/supervisord
+PIDFILE=/var/run/supervisord.pid
+CONF_FILE=/etc/supervisor/supervisord.conf
+test -x $DAEMON || exit 5
+test -f ${CONF_FILE} || exit 5
+
+case $1 in
+    start)
+        echo -n "Starting supervisor service" "supervisord"
+        /sbin/startproc $DAEMON -n -c ${CONF_FILE}
+        rc_status -v
+        ;;
+    stop)
+        echo -n "Stopping supervisor service" "supervisord"
+        /sbin/killproc -TERM $DAEMON
+        rc_status -v
+        ;;
+    restart|force-reload)
+        $0 stop && sleep 2 && $0 start
+        rc_status
+        ;;
+    status)
+        /sbin/checkproc $DAEMON
+        rc_status -v
+        ;;
+    *)
+        echo "Usage: $0 {start|stop|restart|force-reload|status}"
+        exit2
+        ;;
+esac
+</pre>
