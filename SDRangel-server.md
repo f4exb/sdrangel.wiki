@@ -26,4 +26,6 @@ Supervisor is a Python package that makes it very easy to manage processes using
 
 * [OpenSUSE](https://github.com/f4exb/sdrangel/wiki/SDRangel-server-with-supervisor-in-OpenSUSE)
 * [Arch Linux](https://github.com/f4exb/sdrangel/wiki/SDRangel-server-with-supervisor-in-Arch-Linux)
+* [Raspbian](https://github.com/f4exb/sdrangel/wiki/SDRangel-server-with-supervisor-in-Raspbian)
+* [Ubuntu](https://github.com/f4exb/sdrangel/wiki/SDRangel-server-with-supervisor-in-Ubuntu)
 
