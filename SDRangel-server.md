@@ -24,6 +24,7 @@ This is distributed only in Linux packages.
 
 Most users will want to run the server variant on ARM based SBCs like the Raspberry Pi. It is recommended to use armv8 class devices with 4 A53 cores or better clocked at 1.2 GHz or more. It is recommended to use a armv8 (aka aarch64) O/S. It has been successfully tested on the following devices:
   - Raspberry Pi 3B with [Arch Linux](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3) or [OpenSUSE Leap 15.0 JeOS](https://en.opensuse.org/HCL:Raspberry_Pi3). Note that with the 3B+ issues with USB and Ethernet combination were encountered therefore 3B+ is not recommended.
+  - Rock64 with [Arch Linux](https://archlinuxarm.org/platforms/armv8/rockchip/rock64)
   - Pine A64 with [Arch Linux](https://archlinuxarm.org/platforms/armv8/allwinner/pine64)
   - RockPro64 with the provided [Ubuntu 18.04 minimalist](http://wiki.pine64.org/index.php/ROCKPro64_Software_Release)
 
