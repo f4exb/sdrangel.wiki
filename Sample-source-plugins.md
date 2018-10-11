@@ -42,9 +42,12 @@ This plugin is used to get the I/Q data from a SDRplay RSP1 device. Please note 
 
 This plugin does not connect to any device. Instead it generates samples on its own for various testing purposes in the rest of the application. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/testsource/readme.md)
 
+## File source plugin
+
+This plugin does not connect to any device either. It takes the sample stream from a record file previously recorded with the record button on the other plugins or the File sink plugin. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/filesource/readme.md)
+
 ## Undocumented yet plugins
 
   - Airspy
   - FCDPro
   - FCDPRo+
-  - File Source
