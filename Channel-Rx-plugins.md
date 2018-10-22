@@ -39,7 +39,9 @@ This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amate
 
 ## Channel analyzer plugin NG
 
-NG stands for "New Generation" it supercedes the former Channel Analyzer plugin. This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/chanalyzerng/readme.md)
+This plugin has no audio output and is used to visualize and analyze signals. It has a spectrum and scope combined display the spectrum and the scope sharing the same trigger which helps in visualizing the spectrum of pulsed signals. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/chanalyzer/readme.md)
+
+Note that the old Channel Analyzer plugin was decommissioned in favor of the "New Generation" NG suffixed plugin that was renamed simply "Channel Analyzer"
 
 ## Daemon sink plugin
 
