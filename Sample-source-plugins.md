@@ -6,9 +6,13 @@ I/Q samples to be processed in SDRangel are retrieved from a hardware device, a 
 
 This plugin is used to get the I/Q data from an AirspyHF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/airspyhf/readme.md)
 
-## BladeRF Input plugin
+## BladeRF classic Input plugin
 
-This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerfinput/readme.md)
+This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF classic (v.1 or first generation) device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerf1input/readme.md)
+
+## BladeRF 2.0 micro Input plugin
+
+This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF 2.0 micro (second generation) device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerf2input/readme.md)
 
 ## HackRF Input plugin
 
