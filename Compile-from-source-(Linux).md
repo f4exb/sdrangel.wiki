@@ -2,23 +2,31 @@
 
 Work in progress...
 
-The procedure descibed here applies to the Linux system and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. You may change these locations at your will like using your home directory for the sources but it is strongly advised not to use the system directories for installation (<code>/usr, /usr/local</code>).
+The procedure descibed here applies to the Linux system and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
+
+<pre><code>sudo mkdir /opt/build
+sudo chmod user:users /opt/build
+sudo mkdir /opt/install
+sudo chmod user:users /opt/install
+</code></pre>
+
+You may change these locations at your will like using your home directory for the sources but it is strongly advised not to use the system directories for installation (<code>/usr, /usr/local</code>) and thus never have to do <code>sudo make install</code>. This is a bad idea as a principle for application software.
 
 As a general prerequisite you should have the following packages installed:
 
 Debian systems (Debian, Ubuntu, Raspbian, Armbian):
 
-<pre><code>sudo apt-get install git cmake g++ pkg-config autoconf automake libtool libfftw3-dev libusb-1.0-0-dev libusb-dev qt5-default qtbase5-dev qtchooser libqt5multimedia5-plugins qtmultimedia5-dev qttools5-dev qttools5-dev-tools libqt5opengl5-dev qtbase5-dev libboost-all-dev libasound2-dev pulseaudio libopencv-dev libsqlite3-dev libxml2-dev bison flex ffmpeg libavcodec-dev libavformat-dev</code></pre>
+<pre><code>sudo apt-get install git cmake g++ pkg-config autoconf automake libtool libfftw3-dev libusb-1.0-0-dev libusb-dev qt5-default qtbase5-dev qtchooser libqt5multimedia5-plugins qtmultimedia5-dev qttools5-dev qttools5-dev-tools libqt5opengl5-dev qtbase5-dev libboost-all-dev libasound2-dev pulseaudio libopencv-dev libsqlite3-dev libxml2-dev bison flex ffmpeg libavcodec-dev libavformat-dev doxygen</code></pre>
 
 In addition for Raspbian: <code>sudo apt-get install freeglut3-dev</code>
 
 OpenSUSE:
 
-<pre><code>sudo zypper install git cmake fftw3-devel gcc-c++ autoconf automake libtool libusb-1_0-devel libqt5-qtbase-devel libQt5OpenGL-devel libqt5-qtmultimedia-devel libqt5-qttools-devel libQt5Network-devel libQt5Widgets-devel boost-devel alsa-devel pulseaudio opencv-devel bison flex</code></pre>
+<pre><code>sudo zypper install git cmake fftw3-devel gcc-c++ autoconf automake libtool libusb-1_0-devel libqt5-qtbase-devel libQt5OpenGL-devel libqt5-qtmultimedia-devel libqt5-qttools-devel libQt5Network-devel libQt5Widgets-devel boost-devel alsa-devel pulseaudio opencv-devel bison flex doxygen</code></pre>
 
 Arch:
 
-<pre><code>sudo pacman -S git cmake gcc pkgconf autoconf automake libtool fftw libusb qt5-base qt5-multimedia qt5-tools boost boost-libs alsa-lib pulseaudio bison flex</code></pre>
+<pre><code>sudo pacman -S git cmake gcc pkgconf autoconf automake libtool fftw libusb qt5-base qt5-multimedia qt5-tools boost boost-libs alsa-lib pulseaudio bison flex doxygen</code></pre>
 
 <h2>Non-hardware dependencies</h2>
 
@@ -76,7 +84,8 @@ make -j4 install
 
 <h3>SDRplay RSP1</h3>
 
-<pre><code>git clone https://github.com/f4exb/libmirisdr-4.git
+<pre><code>cd /opt/build
+git clone https://github.com/f4exb/libmirisdr-4.git
 cd libmirisdr-4
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libmirisdr ..
@@ -85,7 +94,8 @@ make -j4 install
 
 <h2>RTL-SDR</h2>
 
-<pre><code>git clone https://github.com/librtlsdr/librtlsdr.git
+<pre><code>cd /opt/build
+git clone https://github.com/librtlsdr/librtlsdr.git
 cd librtlsdr
 mkdir build; cd build
 cmake -Wno-dev -DDETACH_KERNEL_DRIVER=ON -DCMAKE_INSTALL_PREFIX=/opt/install/librtlsdr ..
@@ -94,7 +104,8 @@ make -j4 install
 
 <h3>Pluto SDR</h3>
 
-<pre><code>git clone https://github.com/analogdevicesinc/libiio.git
+<pre><code>cd /opt/build
+git clone https://github.com/analogdevicesinc/libiio.git
 cd libiio
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OFF ..
@@ -103,7 +114,8 @@ make -j4 install
 
 <h3>BladeRF all versions</h3>
 
-<pre><code>git clone https://github.com/Nuand/bladeRF.git
+<pre><code>cd /opt/build
+git clone https://github.com/Nuand/bladeRF.git
 cd bladeRF/host
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libbladeRF -DINSTALL_UDEV_RULES=OFF ..
@@ -111,7 +123,9 @@ make -j4 install
 </code></pre>
 
 <h3>HackRF</h3>
-<pre><code>git clone https://github.com/mossmann/hackrf.git
+
+<pre><code>cd /opt/build
+git clone https://github.com/mossmann/hackrf.git
 cd hackrf/host
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libhackrf -DINSTALL_UDEV_RULES=OFF ..
@@ -120,7 +134,8 @@ make -j4 install
 
 <h3>LimeSDR</h3>
 
-<pre><code>git clone https://github.com/myriadrf/LimeSuite.git
+<pre><code>cd /opt/build
+git clone https://github.com/myriadrf/LimeSuite.git
 cd LimeSuite
 mkdir builddir; cd builddir
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite ..
@@ -129,7 +144,8 @@ make -j4 install
 
 <h3>AirspyHF</h3>
 
-<pre><code>git clone https://github.com/f4exb/airspyhf.git
+<pre><code>cd /opt/build
+git clone https://github.com/f4exb/airspyhf.git
 cd airspyhf
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspyhf ..
@@ -138,7 +154,8 @@ make -j4 install
 
 <h3>Perseus</h3>
 
-<pre><code>git clone https://github.com/f4exb/libperseus-sdr.git
+<pre><code>cd /opt/build
+git clone https://github.com/f4exb/libperseus-sdr.git
 cd libperseus-sdr
 git checkout fixes
 mkdir build; cd build
@@ -147,10 +164,61 @@ make
 make install
 </code></pre>
 
-# Soapy SDR:
-git clone /shared/softs/SoapySDR.git
+<h3>Soapy SDR</h3>
+
+SoapySDR is a bit special since it is an interface with the libraries that interface the hardware so there is a kind of double indirection. We will detail an installation that is done completely outside the standard paths as it has been done done until now. Thus we will refrain from the easy but risky <code>sudo make install</code>.
+
+First let's compile the main SoapySDR stuff:
+
+<pre><code>cd /opt/build
+git clone https://github.com/pothosware/SoapySDR.git
 cd SoapySDR
 mkdir build; cd build
-sudo pacman -S doxygen # optional
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR ..
 make -j4 install
+</code></pre>
+
+So far so good but we will need the support libraries that are the pieces (plugins) that make the link between SoapySDR and the libraries that drive the hardware. They have to be compiled one by one separately as you need them. Let's take a simple example for RTL-SDR assuming that librtlsdr has been compiled and installed as described earlier in <code>/opt/install/librtlsdr</code>:
+
+<pre><code>cd /opt/build
+git clone https://github.com/pothosware/SoapyRTLSDR.git
+cd SoapyRTLSDR
+mkdir build; cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR  -DRTLSDR_INCLUDE_DIR=/opt/install/librtlsdr/include -DRTLSDR_LIBRARY=/opt/install/librtlsdr/lib/librtlsdr.so -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
+make -j4 install
+</pre></code>
+
+The support libraries are installed in <code>/opt/install/SoapySDR/lib/SoapySDR/modules0.7</code> (for the 0.7 version). 
+
+<h4>SDRplay case</h4>
+
+SDRplay interface libraries are not provided in source form. You have to download them from https://www.sdrplay.com/downloads/:
+
+  - Click on the Linux x86 tab
+  - Select API/HW DRIVER and follow instructions to download
+
+This will download a run file: <code>SDRplay_RSP_API-Linux-2.13.1.run</code>. You have to make it executable and run it as sudo. This will create files in /usr/local/lib: libmirsdrapi-rsp.so  libmirsdrapi-rsp.so.2  libmirsdrapi-rsp.so.2.13 and put the include file in /usr/local/include/
+
+But remember that we don't like to have this stuff in the /usr structure so let's move it to /opt/install and create a structure like this:
+
+<pre><code>/opt/install/libsdrplay
+├── include
+│   └── mirsdrapi-rsp.h
+└── lib
+    ├── libmirsdrapi-rsp.so -> libmirsdrapi-rsp.so.2
+    ├── libmirsdrapi-rsp.so.2 -> libmirsdrapi-rsp.so.2.13
+    └── libmirsdrapi-rsp.so.2.13
+</code></pre> 
+
+Then clone, build and install the support library like this:
+
+<pre><code>git clone https://github.com/pothosware/SoapySDRPlay.git or
+git clone /shared/softs/SoapySDRPlay
+cd SoapySDRPlay
+mkdir build; cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DLIBSDRPLAY_INCLUDE_DIRS=/opt/install/libsdrplay/include -DLIBSDRPLAY_LIBRARIES=/opt/install/libsdrplay/lib/libmirsdrapi-rsp.so -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
+make -j4 install
+</code></pre>
+
+Before starting any program that uses it (thus SDRangel) you will have to add <code>/opt/install/libsdrplay/lib</code> to the <code>LD_LIBRARY_PATH</code> system variable with <code>export LD_LIBRARY_PATH=/opt/install/libsdrplay/lib:$LD_LIBARY_PATH</code>
+
