@@ -94,7 +94,7 @@ make -j4 install
 
 <h3>Pluto SDR</h3>
 
-<pre><code>git clone /shared/softs/libiio
+<pre><code>git clone https://github.com/analogdevicesinc/libiio.git
 cd libiio
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OFF ..
