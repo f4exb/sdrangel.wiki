@@ -270,4 +270,5 @@ make -j4 install
 <h1>Run SDRangel</h1>
 
 For the GUI variant in a terminal do <code>/opt/install/sdrangel/bin/sdrangel</code>
-For the server variant check the Wiki pages
+
+For the server variant check the Wiki pages "SDRangel server with supervisor ..." corresponding to your Linux distribution
