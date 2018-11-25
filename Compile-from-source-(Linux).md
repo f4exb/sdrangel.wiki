@@ -1,7 +1,5 @@
 <h1>Introduction</h1>
 
-Work in progress...
-
 The procedure descibed here applies to the Linux system and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
 
 <pre><code>sudo mkdir /opt/build
@@ -28,9 +26,9 @@ Arch:
 
 <pre><code>sudo pacman -S git cmake gcc pkgconf autoconf automake libtool fftw libusb qt5-base qt5-multimedia qt5-tools boost boost-libs alsa-lib pulseaudio bison flex doxygen</code></pre>
 
-<h2>Non-hardware dependencies</h2>
+<h1>Non-hardware dependencies</h1>
 
-<h3>CM265cc</h3>
+<h2>CM265cc</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/cm256cc.git
@@ -40,7 +38,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cm256cc ..
 make -j4 install
 </code></pre>
 
-<h3>MBElib</h3>
+<h2>MBElib</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/szechyjs/mbelib.git
@@ -50,7 +48,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/mbelib ..
 make -j4 install
 </code></pre>
 
-<h3>SerialDV</h3>
+<h2>SerialDV</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/serialDV.git
@@ -60,7 +58,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/serialdv ..
 make -j4 install
 </code></pre>
 
-<h3>DSDcc</h3>
+<h2>DSDcc</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/dsdcc.git
@@ -70,9 +68,9 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/dsdcc -DUSE_MBELIB=ON -DLIBMB
 make -j4 install
 </code></pre>
 
-<h2>Hardware dependencies</h2>
+<h1>Hardware dependencies</h1>
 
-<h3>Airspy</h3>
+<h2>Airspy</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/host.git libairspy
@@ -82,7 +80,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspy ..
 make -j4 install
 </code></pre>
 
-<h3>SDRplay RSP1</h3>
+<h2>SDRplay RSP1</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/libmirisdr-4.git
@@ -102,7 +100,7 @@ cmake -Wno-dev -DDETACH_KERNEL_DRIVER=ON -DCMAKE_INSTALL_PREFIX=/opt/install/lib
 make -j4 install
 </code></pre>
 
-<h3>Pluto SDR</h3>
+<h2>Pluto SDR</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/analogdevicesinc/libiio.git
@@ -112,7 +110,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OF
 make -j4 install
 </code></pre>
 
-<h3>BladeRF all versions</h3>
+<h2>BladeRF all versions</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/Nuand/bladeRF.git
@@ -122,7 +120,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libbladeRF -DINSTALL_UDEV_RUL
 make -j4 install
 </code></pre>
 
-<h3>HackRF</h3>
+<h2>HackRF</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/mossmann/hackrf.git
@@ -132,7 +130,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libhackrf -DINSTALL_UDEV_RULE
 make -j4 install
 </code></pre>
 
-<h3>LimeSDR</h3>
+<h2>LimeSDR</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
@@ -142,7 +140,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite ..
 make -j4 install
 </code></pre>
 
-<h3>AirspyHF</h3>
+<h2>AirspyHF</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/airspyhf.git
@@ -152,7 +150,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspyhf ..
 make -j4 install
 </code></pre>
 
-<h3>Perseus</h3>
+<h2>Perseus</h2>
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/libperseus-sdr.git
@@ -164,7 +162,7 @@ make
 make install
 </code></pre>
 
-<h3>Soapy SDR</h3>
+<h2>Soapy SDR</h2>
 
 SoapySDR is a bit special since it is an interface with the libraries that interface the hardware so there is a kind of double indirection. We will detail an installation that is done completely outside the standard paths as it has been done done until now. Thus we will refrain from the easy but risky <code>sudo make install</code>.
 
@@ -190,7 +188,7 @@ make -j4 install
 
 The support libraries are installed in <code>/opt/install/SoapySDR/lib/SoapySDR/modules0.7</code> (for the 0.7 version). 
 
-<h4>SDRplay case</h4>
+<h3>SDRplay case</h3>
 
 SDRplay interface libraries are not provided in source form. You have to download them from https://www.sdrplay.com/downloads/:
 
@@ -222,3 +220,37 @@ make -j4 install
 
 Before starting any program that uses it (thus SDRangel) you will have to add <code>/opt/install/libsdrplay/lib</code> to the <code>LD_LIBRARY_PATH</code> system variable with <code>export LD_LIBRARY_PATH=/opt/install/libsdrplay/lib:$LD_LIBARY_PATH</code>
 
+<h1>Build SDRangel</h1>
+
+Dependencies are not installed in the exact same folders depending on the Linux distribution namely:
+  - cm256cc libraries are installed in <code>/opt/install/cm256cc/lib</code> (Debian systems) or <code>/opt/install/cm256cc/lib64</code> (OpenSuse or Arch)
+  - libiio libraries are installed in <code>/opt/install/libiio/lib</code> (Debian systems) or <code>/opt/install/libiio/lib64</code> (OpenSuse or Arch)
+  - perseus libraries are installed in <code>/opt/install/libperseus/lib</code> (Debian systems) or <code>/opt/install/libperseus/lib64</code> (OpenSuse or Arch)
+
+<h2>Debian systems</h2>
+
+This is for a 24 bit samples build. For 16 bit use <code>-DRX_SAMPLE_24BIT=OFF</code>:
+
+<pre><code>cd /opt/build
+git clone /shared/development/sdrangel
+cd sdrangel
+mkdir build; cd build
+cmake -Wno-dev -DDEBUG_OUTPUT=ON -DBUILD_TYPE=RELEASE -DRX_SAMPLE_24BIT=ON -DLIBMIRISDR_INCLUDE_DIR=/opt/install/libmirisdr/include -DLIBMIRISDR_LIBRARIES=/opt/install/libmirisdr/lib/libmirisdr.so -DLIBAIRSPY_LIBRARIES=/opt/install/libairspy/lib/libairspy.so -DLIBAIRSPY_INCLUDE_DIR=/opt/install/libairspy/include -DLIBAIRSPYHF_LIBRARIES=/opt/install/libairspyhf/lib/libairspyhf.so -DLIBAIRSPYHF_INCLUDE_DIR=/opt/install/libairspyhf/include -DLIBBLADERF_LIBRARIES=/opt/install/libbladeRF/lib/libbladeRF.so -DLIBBLADERF_INCLUDE_DIR=/opt/install/libbladeRF/include -DLIBHACKRF_LIBRARIES=/opt/install/libhackrf/lib/libhackrf.so -DLIBHACKRF_INCLUDE_DIR=/opt/install/libhackrf/include -DLIBRTLSDR_LIBRARIES=/opt/install/librtlsdr/lib/librtlsdr.so -DLIBRTLSDR_INCLUDE_DIR=/opt/install/librtlsdr/include -DLIMESUITE_INCLUDE_DIR=/opt/install/LimeSuite/include -DLIMESUITE_LIBRARY=/opt/install/LimeSuite/lib/libLimeSuite.so -DLIBIIO_INCLUDE_DIR=/opt/install/libiio/include -DLIBIIO_LIBRARIES=/opt/install/libiio/lib/libiio.so -DCM256CC_INCLUDE_DIR=/opt/install/cm256cc/include/cm256cc -DCM256CC_LIBRARIES=/opt/install/cm256cc/lib/libcm256cc.so -DLIBDSDCC_INCLUDE_DIR=/opt/install/dsdcc/include/dsdcc -DLIBDSDCC_LIBRARIES=/opt/install/dsdcc/lib/libdsdcc.so -DLIBSERIALDV_INCLUDE_DIR=/opt/install/serialdv/include/serialdv -DLIBSERIALDV_LIBRARY=/opt/install/serialdv/lib/libserialdv.so -DLIBMBE_INCLUDE_DIR=/opt/install/mbelib/include -DLIBMBE_LIBRARY=/opt/install/mbelib/lib/libmbe.so -DLIBPERSEUS_INCLUDE_DIR=/opt/install/libperseus/include -DLIBPERSEUS_LIBRARIES=/opt/install/libperseus/lib/libperseus-sdr.so -DSOAPYSDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPYSDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
+make -j4 install
+</code></pre>
+
+<h2>OpenSUSE, Arch</h2>
+
+This is for a 24 bit samples build. For 16 bit use <code>-DRX_SAMPLE_24BIT=OFF</code>:
+
+<pre><code>cd /opt/build
+git clone /shared/development/sdrangel
+cd sdrangel
+mkdir build; cd build
+cmake -Wno-dev -DDEBUG_OUTPUT=ON -DBUILD_TYPE=RELEASE -DRX_SAMPLE_24BIT=ON -DLIBMIRISDR_INCLUDE_DIR=/opt/install/libmirisdr/include -DLIBMIRISDR_LIBRARIES=/opt/install/libmirisdr/lib/libmirisdr.so -DLIBAIRSPY_LIBRARIES=/opt/install/libairspy/lib/libairspy.so -DLIBAIRSPY_INCLUDE_DIR=/opt/install/libairspy/include -DLIBAIRSPYHF_LIBRARIES=/opt/install/libairspyhf/lib/libairspyhf.so -DLIBAIRSPYHF_INCLUDE_DIR=/opt/install/libairspyhf/include -DLIBBLADERF_LIBRARIES=/opt/install/libbladeRF/lib/libbladeRF.so -DLIBBLADERF_INCLUDE_DIR=/opt/install/libbladeRF/include -DLIBHACKRF_LIBRARIES=/opt/install/libhackrf/lib/libhackrf.so -DLIBHACKRF_INCLUDE_DIR=/opt/install/libhackrf/include -DLIBRTLSDR_LIBRARIES=/opt/install/librtlsdr/lib/librtlsdr.so -DLIBRTLSDR_INCLUDE_DIR=/opt/install/librtlsdr/include -DLIMESUITE_INCLUDE_DIR=/opt/install/LimeSuite/include -DLIMESUITE_LIBRARY=/opt/install/LimeSuite/lib/libLimeSuite.so -DLIBIIO_INCLUDE_DIR=/opt/install/libiio/include -DLIBIIO_LIBRARIES=/opt/install/libiio/lib64/libiio.so -DCM256CC_INCLUDE_DIR=/opt/install/cm256cc/include/cm256cc -DCM256CC_LIBRARIES=/opt/install/cm256cc/lib64/libcm256cc.so -DLIBDSDCC_INCLUDE_DIR=/opt/install/dsdcc/include/dsdcc -DLIBDSDCC_LIBRARIES=/opt/install/dsdcc/lib/libdsdcc.so -DLIBSERIALDV_INCLUDE_DIR=/opt/install/serialdv/include/serialdv -DLIBSERIALDV_LIBRARY=/opt/install/serialdv/lib/libserialdv.so -DLIBMBE_INCLUDE_DIR=/opt/install/mbelib/include -DLIBMBE_LIBRARY=/opt/install/mbelib/lib/libmbe.so -DLIBPERSEUS_INCLUDE_DIR=/opt/install/libperseus/include -DLIBPERSEUS_LIBRARIES=/opt/install/libperseus/lib64/libperseus-sdr.so -DSOAPYSDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPYSDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
+make -j4 install
+</code></pre>
+
+<h1>Run SDRangel</h1>
+
+The binary is available in <code>/opt/install/sdrangel/bin/sdrangel</code>
