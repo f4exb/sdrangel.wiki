@@ -208,6 +208,22 @@ But remember that we don't like to have this stuff in the /usr structure so let'
     └── libmirsdrapi-rsp.so.2.13
 </code></pre> 
 
+So do the following assuming your user is <code>user</code> and group <code>users</code>:
+
+<pre><code>mkdir -p /opt/install/libsdrplay/include
+mkdir /opt/install/libsdrplay/lib
+cd /usr/local/include
+sudo mv mirsdrapi-rsp.h /opt/install/libsdrplay/include
+cd ../lib
+sudo mv libmirsdrapi-rsp.so.2.13 /opt/install/libsdrplay/lib
+sudo rm libmirsdrapi-rsp.so*
+sudo chown -R user:users /opt/install/libsdrplay/include
+sudo chown -R user:users /opt/install/libsdrplay/lib
+cd /opt/install/libsdrplay/lib
+ln -s libmirsdrapi-rsp.so.2.13 libmirsdrapi-rsp.so.2
+ln -s libmirsdrapi-rsp.so.2 libmirsdrapi-rsp.so
+</code></pre>
+
 Then clone, build and install the support library like this:
 
 <pre><code>git clone https://github.com/pothosware/SoapySDRPlay.git or
@@ -253,4 +269,5 @@ make -j4 install
 
 <h1>Run SDRangel</h1>
 
-The binary is available in <code>/opt/install/sdrangel/bin/sdrangel</code>
+For the GUI variant in a terminal do <code>/opt/install/sdrangel/bin/sdrangel</code>
+For the server variant check the Wiki pages
