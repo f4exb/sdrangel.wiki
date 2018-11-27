@@ -192,10 +192,22 @@ The support libraries are installed in <code>/opt/install/SoapySDR/lib/SoapySDR/
 
 <h3>HackRF</h3>
 
-<pre><code>git clone https://github.com/pothosware/SoapyHackRF.git
+<pre><code>cd /opt/build
+git clone https://github.com/pothosware/SoapyHackRF.git
 cd SoapyHackRF
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DLIBHACKRF_INCLUDE_DIR=/opt/install/libhackrf/include/libhackrf -DLIBHACKRF_LIBRARY=/opt/install/libhackrf/lib/libhackrf.so -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
+make -j4 install
+</code></pre>
+
+<h3>Soapy Remote</h3>
+
+<pre><code>sudo apt-get install libavahi-client-dev
+cd /opt/build
+git clone https://github.com/pothosware/SoapyRemote.git
+cd SoapyRemote
+mkdir build; cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
 make -j4 install
 </code></pre>
 
