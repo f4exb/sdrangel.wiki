@@ -10,16 +10,47 @@ Work in progress...
 
 You will start with a default "File source" device as the first receiver and no baseband channels. The main window will look like this:
 
+[[/images/quick/quick_01.png|First start]]
+
 To actually start streaming I/Q samples from a device and add baseband channels to hear or see demodulated signals you need to locate the "Sampling devices control" widget:
 
-Start by selecting a device. If you have a supported device attached and the plugins were loaded correctly it should appear on the list. Let's take an example with RTL-SDR:
+[[/images/quick/quick_02.png|Sampling devices control]]
 
-Then you will need to add a baseband channel. Let's suppose you want to demodulate narrow band FM (NFM). You select the "NFM demodulator" from the combo list below the device name and press the "+" button to add the channel to the passband:
+Start by selecting a device by pushing the button with a finger icon a the rioght of the "FileSource" display:
+
+[[/images/quick/quick_03.png|Select a sampling device]]
+
+Next click near the combo box arrow to open the list of available devices:
+
+[[/images/quick/quick_05.png|Select a sampling device]]
+
+If you have a supported device attached and the plugins were loaded correctly the one you re looking for should appear on the list. Let's take an example with RTL-SDR:
+
+[[/images/quick/quick_06.png|Select RTL-SDR]]
+
+Select it from the list and then click "OK" in the dialog.
+
+Then you will need to add a baseband channel. Click on the arrow in the combo box below the selected device (now RTL-SDR):
+
+[[/images/quick/quick_07.png|Select a channel]]
+
+Let's suppose you want to demodulate narrow band FM (NFM). You select the "NFM demodulator" from the combo list and press the "+" button to add the channel to the passband:
+
+[[/images/quick/quick_08.png|Select NFM demod channel]]
 
 You may add more channels of any kind thus listening to multiple channels simultaneously with possible different modulation schemes.
 
-The delta frequency dial of the channel can be used to move the center frequency of the channel in the passband. You may also drag and drop the central line in the main spectrum window:
+The main window should now look like this:
 
-Eventually you will start the actual streaming by pressing the start button:
+[[/images/quick/quick_09.png|Almost ready]]
 
-The same button can be used to stop streaming. This is recommended before changing to another sampling device.
+  - The center frequency of the passband can be controlled from the main dial of the device interface display (1)
+  - The offset frequency (delta) of the channel center within the passband can be set with the channel dial (2)
+  - To start streaming you have to press the "play" button (3). The same button can be used to stop streaming later. It is recommended to stop streaming before changing device.
+  
+After some tuning you can eventually see something like this:
+
+[[/images/quick/quick_10.png|Almost ready]]
+
+This is a very brief introduction on how to get you started quickly. Please read the other pages of the Wiki in particular to get the details of device and channel plugins.
+
