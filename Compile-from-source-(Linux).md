@@ -196,6 +196,7 @@ The support libraries are installed in <code>/opt/install/SoapySDR/lib/SoapySDR/
 cd SoapyHackRF
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DLIBHACKRF_INCLUDE_DIR=/opt/install/libhackrf/include/libhackrf -DLIBHACKRF_LIBRARY=/opt/install/libhackrf/lib/libhackrf.so -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
+make -j4 install
 </code></pre>
 
 <h3>SDRplay case</h3>
