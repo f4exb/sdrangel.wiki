@@ -1,5 +1,3 @@
-Work in progress...
-
 <h2>Invoke the program</h2>
 
   - In Linux when compiled from source as per instructions type this command in a terminal: `/opt/install/sdrangel/bin/sdrangel`
@@ -16,7 +14,7 @@ To actually start streaming I/Q samples from a device and add baseband channels 
 
 [[/images/quick/quick_02.png|Sampling devices control]]
 
-Start by selecting a device by pushing the button with a finger icon a the rioght of the "FileSource" display:
+Start by selecting a device by pushing the button with a finger icon a the right of the "FileSource" display:
 
 [[/images/quick/quick_03.png|Select a sampling device]]
 
