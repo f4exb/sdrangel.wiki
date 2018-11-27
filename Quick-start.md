@@ -1,3 +1,7 @@
+<h2>Prerequisite for Windows MSVC distribution</h2>
+
+If you do not have the Visual C++ already installed you have to run the `vc_redist.x64.exe` installer found in the archive.
+
 <h2>Invoke the program</h2>
 
   - In Linux when compiled from source as per instructions type this command in a terminal: `/opt/install/sdrangel/bin/sdrangel`
