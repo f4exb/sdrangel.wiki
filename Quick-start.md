@@ -1,7 +1,7 @@
 <h2>Invoke the program</h2>
 
   - In Linux when compiled from source as per instructions type this command in a terminal: `/opt/install/sdrangel/bin/sdrangel`
-  - In Linux when using hte binary distributions type this command in a terminal: `/opt/sdrangel/bin/sdrangel`
+  - In Linux when using the binary distributions type this command in a terminal: `/opt/sdrangel/bin/sdrangel`
   - In Windows from the unzipped archive double click on `sdrangel.exe`
 
 <h2>Run the program</h2>
