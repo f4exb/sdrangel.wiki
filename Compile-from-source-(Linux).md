@@ -178,6 +178,8 @@ make -j4 install
 
 So far so good but we will need the support libraries that are the pieces (plugins) that make the link between SoapySDR and the libraries that drive the hardware. They have to be compiled one by one separately as you need them. Let's take a simple example for RTL-SDR assuming that librtlsdr has been compiled and installed as described earlier in <code>/opt/install/librtlsdr</code>:
 
+<h3>RTL-SDR</h3>
+
 <pre><code>cd /opt/build
 git clone https://github.com/pothosware/SoapyRTLSDR.git
 cd SoapyRTLSDR
@@ -187,6 +189,14 @@ make -j4 install
 </pre></code>
 
 The support libraries are installed in <code>/opt/install/SoapySDR/lib/SoapySDR/modules0.7</code> (for the 0.7 version). 
+
+<h3>HackRF</h3>
+
+<pre><code>git clone https://github.com/pothosware/SoapyHackRF.git
+cd SoapyHackRF
+mkdir build; cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DLIBHACKRF_INCLUDE_DIR=/opt/install/libhackrf/include/libhackrf -DLIBHACKRF_LIBRARY=/opt/install/libhackrf/lib/libhackrf.so -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
+</code></pre>
 
 <h3>SDRplay case</h3>
 
