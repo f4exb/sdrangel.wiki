@@ -70,6 +70,8 @@ make -j4 install
 
 <h1>Hardware dependencies</h1>
 
+You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the include and library directories that correspond to your hardware.
+
 <h2>Airspy</h2>
 
 <pre><code>cd /opt/build
