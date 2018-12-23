@@ -136,6 +136,7 @@ make -j4 install
 
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
+git checkout 59d51d5
 cd LimeSuite
 mkdir builddir; cd builddir
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite ..
