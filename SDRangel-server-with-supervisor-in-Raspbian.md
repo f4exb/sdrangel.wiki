@@ -4,8 +4,10 @@ This was tested on a Raspberry Pi 3B in Raspbian Stretch. It assumes user is `f4
 
 # Prerequisites:
 
-```sudo apt-get install python-pip python-setuptools
-sudo pip install supervisor```
+<pre>
+sudo apt-get install python-pip python-setuptools
+sudo pip install supervisor
+</pre>
 
 This creates `/usr/local/bin/supervisorctl` and `/usr/local/bin/supervisord` and is only the bare minimum.
 
