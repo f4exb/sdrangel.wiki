@@ -6,6 +6,7 @@ This was tested on a Raspberry Pi 3B in Raspbian Stretch. It assumes user is `f4
 
 <pre>
 sudo apt-get install python-pip python-setuptools
+sudo pip install wheel
 sudo pip install supervisor
 </pre>
 
