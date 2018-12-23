@@ -120,7 +120,7 @@ supervisor.rpcinterface_factory = supervisor.rpcinterface:make_main_rpcinterface
 ; include files themselves.
 
 [include]
-files = /etc/supervisor/conf.d/sdrangelsrv.conf /etc/supervisor/conf.d/sdrdaemonrx.conf
+files = /etc/supervisor/conf.d/sdrangelsrv.conf
 </pre>
 
 # Config file to run sdrangel 
