@@ -178,6 +178,8 @@ make
 make install
 </code></pre>
 
+To use XTRX because <code>libxtrx</code> has dependent sub-libraries you need to add the library path to <code>LD_LIBRAY_PATH</code> with <code>export LD_LIBRARY_PATH=/opt/install/xtrx-images/lib:$LD_LIBARY_PATH</code>
+
 <h2>Soapy SDR</h2>
 
 SoapySDR is a bit special since it is an interface with the libraries that interface the hardware so there is a kind of double indirection. We will detail an installation that is done completely outside the standard paths as it has been done done until now. Thus we will refrain from the easy but risky <code>sudo make install</code>.
