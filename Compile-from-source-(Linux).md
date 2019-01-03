@@ -167,6 +167,8 @@ make install
 
 <h2>XTRX</h2>
 
+From version v4.4.0
+
 <pre><code>cd /opt/build
 git clone https://github.com/xtrx-sdr/images.git xtrx-images
 git submodule init
