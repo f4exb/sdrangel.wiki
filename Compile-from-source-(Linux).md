@@ -281,11 +281,6 @@ Before starting any program that uses it (thus SDRangel) you will have to add <c
 
 <h1>Build SDRangel</h1>
 
-Dependencies are not installed in the exact same folders depending on the Linux distribution namely:
-  - cm256cc libraries are installed in <code>/opt/install/cm256cc/lib</code> (Debian systems) or <code>/opt/install/cm256cc/lib64</code> (OpenSuse or Arch)
-  - libiio libraries are installed in <code>/opt/install/libiio/lib</code> (Debian systems) or <code>/opt/install/libiio/lib64</code> (OpenSuse or Arch)
-  - perseus libraries are installed in <code>/opt/install/libperseus/lib</code> (Debian systems) or <code>/opt/install/libperseus/lib64</code> (OpenSuse or Arch)
-
 This is for a 24 bit samples build. For 16 bit use <code>-DRX_SAMPLE_24BIT=OFF</code>:
 
 <pre><code>git clone /shared/development/sdrangel
