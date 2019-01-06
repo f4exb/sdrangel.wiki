@@ -14,6 +14,14 @@ This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF
 
 This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF 2.0 micro (second generation) device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerf2input/readme.md)
 
+## FunCube Dongle (FCD) Pro input plugin
+
+This plugin is used to get the I/Q data from a FCD Pro device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/fcdpro/readme.md)
+
+## FunCube Dongle (FCD) Pro+ input plugin
+
+This plugin is used to get the I/Q data from a FCD Pro+ device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/fcdproplus/readme.md)
+
 ## HackRF Input plugin
 
 This plugin is used to get the I/Q data from a HackRF device in Rx mode. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/hackrfinput/readme.md)
@@ -50,8 +58,7 @@ This plugin does not connect to any device. Instead it generates samples on its 
 
 This plugin does not connect to any device either. It takes the sample stream from a record file previously recorded with the record button on the other plugins or the File sink plugin. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/filesource/readme.md)
 
-## Undocumented yet plugins
+## Undocumented yet plugin
 
   - Airspy
-  - FCDPro
-  - FCDPRo+
+
