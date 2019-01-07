@@ -52,7 +52,12 @@ This plugin is used to get the I/Q data from a SDRplay RSP1 device. Please note 
 
 ## SoapySDR input plugin
 
-This input sample source plugin gets its samples from a device interfaced with [SoapySDR](https://github.com/pothosware/SoapySDR/wiki). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/soapysdr/readme.md)
+This input sample source plugin gets its samples from a device interfaced with [SoapySDR](https://github.com/pothosware/SoapySDR/wiki). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/soapysdrinput/readme.md)
+
+## XTRX input plugin
+
+This plugin is used to get the I/Q data from a  XTRX device. Support is experimental, designed for Linux and available only from source. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/xtrxinput/readme.md)
+
 
 ## Test source plugin
 
