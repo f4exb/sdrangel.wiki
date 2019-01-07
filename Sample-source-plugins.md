@@ -50,6 +50,10 @@ This plugin is used to get the I/Q data from a remote SDRangel instance running 
 
 This plugin is used to get the I/Q data from a SDRplay RSP1 device. Please note that it works in Linux only. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrplay/readme.md)
 
+## SoapySDR input plugin
+
+This input sample source plugin gets its samples from a device interfaced with [SoapySDR](https://github.com/pothosware/SoapySDR/wiki). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/soapysdr/readme.md)
+
 ## Test source plugin
 
 This plugin does not connect to any device. Instead it generates samples on its own for various testing purposes in the rest of the application. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/testsource/readme.md)
