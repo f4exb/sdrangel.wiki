@@ -33,3 +33,7 @@ This plugin is used to send the generated I/Q data to a remote SDRangel instance
 ## SoapySDR output plugin
 
 This output sample sink plugin sends its samples to a device interfaced with [SoapySDR](https://github.com/pothosware/SoapySDR/wiki). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/soapysdroutput/readme.md).
+
+## XTRX output plugin
+
+This output sample sink plugin sends its samples to a XTRX device. Support is experimental, designed for Linux and available only from source. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/xtrxoutput/readme.md).
