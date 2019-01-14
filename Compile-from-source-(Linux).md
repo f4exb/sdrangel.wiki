@@ -283,7 +283,6 @@ Before starting any program that uses it (thus SDRangel) you will have to add <c
 <h1>Build SDRangel</h1>
 
   - This is for a 24 bit samples build. For 16 bit use <code>-DRX_SAMPLE_24BIT=OFF</code>
-  - For SerialDV support (AMBE3000 dongle) use <code>-DDSD_USE_SERIALDV</code>
 
 Additional options on cmake line for partial compilation:
   - <code>-DBUILD_SERVER=OFF</code> to compile for the GUI version only
