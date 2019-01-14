@@ -285,10 +285,10 @@ Before starting any program that uses it (thus SDRangel) you will have to add <c
   - This is for a 24 bit samples build. For 16 bit use <code>-DRX_SAMPLE_24BIT=OFF</code>
 
 Additional options on cmake line for partial compilation:
-  - <code>-DBUILD_SERVER=OFF</code> to compile for the GUI version only
-  - <code>-DBUILD_GUI=OFF</code> to compile for the server version only
+  - <code>-DBUILD_SERVER=OFF</code> to compile the GUI variant only
+  - <code>-DBUILD_GUI=OFF</code> to compile the server variant only
 
-Commands:
+Commands are:
 
 <pre><code>git clone /shared/development/sdrangel
 cd sdrangel
