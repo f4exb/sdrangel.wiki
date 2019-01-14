@@ -291,6 +291,10 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DBUILD_TYPE=RELEASE -DRX_SAMPLE_24BIT=ON -DMIR
 make -j4 install
 </code></pre>
 
+Additional options on cmake line for partial compilation:
+  - <code>-DBUILD_SERVER=OFF</code> to compile for the GUI version only
+  - <code>-DBUILD_GUI=OFF</code> to compile for the server version only
+
 <h1>Run SDRangel</h1>
 
 For the GUI variant in a terminal do <code>/opt/install/sdrangel/bin/sdrangel</code>
