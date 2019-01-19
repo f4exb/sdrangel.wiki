@@ -172,6 +172,7 @@ make install
 
 <pre><code>cd /opt/build
 git clone https://github.com/xtrx-sdr/images.git xtrx-images
+cd xtrx-images
 git submodule init
 git submodule update
 cd sources
