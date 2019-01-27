@@ -149,7 +149,7 @@ make -j4 install
 <h2>AirspyHF</h2>
 
 <pre><code>cd /opt/build
-git clone https://github.com/f4exb/airspyhf.git
+git clone https://github.com/airspy/airspyhf
 cd airspyhf
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspyhf ..
