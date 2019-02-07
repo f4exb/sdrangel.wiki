@@ -222,6 +222,18 @@ cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DLIBHACKRF_INCLUDE_DIR=/opt/
 make -j4 install
 </code></pre>
 
+<h3>LimeSDR</h3>
+
+You may have already cloned LimeSuite. In this case skip the `git clone` step.
+
+<pre><code>cd /opt/build
+git clone https://github.com/myriadrf/LimeSuite.git
+cd LimeSuite/SoapyLMS7
+mkdir buiid; cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR ..
+make -j4 install
+</code></pre>
+
 <h3>Soapy Remote</h3>
 
 <pre><code>sudo apt-get install libavahi-client-dev
