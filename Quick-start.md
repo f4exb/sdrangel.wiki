@@ -1,4 +1,4 @@
-<h2>Prerequisite for Windows MSVC distribution</h2>
+<h2>Prerequisite for Windows distribution</h2>
 
 If you do not have the Visual C++ runtime already installed you will have to install the Visual C++ runtime environment `vc_redist.x64.exe` from [Microsoft](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads).
 
