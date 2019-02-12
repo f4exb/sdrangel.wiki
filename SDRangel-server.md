@@ -1,10 +1,10 @@
 # Introduction
 Starting with version 4 (v4.0.0) it is a fully implemented feature with support of nearly all plugins:
 
-* Channel Rx: AM, BFM, DSD, NFM, SSB, WFM demodulators and UDP source.
-* Channel Tx: AM, ATV, NFM, SSB, WFM modulators and UDP sink.
-* Sample sources: Airspy, AirspyHF, BladeRF, FCDPro, FCDPro+, File source, HackRF, LimeSDR, Perseus, PlutoSDR, RTL-SDR, SDRdaemon, SDRPlay, Test source (that's all of them)
-* Sample sinks: BladeRF, File sink, HackRF, LimeSDR, PlutoSDR, SDRdaemon (that's all of them also)
+* Channel Rx: AM, BFM, DSD, NFM, SSB, WFM demodulators, RemoteSink and UDP sink.
+* Channel Tx: AM, ATV, NFM, SSB, WFM modulators, RemoteSource and UDP source.
+* Sample sources: Airspy, AirspyHF, BladeRF, FCDPro, FCDPro+, File source, HackRF, LimeSDR, Perseus, PlutoSDR, RTL-SDR, RemoteInput, SDRPlay, Test source (that's all of them)
+* Sample sinks: BladeRF, File sink, HackRF, LimeSDR, PlutoSDR, RemoteOutput (that's all of them also)
 
 The most graphical plugins: Channel analyzer and ATV related demods are not part of the deal but they are also very unlikely to be useful in a server. However for DATV support could be added in the future with a proper implementation of TS communication.
 
