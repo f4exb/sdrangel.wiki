@@ -12,7 +12,7 @@ It is implemented as a new binary `sdrangelsrv` that is similar to `sdrangel` bu
 
 The main motivations are:
 
-* open to third party development for custom GUI implementation thanks to the REST API.
+* open to third party development for custom detached GUI implementation thanks to the REST API.
 * be able to run SDRangel on hardware without graphics (server).
 * be used in sophisticated remote transponders or repeaters in a headless server configuration.
 * possibility to use Docker technology to host SDRangel server instances in a distributed environment.
