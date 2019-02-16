@@ -53,7 +53,7 @@ Using a WebRTC server it is possible to play back the stream directly in the bro
 
 #### Prerequisites
 
-You will need to install a few prerequisite packages in Ubuntu/Debian you do this with: 
+You will need to install a few prerequisite packages. In Ubuntu/Debian you do this with: 
 ```
 sudo apt-get install libmicrohttpd-dev libjansson-dev libssl-dev libnice-dev libsrtp2-dev libglib2.0-dev libcurl4-openssl-dev libconfig-dev pkg-config gengetopt libtool automake
 ```
