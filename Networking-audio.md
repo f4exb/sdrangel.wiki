@@ -185,10 +185,10 @@ The audio preferences dialog:
   - The sample rate must be 8000 Hz so if your system default device runs at 48000 Hz (5) you will need to decimate the sample rate by 6. This is done with (8)
   - You have to use PCMA or PCMU format. You select it with (9)
   - The resulting SDP format string (10) has to be `PCMA/8000/1` if you have chosen PCMA when configuring the Janus endpoint earlier. Note that you may have chosen PCMU the important thing is that it matches the Janus endpoint configuration.
-  - The address (11) must be the IPv4 address of your network interface and not the localhost (127.0.0.1)
+  - The address (11) must be the IPv4 address of the network interface at which the Janus server listens (it is not the localhost 127.0.0.1)
   - The port (12) is the one specified in the Janus endpoint configuration done earlier
 
-Now that you are all set just hit the "UDP" button (13). In the Janus log it should display a line confirming the connection.
+Now that you are all set just hit the "UDP" button (13). In the Janus log it should display a line confirming the connection like this: `[sdrangel-audio] New audio stream! (ssrc=2163167199)`
 
 ### Receive the audio stream in the browser
 
