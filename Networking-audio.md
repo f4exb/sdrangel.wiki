@@ -106,7 +106,7 @@ You will have to modify `janus.transport.http.jcfg` to enable HTTPS on port 8089
 	secure_port = 8089				# Web server HTTPS port, if enabled
 ```
 
-Note that the client will have to access this port via https and as the certificate is self signed it may have to accept it once. To do this from the client browser access to https://192.168.1.3:8089/janus/info assuming 192.168.1.3 is the address of the network interface at which the Janus server listens. This is something you will have to do if you cannot start the demos (you get a "Probably a network error, is the server down?" message box).
+Note that the client will have to access this port via https and as the certificate is self signed it may have to be accepted once. To do this from the client browser access to https://192.168.1.3:8089/janus/info assuming 192.168.1.3 is the address of the network interface at which the Janus server listens and accept the "insecure" certificate. This is something you will have to do if you cannot start the demos (you get a "Probably a network error, is the server down?" message box).
 
 Then you will have to add an endpoint for SDRangel stream by adding this in the `janus.plugin.streaming.jcfg` file:
 ```
@@ -121,7 +121,10 @@ sdrangel-audio: {
     audiortpmap = "PCMA/8000/1"
 }
 ```
-Here we will use PCMA note that PCMU is also possible. `id` is an arbitrary number and port `9998` is the port to which the stream will be directed.
+Here we will use PCMA note that PCMU is also possible. 
+  - `id` is an arbitrary number 
+  - port `9998` is the port to which the stream will be directed
+  - audiopt `8` corresponds to the RTP payload (PCMA is 8 and PCMU is 0)
 
 ### Serve Janus demo
 
