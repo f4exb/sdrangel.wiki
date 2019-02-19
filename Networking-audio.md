@@ -125,6 +125,7 @@ Here we will use PCMA note that PCMU is also possible.
   - `id` is an arbitrary number 
   - port `9998` is the port to which the stream will be directed
   - audiopt `8` corresponds to the RTP payload (PCMA is 8 and PCMU is 0)
+  - audiortpmap `PCMA/8000/1` is RTP stream mapping in SDP format. The same is found on the `a=rtpmap` line of the `.sdp` file
 
 ### Serve Janus demo
 
