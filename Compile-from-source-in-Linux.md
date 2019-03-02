@@ -68,6 +68,17 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/dsdcc -DUSE_MBELIB=ON -DLIBMB
 make -j4 install
 </code></pre>
 
+<h2>Codec2/FreeDV</h2>
+
+<pre><code>sudo apt-get -y install subversion libspeexdsp-dev libsamplerate0-dev
+cd /opt/build
+svn co https://svn.code.sf.net/p/freetel/code/codec2-dev@4067 codec2-dev
+cd codec2-dev
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..
+make -j4 install
+</code></pre>
+
 <h1>Hardware dependencies</h1>
 
 You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the include and library directories that correspond to your hardware.
