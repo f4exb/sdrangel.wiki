@@ -43,6 +43,7 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/szechyjs/mbelib.git
 cd mbelib
+git reset --hard e2d84c1
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/mbelib ..
 make -j4 install
@@ -88,6 +89,7 @@ You can choose to compile only the plugins corresponding to your hardware. In th
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/host.git libairspy
 cd libairspy
+git reset --hard 5c86e53
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspy ..
 make -j4 install
@@ -108,6 +110,7 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/librtlsdr/librtlsdr.git
 cd librtlsdr
+git reset --hard c7d970a
 mkdir build; cd build
 cmake -Wno-dev -DDETACH_KERNEL_DRIVER=ON -DCMAKE_INSTALL_PREFIX=/opt/install/librtlsdr ..
 make -j4 install
@@ -118,7 +121,7 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/analogdevicesinc/libiio.git
 cd libiio
-git checkout 5bdc242 # this is v0.17
+git reset --hard 5bdc242 # this is v0.17
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OFF ..
 make -j4 install
@@ -131,6 +134,7 @@ Please note that you will need version 0.29 of the firmware.
 <pre><code>cd /opt/build
 git clone https://github.com/Nuand/bladeRF.git
 cd bladeRF/host
+git reset --hard 32058c4
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libbladeRF -DINSTALL_UDEV_RULES=OFF ..
 make -j4 install
@@ -141,6 +145,7 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/mossmann/hackrf.git
 cd hackrf/host
+git reset --hard 9bbbbbf
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libhackrf -DINSTALL_UDEV_RULES=OFF ..
 make -j4 install
@@ -151,7 +156,7 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
 cd LimeSuite
-git checkout 59d51d5
+git reset --hard 59d51d5
 mkdir builddir; cd builddir
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite ..
 make -j4 install
@@ -162,6 +167,7 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyhf
 cd airspyhf
+git reset --hard 075b8f9
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspyhf ..
 make -j4 install
@@ -184,6 +190,7 @@ make install
 <pre><code>cd /opt/build
 git clone https://github.com/xtrx-sdr/images.git xtrx-images
 cd xtrx-images
+git reset --hard 053ec82
 git submodule init
 git submodule update
 cd sources
@@ -204,6 +211,7 @@ First let's compile the main SoapySDR stuff:
 <pre><code>cd /opt/build
 git clone https://github.com/pothosware/SoapySDR.git
 cd SoapySDR
+git reset --hard 6d21756
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR ..
 make -j4 install
@@ -251,6 +259,7 @@ make -j4 install
 cd /opt/build
 git clone https://github.com/pothosware/SoapyRemote.git
 cd SoapyRemote
+git reset --hard 4f5d717
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
 make -j4 install
