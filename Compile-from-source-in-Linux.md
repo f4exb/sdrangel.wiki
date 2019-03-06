@@ -247,10 +247,11 @@ You may have already cloned LimeSuite. In this case skip the `git clone` step.
 
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
-cd LimeSuite/SoapyLMS7
-mkdir buiid; cd build
-cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR ..
+cd LimeSuite
+mkdir -p builddir; cd builddir
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite -DCMAKE_PREFIX_PATH=/opt/install/SoapySDR ..
 make -j4 install
+cp /opt/install/LimeSuite/lib/SoapySDR/modules0.7/libLMS7Support.so /opt/install/SoapySDR/lib/SoapySDR/modules0.7
 </code></pre>
 
 <h3>Soapy Remote</h3>
