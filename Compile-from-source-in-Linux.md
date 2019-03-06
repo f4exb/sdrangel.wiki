@@ -243,12 +243,10 @@ make -j4 install
 
 <h3>LimeSDR</h3>
 
-You may have already cloned LimeSuite. In this case skip the `git clone` step.
+Assuming you already have cloned LimeSuite and build it in the corresponding previous step.
 
 <pre><code>cd /opt/build
-git clone https://github.com/myriadrf/LimeSuite.git
-cd LimeSuite
-mkdir -p builddir; cd builddir
+cd LimeSuite/builddir
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite -DCMAKE_PREFIX_PATH=/opt/install/SoapySDR ..
 make -j4 install
 cp /opt/install/LimeSuite/lib/SoapySDR/modules0.7/libLMS7Support.so /opt/install/SoapySDR/lib/SoapySDR/modules0.7
