@@ -2,10 +2,10 @@
 
 The procedure descibed here applies to the Linux system and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
 
-<pre><code>sudo mkdir /opt/build
-sudo chmod user:users /opt/build
-sudo mkdir /opt/install
-sudo chmod user:users /opt/install
+<pre><code>sudo mkdir -p /opt/build
+sudo chown user:users /opt/build
+sudo mkdir -p /opt/install
+sudo chown user:users /opt/install
 </code></pre>
 
 You may change these locations at your will like using your home directory for the sources but it is strongly advised not to use the system directories for installation (<code>/usr, /usr/local</code>) and thus never have to do <code>sudo make install</code>. This is a bad idea as a principle for application software.
