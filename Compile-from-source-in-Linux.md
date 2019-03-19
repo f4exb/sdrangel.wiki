@@ -1,3 +1,7 @@
+# Important notice
+
+It is now recommended to execute the whole process in a Docker image with the [SDRangel in Docker project](https://github.com/f4exb/sdrangel-docker). The instructions for building manually found here may not be 100% accurate as the reference is now the Dockerfile.
+
 <h1>Introduction</h1>
 
 The procedure descibed here applies to the Linux system and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
