@@ -1,6 +1,6 @@
 # Important notice
 
-It is now recommended to execute the whole process in a Docker image with the [SDRangel in Docker project](https://github.com/f4exb/sdrangel-docker). The instructions for building manually found here may not be 100% accurate as the reference is now the Dockerfile.
+It is now recommended to execute the whole process by building a Docker image with the [SDRangel in Docker project](https://github.com/f4exb/sdrangel-docker). The instructions for building manually found here may not be 100% accurate as the reference is now the Dockerfile.
 
 <h1>Introduction</h1>
 
