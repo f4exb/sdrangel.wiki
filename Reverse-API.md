@@ -6,6 +6,47 @@ This feature has been added in version v4.3.2 to be able to forward channel and 
 * `/sdrangel/deviceset/{deviceSetIndex}/device/run` with `POST` method to transmit start device action. The `deviceSetIndex` variable is the targeted device set index (unsigned integer)
 * `/sdrangel/deviceset/{deviceSetIndex}/device/run` with `DELETE` method to transmit stop device action. The `deviceSetIndex` variable is the targeted device set index (unsigned integer)
 
+# Originator information
+
+The JSON payload contains the following keys to identify which plugin has sent the message:
+
+* `originatorIndex`: for device plugins this is the device set index that corresponds to the tab number in the GUI
+* `originatorDeviceSetIndex`: this is also the device set index but for channel plugins
+* `originatorChannelIndex`: this is the channel index of the channel plugin
+
+Examples:
+
+HackRF (in R0) change of frequency:
+```{
+  "deviceHwType": "HackRF", 
+  "hackRFInputSettings": {
+    "centerFrequency": 434000000
+  }, 
+  "originatorIndex": 0, 
+  "tx": 0
+}
+```
+HackRF (in R0) start or stop:
+```
+{
+    "deviceHwType": "HackRF", 
+    "originatorIndex": 0, 
+    "tx": 0
+}
+```
+NFM demod (in R0 second position) change of delta frequency:
+```
+{
+  "NFMDemodSettings": {
+    "inputFrequencyOffset": 10000
+  }, 
+  "channelType": "NFMDemod", 
+  "originatorChannelIndex": 1, 
+  "originatorDeviceSetIndex": 0, 
+  "tx": 0
+}
+```
+
 # GUI features
 
 The forwarding of settings and/or start/stop action can be activated via GUI along with the connection parameters: address, port, device and if applicable channel indexes. 
