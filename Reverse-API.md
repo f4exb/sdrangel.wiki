@@ -10,13 +10,13 @@ This feature has been added in version v4.3.2 to be able to forward channel and 
 
 Note: this is implemented since v4.5.2
 
-The JSON payload contains the following keys to identify which plugin has sent the message:
+The JSON payload contains the following keys to identify which plugin instance has sent the message:
 
-* `originatorIndex`: for device plugins this is the device set index that corresponds to the tab number in the GUI
-* `originatorDeviceSetIndex`: this is also the device set index but for channel plugins
-* `originatorChannelIndex`: this is the channel index of the channel plugin
+* `originatorIndex`: for device plugin instances this is the device set index that corresponds to the tab number in the GUI
+* `originatorDeviceSetIndex`: this is also the device set index but for channel plugin instances
+* `originatorChannelIndex`: this is the channel index of the channel plugin instance
 
-Your targeted application can use this data to talk back to the right plugin (device or channel) in the SDRangel instance.
+Your targeted application can use this data to talk back to the right plugin (device or channel) instance in the SDRangel application.
 
 Examples:
 
