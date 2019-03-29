@@ -14,6 +14,8 @@ The JSON payload contains the following keys to identify which plugin has sent t
 * `originatorDeviceSetIndex`: this is also the device set index but for channel plugins
 * `originatorChannelIndex`: this is the channel index of the channel plugin
 
+Your targeted application can use this data to talk back to the right item (device or channel) in the SDRangel instance.
+
 Examples:
 
 HackRF (in R0) change of frequency:
