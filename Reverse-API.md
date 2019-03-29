@@ -8,6 +8,8 @@ This feature has been added in version v4.3.2 to be able to forward channel and 
 
 # Originator information
 
+Note: this is implemented since v4.5.2
+
 The JSON payload contains the following keys to identify which plugin has sent the message:
 
 * `originatorIndex`: for device plugins this is the device set index that corresponds to the tab number in the GUI
