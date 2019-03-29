@@ -215,7 +215,7 @@ First let's compile the main SoapySDR stuff:
 <pre><code>cd /opt/build
 git clone https://github.com/pothosware/SoapySDR.git
 cd SoapySDR
-git reset --hard 6d21756
+git reset --hard 5838bc9
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR ..
 make -j4 install
