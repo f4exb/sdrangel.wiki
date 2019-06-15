@@ -24,11 +24,12 @@ In addition for Raspbian: <code>sudo apt-get install freeglut3-dev</code>
 
 OpenSUSE:
 
-<pre><code>sudo zypper install git cmake fftw3-devel gcc-c++ autoconf automake libtool libusb-1_0-devel libqt5-qtbase-devel libQt5OpenGL-devel libqt5-qtmultimedia-devel libqt5-qttools-devel libQt5Network-devel libQt5Widgets-devel boost-devel alsa-devel pulseaudio opencv-devel libopus-devel bison flex doxygen dkms python-cheetah</code></pre>
+<pre><code>sudo zypper install git cmake fftw3-devel gcc-c++ autoconf automake libtool libusb-1_0-devel libqt5-qtbase-devel libQt5OpenGL-devel libqt5-qtmultimedia-devel libqt5-qttools-devel libQt5Network-devel libqt5-qtwebsockets-devel-32bit libQt5Widgets-devel boost-devel alsa-devel pulseaudio opencv-devel libopus-devel bison flex doxygen dkms python-cheetah</code></pre>
 
 Arch:
 
-<pre><code>sudo pacman -S git cmake gcc pkgconf autoconf automake libtool fftw libusb qt5-base qt5-multimedia qt5-tools boost boost-libs alsa-lib opus pulseaudio bison flex doxygen dkms python-cheetah</code></pre>
+<pre><code>sudo pacman -S git cmake gcc pkgconf autoconf automake libtool fftw libusb qt5-base qt5-multimedia 
+ qt5-websockets qt5-tools boost boost-libs alsa-lib opus pulseaudio bison flex doxygen dkms python-cheetah</code></pre>
 
 <h1>Non-hardware dependencies</h1>
 
@@ -75,11 +76,12 @@ make -j4 install
 
 <h2>Codec2/FreeDV</h2>
 
-<pre><code>sudo apt-get -y install subversion libspeexdsp-dev libsamplerate0-dev
+<pre><code>sudo apt-get -y install libspeexdsp-dev libsamplerate0-dev
 cd /opt/build
-svn co https://svn.code.sf.net/p/freetel/code/codec2-dev@4067 codec2-dev
-cd codec2-dev
-mkdir build; cd build
+git clone https://github.com/drowe67/codec2.git
+cd codec2
+git reset --hard 76a20416d715ee06f8b36a9953506876689a3bd2
+mkdir build_linux; cd build_linux
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..
 make -j4 install
 </code></pre>
@@ -160,7 +162,7 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
 cd LimeSuite
-git reset --hard 59d51d5
+git reset --hard 025ffa1a
 mkdir builddir; cd builddir
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite ..
 make -j4 install
@@ -183,6 +185,7 @@ make -j4 install
 git clone https://github.com/f4exb/libperseus-sdr.git
 cd libperseus-sdr
 git checkout fixes
+git reset --hard afefa23
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libperseus ..
 make
@@ -331,7 +334,7 @@ Commands are:
 git clone https://github.com/f4exb/sdrangel.git
 cd sdrangel
 mkdir build; cd build
-cmake -Wno-dev -DDEBUG_OUTPUT=ON -DBUILD_TYPE=RELEASE -DRX_SAMPLE_24BIT=ON -DMIRISDR_DIR=/opt/install/libmirisdr -DAIRSPY_DIR=/opt/install/libairspy -DAIRSPYHF_DIR=/opt/install/libairspyhf -DBLADERF_DIR=/opt/install/libbladeRF -DHACKRF_DIR=/opt/install/libhackrf -DRTLSDR_DIR=/opt/install/librtlsdr -DLIMESUITE_DIR=/opt/install/LimeSuite -DIIO_DIR=/opt/install/libiio -DCM256CC_DIR=/opt/install/cm256cc -DDSDCC_DIR=/opt/install/dsdcc -DSERIALDV_DIR=/opt/install/serialdv -DMBE_DIR=/opt/install/mbelib -DCODEC2_DIR=/opt/install/codec2 -DPERSEUS_DIR=/opt/install/libperseus -DXTRX_DIR=/opt/install/xtrx-images -DSOAPYSDR_DIR=/opt/install/SoapySDR -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
+cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON -DMIRISDR_DIR=/opt/install/libmirisdr -DAIRSPY_DIR=/opt/install/libairspy -DAIRSPYHF_DIR=/opt/install/libairspyhf -DBLADERF_DIR=/opt/install/libbladeRF -DHACKRF_DIR=/opt/install/libhackrf -DRTLSDR_DIR=/opt/install/librtlsdr -DLIMESUITE_DIR=/opt/install/LimeSuite -DIIO_DIR=/opt/install/libiio -DCM256CC_DIR=/opt/install/cm256cc -DDSDCC_DIR=/opt/install/dsdcc -DSERIALDV_DIR=/opt/install/serialdv -DMBE_DIR=/opt/install/mbelib -DCODEC2_DIR=/opt/install/codec2 -DPERSEUS_DIR=/opt/install/libperseus -DXTRX_DIR=/opt/install/xtrx-images -DSOAPYSDR_DIR=/opt/install/SoapySDR -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
 make -j4 install
 </code></pre>
 
