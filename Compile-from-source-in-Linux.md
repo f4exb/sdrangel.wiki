@@ -1,3 +1,5 @@
+<h2>Instructions</h2>
+
 Compiling from source is done by building a Docker image with the [SDRangel in Docker project](https://github.com/f4exb/sdrangel-docker) more specifically the [SDRangel section](https://github.com/f4exb/sdrangel-docker/tree/master/sdrangel). Note that you may also execute the instructions in the Dockerfile manually although building with Docker will do the same automatically.
 
 <h2>Old instructions</h2>
