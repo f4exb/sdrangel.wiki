@@ -1,6 +1,6 @@
 Compiling from source is done by building a Docker image with the [SDRangel in Docker project](https://github.com/f4exb/sdrangel-docker) more specifically the [SDRangel section](https://github.com/f4exb/sdrangel-docker/tree/master/sdrangel). Note that you may also execute the instructions in the Dockerfile manually although building with Docker will do the same automatically.
 
-<h1>Old instructions</h1>
+<h2>Old instructions</h2>
 
 The procedure descibed here applies to the Linux system and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
 
