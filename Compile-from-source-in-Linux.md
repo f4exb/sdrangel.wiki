@@ -339,7 +339,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DAIRSPY_DIR=/opt/install/libairspy \
 -DAIRSPYHF_DIR=/opt/install/libairspyhf \
 -DBLADERF_DIR=/opt/install/libbladeRF \
--DHACKRF_DIR=/opt/install/libhackrf 
+-DHACKRF_DIR=/opt/install/libhackrf \
 -DRTLSDR_DIR=/opt/install/librtlsdr \
 -DLIMESUITE_DIR=/opt/install/LimeSuite \
 -DIIO_DIR=/opt/install/libiio \
