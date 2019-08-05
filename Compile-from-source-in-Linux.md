@@ -1,10 +1,10 @@
 <h2>Instructions</h2>
 
-Compiling from source is done by building a Docker image with the [SDRangel in Docker project](https://github.com/f4exb/sdrangel-docker) more specifically the [SDRangel section](https://github.com/f4exb/sdrangel-docker/tree/master/sdrangel). Note that you may also execute the instructions in the Dockerfile manually although building with Docker will do the same automatically.
+Compiling from source can be done by building a Docker image with the [SDRangel in Docker project](https://github.com/f4exb/sdrangel-docker) more specifically the [SDRangel section](https://github.com/f4exb/sdrangel-docker/tree/master/sdrangel). Note that you may also execute the instructions in the Dockerfile manually although building with Docker will do the same automatically.
 
 <h2>Instructions for manual build</h2>
 
-The procedure descibed here applies to the Linux system and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
+The procedure described here applies to the Linux system and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
 
 <pre><code>sudo mkdir -p /opt/build
 sudo chown user:users /opt/build
@@ -12,7 +12,7 @@ sudo mkdir -p /opt/install
 sudo chown user:users /opt/install
 </code></pre>
 
-You may change these locations at your will like using your home directory for the sources but it is strongly advised not to use the system directories for installation (<code>/usr, /usr/local</code>) and thus never have to do <code>sudo make install</code>. This is a bad idea as a principle for application software.
+You may change these locations at your will like using your home directory for the sources but it is strongly advised **not** to use the system directories for installation (<code>/usr, /usr/local</code>) and thus never have to do <code>sudo make install</code>. This is a bad idea as a principle for application software.
 
 As a general prerequisite you should have the following packages installed:
 
@@ -33,6 +33,8 @@ Arch:
 
 <h2>Non-hardware dependencies</h2>
 
+These are dependencies, and are required to build SDRangel properly. Since not all of these are distributed in upstream packages (or don't have the tested version upstream), it is required that these are also build from source.
+
 <h3>CM265cc</h3>
 
 <pre><code>cd /opt/build
@@ -40,7 +42,7 @@ git clone https://github.com/f4exb/cm256cc.git
 cd cm256cc
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cm256cc ..
-make -j4 install
+make -j $(nproc) install
 </code></pre>
 
 <h3>MBElib</h3>
@@ -51,7 +53,7 @@ cd mbelib
 git reset --hard e2d84c1
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/mbelib ..
-make -j4 install
+make -j $(nproc) install
 </code></pre>
 
 <h3>SerialDV</h3>
@@ -61,7 +63,7 @@ git clone https://github.com/f4exb/serialDV.git
 cd serialDV
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/serialdv ..
-make -j4 install
+make -j $(nproc) install
 </code></pre>
 
 <h3>DSDcc</h3>
@@ -71,7 +73,7 @@ git clone https://github.com/f4exb/dsdcc.git
 cd dsdcc
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/dsdcc -DUSE_MBELIB=ON -DLIBMBE_INCLUDE_DIR=/opt/install/mbelib/include -DLIBMBE_LIBRARY=/opt/install/mbelib/lib/libmbe.so -DLIBSERIALDV_INCLUDE_DIR=/opt/install/serialdv/include/serialdv -DLIBSERIALDV_LIBRARY=/opt/install/serialdv/lib/libserialdv.so ..
-make -j4 install
+make -j $(nproc) install
 </code></pre>
 
 <h3>Codec2/FreeDV</h3>
@@ -82,15 +84,21 @@ git clone https://github.com/drowe67/codec2.git
 cd codec2
 git reset --hard 76a20416d715ee06f8b36a9953506876689a3bd2
 mkdir build_linux; cd build_linux
-cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..
-make -j4 install
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..git cmake g++ pkg-config autoconf automake libtool libfftw3-dev libusb-1.0-0-dev libusb-dev qt5-default qtbase5-dev qtchooser libqt5multimedia5-plugins qtmultimedia5-dev libqt5websockets5-dev qttools5-dev qttools5-dev-tools libqt5opengl5-dev qtbase5-dev libboost-all-dev libasound2-dev pulseaudio libopencv-dev libxml2-dev bison flex ffmpeg libavcodec-dev libavformat-dev libopus-dev
+make -j $(nproc) install
 </code></pre>
 
 <h2>Hardware dependencies</h2>
 
-You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the directories that correspond to your hardware.
+You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the directories that correspond to your hardware. 
+
+For those installations instructions that include something similar to: <code>-DINSTALL_UDEV_RULE=OFF</code> this will not install the [udev](https://wiki.debian.org/udev) rules (since you aren't running as root), but this may cause the hardware not to function if this is the first time you are installing that specific library.
+
+Specific versions of packages listed are the ones developers have tested, and are known to work. If you are a developer, and know that more up to date libraries also work.
 
 <h3>Airspy</h3>
+
+Version 1.0.9; Sep 24, 2016
 
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/host.git libairspy
@@ -113,6 +121,8 @@ make -j4 install
 
 <h3>RTL-SDR</h3>
 
+Not the official osmocom.org repo, but the official librtlsdr version from Feb 14, 2017
+
 <pre><code>cd /opt/build
 git clone https://github.com/librtlsdr/librtlsdr.git
 cd librtlsdr
@@ -124,18 +134,22 @@ make -j4 install
 
 <h3>Pluto SDR</h3>
 
+Version 0.17, Jan 10, 2019
+
 <pre><code>cd /opt/build
 git clone https://github.com/analogdevicesinc/libiio.git
 cd libiio
-git reset --hard 5bdc242 # this is v0.17
+git reset --hard 5bdc242
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OFF ..
 make -j4 install
 </code></pre>
 
-Please note that you will need version 0.29 of the firmware.
+Please note that you will need version 0.29 (or higher) of the firmware.
 
 <h3>BladeRF all versions</h3>
+
+Version 2018.08, Aug 30, 2018
 
 <pre><code>cd /opt/build
 git clone https://github.com/Nuand/bladeRF.git
@@ -148,6 +162,8 @@ make -j4 install
 
 <h3>HackRF</h3>
 
+Feb 28, 2017
+
 <pre><code>cd /opt/build
 git clone https://github.com/mossmann/hackrf.git
 cd hackrf/host
@@ -158,6 +174,8 @@ make -j4 install
 </code></pre>
 
 <h3>LimeSDR</h3>
+
+Release v19.01.0, Feb 8 2019
 
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
@@ -170,6 +188,8 @@ make -j4 install
 
 <h3>AirspyHF</h3>
 
+Oct 5 2018
+
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyhf
 cd airspyhf
@@ -180,6 +200,8 @@ make -j4 install
 </code></pre>
 
 <h3>Perseus</h3>
+
+Apr 21 2019
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/libperseus-sdr.git
@@ -355,8 +377,28 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 make -j4 install
 </code></pre>
 
+<h2>Developer Docs</h2>
+
+There is always a balance between spending time working on developer documentation and a focus on getting functional software. SDRAngel developers (like most developers) give working software a higher priority than comprehensive documentation. End user documentation is found on this wiki. Developer documentation is created on your machine. To do this, ensure that these additional packages are installed before the additional <code>cmake</code> step above.
+
+<pre><code>sudo apt-get update && sudo apt-get -y install doxygen graphviz </code></pre>
+
+then during the cmake, you should see an additional message:
+<code><pre>-- added optional 'make dev_docs' for developer documentation generation</code></pre>
+
+now you have an additional make target, <code>make dev_docs</code>; which will take 5-10 minutes and build up developer docs; to allow you better understand the SDRangel codebase. From here you can examine classes, files, and source.
+
+For those interested in adding new devices, start with (search for):
+  - <code>DeviceSampleSink</code>  & <code>DeviceSampleSource</code> classes
+
+For those interested in adding new modulators or demodulators, start with (search for):
+  - <code>BasebandSampleSink</code> and <code>BasebandSampleSource</code> classes
+
+For those interested in helping with additional documentation, check out the <code>dox.warn</code> file in the build directory for various symbols, parameters and arguments, which need documentation. This would be a good way for anyone to get familiar with the code base before actually contributing code changes.
+
 <h3>Run SDRangel</h3>
 
 For the GUI variant in a terminal do <code>/opt/install/sdrangel/bin/sdrangel</code>
 
-For the server variant check the Wiki pages "SDRangel server with supervisor ..." corresponding to your Linux distribution
+For the server variant check the Wiki pages "SDRangel server with supervisor ..." corresponding to your Linux distribution. These docs will end up in your build directory, and can be viewed with your favorite browser:
+<code><pre>firefox ./dev_docs/index.html</code></pre>
