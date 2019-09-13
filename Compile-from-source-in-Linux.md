@@ -84,7 +84,7 @@ git clone https://github.com/drowe67/codec2.git
 cd codec2
 git reset --hard 76a20416d715ee06f8b36a9953506876689a3bd2
 mkdir build_linux; cd build_linux
-cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..git cmake g++ pkg-config autoconf automake libtool libfftw3-dev libusb-1.0-0-dev libusb-dev qt5-default qtbase5-dev qtchooser libqt5multimedia5-plugins qtmultimedia5-dev libqt5websockets5-dev qttools5-dev qttools5-dev-tools libqt5opengl5-dev qtbase5-dev libboost-all-dev libasound2-dev pulseaudio libopencv-dev libxml2-dev bison flex ffmpeg libavcodec-dev libavformat-dev libopus-dev
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..
 make -j $(nproc) install
 </code></pre>
 
