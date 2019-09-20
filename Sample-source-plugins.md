@@ -14,6 +14,10 @@ This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF
 
 This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF 2.0 micro (second generation) device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerf2input/readme.md)
 
+## File input plugin
+
+This plugin is used to read the I/Q data from a file previously saved with the record option (`.sdriq` format). The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/samplesource/fileinput)
+
 ## FunCube Dongle (FCD) Pro input plugin
 
 This plugin is used to get the I/Q data from a FCD Pro device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/fcdpro/readme.md)
