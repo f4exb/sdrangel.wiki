@@ -40,6 +40,7 @@ These are dependencies, and are required to build SDRangel properly. Since not a
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/cm256cc.git
 cd cm256cc
+git reset --hard f21e8bc1e9afdb0b28672743dcec111aec1d32d9
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cm256cc ..
 make -j $(nproc) install
@@ -50,7 +51,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/szechyjs/mbelib.git
 cd mbelib
-git reset --hard e2d84c1
+git reset --hard 9a04ed5c78176a9965f3d43f7aa1b1f5330e771f
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/mbelib ..
 make -j $(nproc) install
@@ -61,6 +62,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/serialDV.git
 cd serialDV
+git reset --hard "v1.1.4"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/serialdv ..
 make -j $(nproc) install
@@ -71,6 +73,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/dsdcc.git
 cd dsdcc
+git reset --hard "v1.8.6"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/dsdcc -DUSE_MBELIB=ON -DLIBMBE_INCLUDE_DIR=/opt/install/mbelib/include -DLIBMBE_LIBRARY=/opt/install/mbelib/lib/libmbe.so -DLIBSERIALDV_INCLUDE_DIR=/opt/install/serialdv/include/serialdv -DLIBSERIALDV_LIBRARY=/opt/install/serialdv/lib/libserialdv.so ..
 make -j $(nproc) install
@@ -103,7 +106,7 @@ Version 1.0.9; Sep 24, 2016
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/host.git libairspy
 cd libairspy
-git reset --hard 5c86e53
+git reset --hard bfb667080936ca5c2d23b3282f5893931ec38d3f
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspy ..
 make -j4 install
@@ -124,9 +127,9 @@ make -j4 install
 Not the official osmocom.org repo, but the official librtlsdr version from Feb 14, 2017
 
 <pre><code>cd /opt/build
-git clone https://github.com/librtlsdr/librtlsdr.git
+git clone https://github.com/osmocom/rtl-sdr.git librtlsdr
 cd librtlsdr
-git reset --hard c7d970a
+git reset --hard be1d1206bfb6e6c41f7d91b20b77e20f929fa6a7
 mkdir build; cd build
 cmake -Wno-dev -DDETACH_KERNEL_DRIVER=ON -DCMAKE_INSTALL_PREFIX=/opt/install/librtlsdr ..
 make -j4 install
@@ -139,7 +142,7 @@ Version 0.17, Jan 10, 2019
 <pre><code>cd /opt/build
 git clone https://github.com/analogdevicesinc/libiio.git
 cd libiio
-git reset --hard 5bdc242
+git reset --hard 826563e41b5ce9890b75506f672017de8d76d52d
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OFF ..
 make -j4 install
@@ -154,7 +157,7 @@ Version 2018.08, Aug 30, 2018
 <pre><code>cd /opt/build
 git clone https://github.com/Nuand/bladeRF.git
 cd bladeRF/host
-git reset --hard 32058c4
+git reset --hard "2019.07"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libbladeRF -DINSTALL_UDEV_RULES=OFF ..
 make -j4 install
@@ -162,12 +165,10 @@ make -j4 install
 
 <h3>HackRF</h3>
 
-Feb 28, 2017
-
 <pre><code>cd /opt/build
 git clone https://github.com/mossmann/hackrf.git
 cd hackrf/host
-git reset --hard 9bbbbbf
+git reset --hard "v2018.01.1"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libhackrf -DINSTALL_UDEV_RULES=OFF ..
 make -j4 install
@@ -180,7 +181,7 @@ Release v19.01.0, Feb 8 2019
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
 cd LimeSuite
-git reset --hard 025ffa1a
+git reset --hard "v19.01.0"
 mkdir builddir; cd builddir
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite ..
 make -j4 install
@@ -188,12 +189,10 @@ make -j4 install
 
 <h3>AirspyHF</h3>
 
-Oct 5 2018
-
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyhf
 cd airspyhf
-git reset --hard 075b8f9
+git reset --hard "1.1.5"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspyhf ..
 make -j4 install
@@ -207,7 +206,7 @@ Apr 21 2019
 git clone https://github.com/f4exb/libperseus-sdr.git
 cd libperseus-sdr
 git checkout fixes
-git reset --hard afefa23
+git reset --hard afefa23e3140ac79d845acb68cf0beeb86d09028
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libperseus ..
 make
@@ -240,7 +239,7 @@ First let's compile the main SoapySDR stuff:
 <pre><code>cd /opt/build
 git clone https://github.com/pothosware/SoapySDR.git
 cd SoapySDR
-git reset --hard 5838bc9
+git reset --hard "soapy-sdr-0.7.1"
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR ..
 make -j4 install
@@ -287,7 +286,7 @@ cp /opt/install/LimeSuite/lib/SoapySDR/modules0.7/libLMS7Support.so /opt/install
 cd /opt/build
 git clone https://github.com/pothosware/SoapyRemote.git
 cd SoapyRemote
-git reset --hard 4f5d717
+git reset --hard "soapy-remote-0.5.1"
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
 make -j4 install
@@ -332,9 +331,9 @@ ln -s libmirsdrapi-rsp.so.2 libmirsdrapi-rsp.so
 Then clone, build and install the support library like this:
 
 <pre><code>cd /opt/build
-git clone https://github.com/pothosware/SoapySDRPlay.git or
-git clone /shared/softs/SoapySDRPlay
+git clone https://github.com/pothosware/SoapySDRPlay.git
 cd SoapySDRPlay
+git reset --hard "soapy-sdrplay-0.2.0"
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR -DLIBSDRPLAY_INCLUDE_DIRS=/opt/install/libsdrplay/include -DLIBSDRPLAY_LIBRARIES=/opt/install/libsdrplay/lib/libmirsdrapi-rsp.so -DSOAPY_SDR_INCLUDE_DIR=/opt/install/SoapySDR/include -DSOAPY_SDR_LIBRARY=/opt/install/SoapySDR/lib/libSoapySDR.so ..
 make -j4 install
