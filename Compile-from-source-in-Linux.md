@@ -101,8 +101,6 @@ Specific versions of packages listed are the ones developers have tested, and ar
 
 <h3>Airspy</h3>
 
-Version 1.0.9; Sep 24, 2016
-
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/host.git libairspy
 cd libairspy
@@ -124,8 +122,6 @@ make -j4 install
 
 <h3>RTL-SDR</h3>
 
-Not the official osmocom.org repo, but the official librtlsdr version from Feb 14, 2017
-
 <pre><code>cd /opt/build
 git clone https://github.com/osmocom/rtl-sdr.git librtlsdr
 cd librtlsdr
@@ -136,8 +132,6 @@ make -j4 install
 </code></pre>
 
 <h3>Pluto SDR</h3>
-
-Version 0.17, Jan 10, 2019
 
 <pre><code>cd /opt/build
 git clone https://github.com/analogdevicesinc/libiio.git
@@ -151,8 +145,6 @@ make -j4 install
 Please note that you will need version 0.29 (or higher) of the firmware.
 
 <h3>BladeRF all versions</h3>
-
-Version 2018.08, Aug 30, 2018
 
 <pre><code>cd /opt/build
 git clone https://github.com/Nuand/bladeRF.git
@@ -176,8 +168,6 @@ make -j4 install
 
 <h3>LimeSDR</h3>
 
-Release v19.01.0, Feb 8 2019
-
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
 cd LimeSuite
@@ -199,8 +189,6 @@ make -j4 install
 </code></pre>
 
 <h3>Perseus</h3>
-
-Apr 21 2019
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/libperseus-sdr.git
