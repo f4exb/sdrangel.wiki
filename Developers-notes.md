@@ -42,7 +42,7 @@ Needs refactoring to match the Tx design described next
 
 <h3>Tx path</h3>
 
-This is when issue #438 is implemented
+Since v4.12.0
 
 ![SDRangel Tx flow](./images/developer/SDRangelFlowTx.png)
 
