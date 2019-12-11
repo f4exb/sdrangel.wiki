@@ -46,10 +46,6 @@ This plugin is used to get the I/Q data from a PlutoSDR device in Rx mode. The u
 
 This plugin is used to get the I/Q data from a RTL-SDR device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/rtlsdr/readme.md)
 
-## SDRdaemon source plugin
-
-This plugin is used to get the I/Q data from a remote SDRangel instance running the Daemon sink channel plugin over UDP with FEC protection. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrdaemonsource/readme.md). Please note that this works in Linux only.
-
 ## SDRplay RSP1
 
 This plugin is used to get the I/Q data from a SDRplay RSP1 device. Please note that it works in Linux only. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/sdrplay/readme.md)
