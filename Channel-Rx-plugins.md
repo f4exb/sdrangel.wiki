@@ -47,12 +47,6 @@ This plugin has no audio output and is used to visualize and analyze signals. It
 
 Note that the old Channel Analyzer plugin was decommissioned in favor of the "New Generation" NG suffixed plugin that was renamed simply "Channel Analyzer"
 
-## Remote sink plugin
-
-This plugin sends I/Q samples from the baseband via UDP to a distant network end point. It can use FEC protection to prevent possible data loss inherent to UDP protocol. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/remotesink/readme.md)
-
-The code of this plugin has been migrated from the former SDRdaemon project.
-
 ## Local sink plugin
 
 This plugin sends I/Q samples from the baseband to a Local Input plugin source in another device set. It is basically the same as the Remote Sink channel plugin but pipes the samples internally instead of sending them over the network. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/localsink/readme.md)
