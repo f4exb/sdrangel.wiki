@@ -24,11 +24,6 @@ OpenSUSE (use at your own risk):
 
 <pre><code>sudo zypper install git cmake fftw3-devel gcc-c++ autoconf automake libtool libusb-1_0-devel libqt5-qtbase-devel libQt5OpenGL-devel libqt5-qtmultimedia-devel libqt5-qttools-devel libQt5Network-devel libqt5-qtwebsockets-devel-32bit libQt5Widgets-devel boost-devel alsa-devel pulseaudio opencv-devel libopus-devel bison flex doxygen dkms python-cheetah</code></pre>
 
-Arch (use at your own risk):
-
-<pre><code>sudo pacman -S git cmake gcc pkgconf autoconf automake libtool fftw libusb qt5-base qt5-multimedia 
- qt5-websockets qt5-tools boost boost-libs alsa-lib opus pulseaudio bison flex doxygen dkms python-cheetah</code></pre>
-
 <h2>Non-hardware dependencies</h2>
 
 These are dependencies, and are required to build SDRangel properly. Since not all of these are distributed in upstream packages (or don't have the tested version upstream), it is required that these are also build from source.
