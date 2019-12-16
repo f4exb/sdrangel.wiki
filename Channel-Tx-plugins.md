@@ -4,6 +4,14 @@ These plugins live on the transmission (Tx) side. Plugins can be used as a sink 
 
 The plugins documented here are:
 
+## File source plugin
+
+This plugin can be used to read I/Q samples from a file recorded in `.sdriq` format. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/filesource/readme.md) 
+
+## Local source plugin
+
+This plugin is used to retrieve the samples sent from another device set in the same instance of SDRangel that uses a local output plugin. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/localsource/readme.md) 
+
 ## AM modulator plugin
 
 This plugin is used to produce a relatively narrowband (1 to 40 kHz) AM modulated signal. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modam/readme.md)
@@ -11,6 +19,10 @@ This plugin is used to produce a relatively narrowband (1 to 40 kHz) AM modulate
 ## ATV modulator plugin
 
 This plugin is used to produce analog TV signals suitable for Amateur TeleVision. Some of the standards are compatible with commercial analog TV sets (PAL 625 lines and PAL 535 lines). Images are gray scale (Black and White) and there is no sound carrier. Low refresh rates (FPS) and small number of lines are implemented to support NBTV (Narrow Band TV). Interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modatv/readme.md)
+
+## FreeDV modulator plugin
+
+This plugin can be used to generate a signal using the FreeDV digital mode (see: https://freedv.org). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modfreedv/readme.md)
 
 ## NFM modulator plugin
 
@@ -23,6 +35,10 @@ This plugin is used to produce SSB (or DSB, or CW) signal often used by Amateur 
 ## WFM modulator plugin
 
 This plugin is used to produce a wide band FM signal (1 to 250 kHz) with deviation up to 100kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modwfm/readme.md)
+
+## Remote source plugin
+
+This plugin can be used to receive samples from a distant instance of SDRangel that uses the remote output plugin to send its samples over the network. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/renotesource/readme.md)
 
 ## UDP source plugin
 
