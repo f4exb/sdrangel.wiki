@@ -30,7 +30,7 @@ This plugin is used to send the I/Q data to another device set in the same insta
 
 This plugin is used to send the I/Q data to the transmitter (Tx) side of a PlutoSDR device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/plutosdroutput/readme.md)
 
-## Remote output
+## Remote output plugin
 
 This plugin is used to send the generated I/Q data to a remote SDRangel instance where a remote source channel is receiving the smaples. Transmission is done over UDP with FEC protection against possible lost blocks. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/remoteoutput/readme.md).
 
