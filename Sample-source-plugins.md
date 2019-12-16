@@ -2,21 +2,21 @@
 
 I/Q samples to be processed in SDRangel are retrieved from a hardware device, a file or the network using plugins. The plugins documented here are:
 
+## Airspy
+
+This plugin is used to get the I/Q data from an Airspy device. User interface is not documented.
+
 ## AirspyHF plugin
 
 This plugin is used to get the I/Q data from an AirspyHF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/airspyhf/readme.md)
 
-## BladeRF classic Input plugin
+## BladeRF classic (v1) Input plugin
 
 This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF classic (v.1 or first generation) device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerf1input/readme.md)
 
 ## BladeRF 2.0 micro Input plugin
 
 This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF 2.0 micro (second generation) device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerf2input/readme.md)
-
-## File input plugin
-
-This plugin is used to read the I/Q data from a file previously saved with the record option (`.sdriq` format). The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/samplesource/fileinput)
 
 ## FunCube Dongle (FCD) Pro input plugin
 
@@ -26,13 +26,25 @@ This plugin is used to get the I/Q data from a FCD Pro device. The user interfac
 
 This plugin is used to get the I/Q data from a FCD Pro+ device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/fcdproplus/readme.md)
 
+## File input plugin
+
+This plugin is used to read the I/Q data from a file previously saved with the record option (`.sdriq` format). The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/samplesource/fileinput)
+
 ## HackRF Input plugin
 
 This plugin is used to get the I/Q data from a HackRF device in Rx mode. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/hackrfinput/readme.md)
 
+## KiwiSDR plugin
+
+This plugin is used to get the I/Q data from a distant KiwiSDR server in I/Q mode (limited to 12 kS/s sample rate). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/kiwisdr/readme.md)
+
 ## LimeSDR Input plugin
 
 This plugin is used to get the I/Q data from a LimeSDR device in Rx mode. Both Rx channels can run concurrently in the same instance of SDRangel. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/limesdrinput/readme.md)
+
+## Local Input plugin
+
+This plugin is used to get the I/Q data from another stream (device set) in the same instance of SDRangel. The source device set must have a Local sink channel to get the samples from. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/localinput/readme.md)
 
 ## Perseus plugin
 
@@ -41,6 +53,10 @@ This plugin is used to get the I/Q data from a Perseus device. The user interfac
 ## PlutoSDR Input plugin
 
 This plugin is used to get the I/Q data from a PlutoSDR device in Rx mode. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/plutosdrinput/readme.md)
+
+## Remote input plugin
+
+This plugin is used to get the I/Q data from a distant instance of SDRangel. This instance must have a remote sink channel defined to which the remote input is connected. Transfer uses UDP packets with FEC to recover possible lost blocks. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/remoteinput/readme.md)
 
 ## RTL-SDR plugin
 
@@ -54,20 +70,11 @@ This plugin is used to get the I/Q data from a SDRplay RSP1 device. Please note 
 
 This input sample source plugin gets its samples from a device interfaced with [SoapySDR](https://github.com/pothosware/SoapySDR/wiki). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/soapysdrinput/readme.md)
 
-## XTRX input plugin
-
-This plugin is used to get the I/Q data from a  XTRX device. Support is experimental, designed for Linux and available only from source. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/xtrxinput/readme.md)
-
-
 ## Test source plugin
 
 This plugin does not connect to any device. Instead it generates samples on its own for various testing purposes in the rest of the application. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/testsource/readme.md)
 
-## File source plugin
+## XTRX input plugin
 
-This plugin does not connect to any device either. It takes the sample stream from a record file previously recorded with the record button on the other plugins or the File sink plugin. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/filesource/readme.md)
-
-## Undocumented yet plugin
-
-  - Airspy
+This plugin is used to get the I/Q data from a  XTRX device. Support is experimental, designed for Linux and available only from source. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/xtrxinput/readme.md)
 
