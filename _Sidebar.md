@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Quick start](./Quick-start)
-  * [SDRangel pictures and videos](./SDRangel-pictures-and-videos)
+  * [Pictures and videos](./SDRangel-pictures-and-videos)
   * Audio related
     * [Audio management](./Audio-management)
     * [Networking audio](./Networking-audio)
