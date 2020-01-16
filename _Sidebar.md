@@ -6,7 +6,7 @@
     * [Networking audio](./Networking-audio)
     * [WSJT X](./WSJT-X)
   * Advanced
-    * [Compile from source in Linux](./Compile-from-source-in-Linux)
+    * [Compile in Linux](./Compile-from-source-in-Linux)
     * [Developers notes](./Developers-notes)
   * Plugins
     * [Channel Rx plugins](./Channel-Rx-plugins)
