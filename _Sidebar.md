@@ -1,4 +1,3 @@
-# Toto  
   * [Home](./Home)
   * [Quick start](./Quick-start)
   * [Pictures and videos](./SDRangel-pictures-and-videos)
