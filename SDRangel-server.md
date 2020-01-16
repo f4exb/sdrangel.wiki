@@ -40,7 +40,7 @@ To start the server and the client you may use the `run.sh` script available in 
 
 # Controlling the process with supervisor - obsolete way
 
-Supervisor is a Python package that makes it very easy to manage processes using a simple web interface. Docker way is preferred but this section is kept in case Docker cannot be used for some (good!) reason.
+Supervisor is a Python package that makes it very easy to manage processes using a simple web interface. Docker way is preferred but this section is kept in case Docker cannot be used for some good reason. "I don't like Docker" and variants are not good reasons.
 
 * [OpenSUSE](https://github.com/f4exb/sdrangel/wiki/SDRangel-server-with-supervisor-in-OpenSUSE)
 * [Arch Linux](https://github.com/f4exb/sdrangel/wiki/SDRangel-server-with-supervisor-in-Arch-Linux)
