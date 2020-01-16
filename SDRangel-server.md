@@ -17,7 +17,7 @@ The main motivations are:
 * be used in sophisticated remote transponders or repeaters in a headless server configuration.
 * possibility to use Docker technology to host SDRangel server instances in a distributed environment.
 
-This is distributed only in Linux packages.
+This is distributed only in Linux packages. A Docker image exists for ARM 64 bit devices (see next).
 
 # Hardware requirements
 
