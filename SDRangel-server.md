@@ -27,7 +27,7 @@ Most users will want to run the server variant on ARM based SBCs like the Raspbe
   - Pine A64 with [Arch Linux](https://archlinuxarm.org/platforms/armv8/allwinner/pine64)
   - RockPro64 with the provided [Ubuntu 18.04 minimalist](http://wiki.pine64.org/index.php/ROCKPro64_Software_Release)
 
-# Server and client deployment with Docker image - recommended way
+# Server and client deployment with Docker images - recommended way
 
 armv8 images are available (thus for ARM 64 bit based devices) at Docker Hub: 
   - Server: https://hub.docker.com/r/f4exb06/sdrangelsrv/tags Note that you have to tag the server image as `sdrangel/server16:latest` to be able to run it using the `run.sh` script with default options (see next).
