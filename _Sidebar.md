@@ -11,8 +11,8 @@
   * Plugins
     * [Channel Rx plugins](./Channel-Rx-plugins)
     * [Channel Tx plugins](./Channel-Tx-plugins)
-    * [Sample sink plugins](./Sample-sink-plugins)
-    * [Sample source plugins](./Sample-source-plugins)
+    * [Device Rx plugins](./Sample-source-plugins)
+    * [Device Tx plugins](./Sample-sink-plugins)
   * Server and API
     * [SDRangel server](./SDRangel-server)
     * [Web (http) REST API](./Web-(http)-REST-API)
