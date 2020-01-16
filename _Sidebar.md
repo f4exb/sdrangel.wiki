@@ -15,10 +15,5 @@
     * [Sample source plugins](./Sample-source-plugins)
   * Server and API
     * [SDRangel server](./SDRangel-server)
-    * [Reverse API](./Reverse-API)
     * [Web (http) REST API](./Web-(http)-REST-API)
-    * Obsolete/Archive
-      * [SDRangel server with supervisor in Arch Linux](./SDRangel-server-with-supervisor-in-Arch-Linux)
-      * [SDRangel server with supervisor in OpenSUSE](./SDRangel-server-with-supervisor-in-OpenSUSE)
-      * [SDRangel server with supervisor in Raspbian](./SDRangel-server-with-supervisor-in-Raspbian)
-      * [SDRangel server with supervisor in Ubuntu](./SDRangel-server-with-supervisor-in-Ubuntu)
+    * [Reverse API](./Reverse-API)
