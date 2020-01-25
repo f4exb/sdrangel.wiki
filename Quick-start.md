@@ -5,7 +5,7 @@ If you do not have the Visual C++ runtime already installed you will have to ins
 <h2>Invoke the program</h2>
 
   - In Linux when compiled from source as per instructions type this command in a terminal: `/opt/install/sdrangel/bin/sdrangel`
-  - In Linux when using the binary distributions type this command in a terminal: `/opt/sdrangel/bin/sdrangel`
+  - In Linux when using the binary distributions an icon should appear in the menu. The binary is in `/usr/bin` so it can also run as `sdrangel` command in a terminal. However if you run in a terminal you have to allow access to the libraries that are not in the standard path by typing `export LD_LIBRARY_PATH=/usr/lib/sdrangel` before running the `sdrangel` command 
   - In Windows from the unzipped archive double click on `sdrangel.exe`
 
 <h2>Run the program</h2>
