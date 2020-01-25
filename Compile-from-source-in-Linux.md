@@ -164,7 +164,7 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
 cd LimeSuite
-git reset --hard "v19.01.0"
+git reset --hard 6159754269a45e3d2c6b355285f501261ec5b34e
 mkdir builddir; cd builddir
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite ..
 make -j4 install
