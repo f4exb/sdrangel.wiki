@@ -370,9 +370,11 @@ For those interested in adding new modulators or demodulators, start with (searc
 
 For those interested in helping with additional documentation, check out the <code>dox.warn</code> file in the build directory for various symbols, parameters and arguments, which need documentation. This would be a good way for anyone to get familiar with the code base before actually contributing code changes.
 
+These docs will end up in your build directory, and can be viewed with your favorite browser:
+<code><pre>firefox ./dev_docs/index.html</code></pre>
+
 <h3>Run SDRangel</h3>
 
 For the GUI variant in a terminal do <code>/opt/install/sdrangel/bin/sdrangel</code>
 
-For the server variant check the Wiki pages "SDRangel server with supervisor ..." corresponding to your Linux distribution. These docs will end up in your build directory, and can be viewed with your favorite browser:
-<code><pre>firefox ./dev_docs/index.html</code></pre>
+For the server variant the best is to use Docker particularly in the `armv8` architecture. It is also possible to use supervisor see the Wiki pages "SDRangel server with supervisor...".
