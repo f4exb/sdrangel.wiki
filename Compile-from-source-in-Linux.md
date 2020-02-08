@@ -4,7 +4,7 @@ Compiling from source can be done by building a Docker image with the [SDRangel 
 
 <h2>Instructions for manual build</h2>
 
-The procedure described here applies to the Linux system with an Ubuntu 18.04 distribution and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
+Compiling from source is assumed to be done in a Linux system with an Ubuntu 18.04 distribution and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
 
 <pre><code>sudo mkdir -p /opt/build
 sudo chown user:users /opt/build
