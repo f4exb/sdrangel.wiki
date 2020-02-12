@@ -2,6 +2,10 @@
 
 If you do not have the Visual C++ runtime already installed you will have to install the Visual C++ runtime environment `vc_redist.x64.exe` from [Microsoft](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads).
 
+<h2>Linux udev rules</h2>
+
+Your hardware will not be accessible if the udev rules are not set. It may or may not be the case depending on the interaction with other installation procedure. In any case you may want to check [this repository](https://github.com/f4exb/sdrangel-docker/tree/master/udev-rules) where rules for all hardware known to SDRangel are stored.
+
 <h2>Invoke the program</h2>
 
   - In Linux when compiled from source as per instructions type this command in a terminal: `/opt/install/sdrangel/bin/sdrangel`
