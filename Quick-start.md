@@ -4,7 +4,7 @@ If you do not have the Visual C++ runtime already installed you will have to ins
 
 <h2>Linux udev rules</h2>
 
-Your hardware will not be accessible if the udev rules are not set. It may or may not be the case depending on the interaction with other installation procedure. In any case you may want to check [this repository](https://github.com/f4exb/sdrangel-docker/tree/master/udev-rules) where rules for all hardware known to SDRangel are stored.
+Your hardware will not be accessible if the udev rules are not set. It may or may not be the case depending on the interaction with other installation procedures. In any case you may want to check [this repository](https://github.com/f4exb/sdrangel-docker/tree/master/udev-rules) where rules for all hardware known to SDRangel are stored.
 
 <h2>Invoke the program</h2>
 
