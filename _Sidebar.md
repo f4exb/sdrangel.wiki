@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Quick start](./Quick-start)
   * [Pictures and videos](./SDRangel-pictures-and-videos)
+  * Compile in Linux](./Compile-from-source-in-Linux)
   * Audio related
     * [Audio management](./Audio-management)
     * [Networking audio](./Networking-audio)
@@ -11,7 +12,6 @@
     * [Device Rx plugins](./Sample-source-plugins)
     * [Device Tx plugins](./Sample-sink-plugins)
   * Advanced
-    * [Compile in Linux](./Compile-from-source-in-Linux)
     * [Developers notes](./Developers-notes)
   * Server and API
     * [SDRangel server](./SDRangel-server)
