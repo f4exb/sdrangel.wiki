@@ -9,6 +9,7 @@
     * [Networking audio](./Networking-audio)
     * [WSJT X](./WSJT-X)
   * Plugins
+    * [Channel plugins with special conditions](./Channel-plugins-with-special-conditions)
     * [Channel Rx plugins](./Channel-Rx-plugins)
     * [Channel Tx plugins](./Channel-Tx-plugins)
     * [Plugins for special devices](./Plugins-for-special-devices)
