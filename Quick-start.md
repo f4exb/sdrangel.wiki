@@ -1,18 +1,69 @@
-<h2>Prerequisite for Windows distribution</h2>
+<h2>Getting the program</h2>
+
+<h3>Compiling from source</h3>
+
+This is one of the recommended ways. Instructions assume the operating system is Linux with a Ubuntu 18.04 distribution. Detailed instructions can be found [here](https://github.com/f4exb/sdrangel/wiki/Compile-from-source-in-Linux). 
+
+<h3>Building a Docker image</h3>
+
+This is the other recommended way and applies to a Linux system with Docker installed. The Docker files and help scripts are found in the [sdrangel-docker](https://github.com/f4exb/sdrangel-docker) ancillary project more specifically in the `sdrangel` folder. This saves you the hassle to build manually from source and as images are regularly built with the Dockerfile it follows the most up to date recipe. 
+
+<h3>Installing a binary distribution (WIP)</h3>
+
+This applies when neither of the two previous possibilities apply. Although it is possible to build an installer for Windows on your own system most Windows users will rather use the distributed installer. For each release from the `master` branch the CI/CD system will ship two archives for the corresponding release in the [releases](https://github.com/f4exb/sdrangel/releases) section.
+
+<h4>Installer for Windows 10</h4>
+
+The binary is built at CI/CD premises on a Windows server 2016 VM with MSVC 2017 and thus applies in this context which also encompasses Windows 10 for the desktop environments. This does not apply to any other flavor of Windows.
+
+The archive is a self extracting installer *sdrangel-&lt;vesion&gt;-win64.exe* that you invoke by double clicking on the downloaded copy. You have to follow the different menus to install the program in a default location or a different location of your choice.
+
+<h4>Archive for Linux Ubuntu 18.04</h4>
+
+The binary is built at CI/CD premises on a Linux Ubuntu 18.04 VM using gcc and thus applies in this context. This does not apply to any other Linux distribution including other releases of Ubuntu.
+
+The archive is a tar gzipped archive *sdrangel-&lt;run&gt;-master.tar.gz* of a *sdrangel-&lt;run&gt;-master* directory where the following files can be found:
+  - *sdrangel_&lt;version&gt;-amd64.deb* is a Debian package that can be installed with *sudo apt-get install sdrangel_&lt;version&gt;-amd64.deb* command. Occasionnally after this command you may have to force the installation of dependencies with the *sudo apt-get -f install* command.
+  - *sdrangel_&lt;version&gt;-amd64.changes* is a formatted text file with the changelog and other pieces of information related to the release. You may find a MD5 checksum of the files contained in the release.
+  - *sdrangel_&lt;version&gt;-amd64.buildinfo* is a list of all dependencies and environment variables used during the build
+  - *sdrangel_&lt;version&gt;-amd64.build* is the complete log of the build  
+
+<h2>Before you run</h2>
+
+<h3>Prerequisite for Windows distribution</h3>
 
 If you do not have the Visual C++ runtime already installed you will have to install the Visual C++ runtime environment `vc_redist.x64.exe` from [Microsoft](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads).
 
-<h2>Linux udev rules</h2>
+<h3>Linux udev rules</h3>
 
-Your hardware will not be accessible if the udev rules are not set. It may or may not be the case depending on the interaction with other installation procedures. In any case you may want to check [this repository](https://github.com/f4exb/sdrangel-docker/tree/master/udev-rules) where rules for all hardware known to SDRangel are stored.
+Your hardware will not be accessible if the udev rules are not set. It may or may not be the case depending on the interaction with other programs installation procedures. In any case you may want to check [this repository](https://github.com/f4exb/sdrangel-docker/tree/master/udev-rules) where rules for all hardware known to SDRangel are stored.
 
 <h2>Invoke the program</h2>
 
-  - In Linux when compiled from source as per instructions type this command in a terminal: `/opt/install/sdrangel/bin/sdrangel`
-  - In Linux when using the binary distributions an icon should appear in the menu. The binary is in `/usr/bin` so it can also run as `sdrangel` command in a terminal. However if you run in a terminal you have to allow access to the libraries that are not in the standard path by typing `export LD_LIBRARY_PATH=/usr/lib/sdrangel` before running the `sdrangel` command 
-  - In Windows from the unzipped archive double click on `sdrangel.exe`
+<h3>Linux</h3>
 
-<h2>Run the program</h2>
+<h4>Compiled from source</h4>
+
+When compiled from source as per instructions above type this command in a terminal: `/opt/install/sdrangel/bin/sdrangel`
+
+<h4>Running in a Docker container</h4>
+
+For details you can follow instructions in the [sdrangel-docker](https://github.com/f4exb/sdrangel-docker) project. To summarize:
+
+  - Standalone: use the `run.sh` script in [sdrangel-docker/sdrangel](https://github.com/f4exb/sdrangel-docker/tree/master/sdrangel)
+  - In a compose stack: use the `run.sh` script in [sdrangel-docker/compose](https://github.com/f4exb/sdrangel-docker/tree/master/compose)
+
+<h4>Running from binary distribution</h4>
+
+An icon should appear in the menu. The binary is in `/usr/bin` so it can also run as `sdrangel` command in a terminal. Most importantly if you run in a terminal you have to allow access to the libraries that are not in the standard path by typing `export LD_LIBRARY_PATH=/usr/lib/sdrangel` before running the `sdrangel` command 
+
+<h3>Windows</h3>
+
+Assuming you have installed the software with the distributed installer an icon should appear in the recently installed applications. You can then move this icon to a convenient place for you. The program is invoked by clicking on the icon.
+
+It is also possible to invoke `sdrangel.exe` from the command line in the directory where it has been installed or prefixed with the path where it has been installed.
+
+<h2>Running the program</h2>
 
 You will start with a default "File source" device as the first receiver and no baseband channels. The main window will look like this:
 
@@ -60,3 +111,4 @@ After some tuning you can eventually see something like this:
 
 This is a very brief introduction on how to get you started quickly. Please read the other pages of the Wiki in particular to get the details of device and channel plugins.
 
+A detailed description of the main window can be found [here](https://github.com/f4exb/sdrangel/blob/master/sdrgui/readme.md)
