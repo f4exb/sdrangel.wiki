@@ -1,3 +1,13 @@
+<h2>Brief introduction</h2>
+
+SDRangel uses [sample source plugins](/f4exb/sdrangel/wiki/Sample-source-plugins) to collect I/Q samples from a hardware device. Then in the passband returned possibly decimated one or more [channel Rx plugins](/f4exb/sdrangel/wiki/Channel-Rx-plugins) can be used to demodulate, decode or analyze some part of this spectrum.
+
+Conversely SDRangel uses [sample sink plugins](/f4exb/sdrangel/wiki/Sample-sink-plugins) to send I/Q samples to a hardware device. One or more [channel Tx plugins](/f4exb/sdrangel/wiki/Channel-Tx-plugins) can be used to produce modulated samples that are mixed into a transmission passband with possible subsequent interpolation before being sent to the device or written to file.
+
+You can check out the [discussion group](https://groups.io/g/sdrangel)
+
+The Main Window interface is described [here](https://github.com/f4exb/sdrangel/blob/master/sdrgui/readme.md)
+
 <h2>Getting the program</h2>
 
 <h3>Compiling from source</h3>
@@ -110,5 +120,3 @@ After some tuning you can eventually see something like this:
 [[/images/quick/quick_10.png|Almost ready]]
 
 This is a very brief introduction on how to get you started quickly. Please read the other pages of the Wiki in particular to get the details of device and channel plugins.
-
-A detailed description of the main window can be found [here](https://github.com/f4exb/sdrangel/blob/master/sdrgui/readme.md)
