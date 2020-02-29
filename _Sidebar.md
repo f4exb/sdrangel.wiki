@@ -1,6 +1,5 @@
   * [Home](./Home)
   * [Quick start](./Quick-start)
-  * [Pictures and videos](./SDRangel-pictures-and-videos)
   * [Compile in Linux](./Compile-from-source-in-Linux)
   * Audio related
     * [Audio management](./Audio-management)
