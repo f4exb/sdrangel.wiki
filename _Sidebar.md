@@ -2,6 +2,7 @@
   * [Quick start](./Quick-start)
   * [Hardware requirements](./Hardware-requirements) 
   * [Compile in Linux](./Compile-from-source-in-Linux)
+  * [History and major releases](./History-and-major-releases)
   * Audio related
     * [Notes on Pulseaudio setup](./Notes-on-Pulseaudio-setup)
     * [Audio management](./Audio-management)
