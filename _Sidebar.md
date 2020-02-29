@@ -11,6 +11,7 @@
   * Plugins
     * [Channel Rx plugins](./Channel-Rx-plugins)
     * [Channel Tx plugins](./Channel-Tx-plugins)
+    * [Plugins for special devices](./Plugins-for-special-devices)
     * [Device Rx plugins](./Sample-source-plugins)
     * [Device Tx plugins](./Sample-sink-plugins)
   * Advanced
