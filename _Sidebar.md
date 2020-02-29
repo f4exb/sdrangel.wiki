@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Quick start](./Quick-start)
+  * [Hardware requirements](./Hardware-requirements) 
   * [Compile in Linux](./Compile-from-source-in-Linux)
   * Audio related
     * [Audio management](./Audio-management)
