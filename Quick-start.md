@@ -8,6 +8,8 @@ You can check out the [discussion group](https://groups.io/g/sdrangel)
 
 The Main Window interface is described [here](https://github.com/f4exb/sdrangel/blob/master/sdrgui/readme.md)
 
+Doing the first steps with this program is presented in paragraph "Running the program" but before jumping in make sure you check all the paragraphs below.
+
 <h2>Getting the program</h2>
 
 <h3>Compiling from source</h3>
