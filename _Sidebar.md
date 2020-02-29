@@ -3,6 +3,7 @@
   * [Hardware requirements](./Hardware-requirements) 
   * [Compile in Linux](./Compile-from-source-in-Linux)
   * Audio related
+    * [Notes on Pulseaudio setup](./Notes-on-Pulseaudio-setup)
     * [Audio management](./Audio-management)
     * [Networking audio](./Networking-audio)
     * [WSJT X](./WSJT-X)
