@@ -40,7 +40,7 @@ The archive is a tar gzipped archive *sdrangel-&lt;run&gt;-master.tar.gz* of a *
   - *sdrangel_&lt;version&gt;-amd64.buildinfo* is a list of all dependencies and environment variables used during the build
   - *sdrangel_&lt;version&gt;-amd64.build* is the complete log of the build  
 
-<h4>Snap, Flatpack and the like</h4>
+<h4>Snap, Flatpak and the like</h4>
 
 Not supported.
 
