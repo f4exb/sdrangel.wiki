@@ -20,7 +20,7 @@ This is one of the recommended ways. Instructions assume the operating system is
 
 This is the other recommended way and applies to a Linux system with Docker installed. The Docker files and help scripts are found in the [sdrangel-docker](https://github.com/f4exb/sdrangel-docker) ancillary project more specifically in the `sdrangel` folder. This saves you the hassle to build manually from source and as images are regularly built with the Dockerfile it follows the most up to date recipe. 
 
-<h3>Installing a binary distribution (WIP)</h3>
+<h3>Installing a binary distribution</h3>
 
 This applies when neither of the two previous possibilities apply. Although it is possible to build an installer for Windows on your own system most Windows users will rather use the distributed installer. For each release from the `master` branch the CI/CD system will ship two archives for the corresponding release in the [releases](https://github.com/f4exb/sdrangel/releases) section.
 
