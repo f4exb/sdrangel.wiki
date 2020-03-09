@@ -14,7 +14,7 @@
     * [Channel Tx plugins](./Channel-Tx-plugins)
     * [Plugins for special devices](./Plugins-for-special-devices)
     * [Device Rx plugins](./Sample-source-plugins)
-    * [Device Tx plugins](./Sample-sink-plugins)
+    * [Device Tx plugins](./Sample-sink-plugins-(Tx-devices))
   * Advanced
     * [Developers notes](./Developers-notes)
   * Server and API
