@@ -13,7 +13,7 @@
     * [Channel Rx plugins](./Channel-Rx-plugins)
     * [Channel Tx plugins](./Channel-Tx-plugins)
     * [Plugins for special devices](./Plugins-for-special-devices)
-    * [Device Rx plugins](./Sample-source-plugins)
+    * [Device Rx plugins](./Sample-source-plugins-(Rx-devices))
     * [Device Tx plugins](./Sample-sink-plugins-(Tx-devices))
   * Advanced
     * [Developers notes](./Developers-notes)
