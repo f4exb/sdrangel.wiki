@@ -258,7 +258,7 @@ cp /opt/install/LimeSuite/lib/SoapySDR/modules0.7/libLMS7Support.so /opt/install
 
 <h4>Soapy Remote</h4>
 
-<pre><code>sudo apt-get install libavahi-client-dev
+<pre><code>sudo apt-get -y install libavahi-client-dev
 cd /opt/build
 git clone https://github.com/pothosware/SoapyRemote.git
 cd SoapyRemote
