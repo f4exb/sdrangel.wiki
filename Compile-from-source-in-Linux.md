@@ -190,7 +190,7 @@ make install
 
 <h3>XTRX</h3>
 
-<pre><code>sudo apt-get install build-essential libusb-1.0-0-dev cmake dkms python-cheetah python
+<pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python-cheetah python
 cd /opt/build
 git clone https://github.com/xtrx-sdr/images.git xtrx-images
 cd xtrx-images
