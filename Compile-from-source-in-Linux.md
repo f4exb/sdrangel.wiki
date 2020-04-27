@@ -84,7 +84,7 @@ You can choose to compile only the plugins corresponding to your hardware. In th
 
 For those installations instructions that include something similar to: <code>-DINSTALL_UDEV_RULE=OFF</code> this will not install the [udev](https://wiki.debian.org/udev) rules (since you aren't running as root), but this may cause the hardware not to function if this is the first time you are installing that specific library.
 
-Specific versions of packages listed are the ones developers have tested, and are known to work. If you are a developer, and know that more up to date libraries also work.
+Specific versions of packages listed are the ones developers have tested, and are known to work. If you use more up to date versions you are basically on your own.
 
 <h3>Airspy</h3>
 
