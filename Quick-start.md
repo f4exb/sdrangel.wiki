@@ -40,7 +40,7 @@ The archive is a tar gzipped archive *sdrangel-&lt;run&gt;-master.tar.gz* of a *
   - *sdrangel_&lt;version&gt;-amd64.buildinfo* is a list of all dependencies and environment variables used during the build
   - *sdrangel_&lt;version&gt;-amd64.build* is the complete log of the build  
 
-Note that for some releases a *sdrangel-&lt;run&gt;-dev.tar.gz* is produced instead but since it is at a point where dev and master branches join dev the exact same thing as master
+Note that for some releases a *sdrangel-&lt;run&gt;-dev.tar.gz* archive is produced instead but since it is at a point where dev and master branches join dev the exact same thing as master
 
 <h4>Snap, Flatpak and the like</h4>
 
