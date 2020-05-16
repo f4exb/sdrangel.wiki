@@ -190,9 +190,6 @@ make install
 
 <h3>XTRX</h3>
 
-<pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python python-cheetah
-</code></pre>
-Future prerequisites 18.04:
 <pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python3 python3-pip
 sudo pip3 install Cheetah3
 </code></pre>
