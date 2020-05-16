@@ -200,9 +200,8 @@ Future prerequisites 20.04:
 <pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python python3-cheetah
 </code></pre>
 <pre><code>cd /opt/build
-git clone https://github.com/xtrx-sdr/images.git xtrx-images
+git clone https://github.com/f4exb/images.git xtrx-images
 cd xtrx-images
-git reset --hard 703cc42285b51e7b214e3b5d02c07f90b53c840e
 git submodule init
 git submodule update
 cd sources
