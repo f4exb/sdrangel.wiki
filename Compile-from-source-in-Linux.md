@@ -190,6 +190,7 @@ make install
 
 <h3>XTRX</h3>
 
+Prerequisites:
 <pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python3 python3-pip
 sudo pip3 install Cheetah3
 </code></pre>
