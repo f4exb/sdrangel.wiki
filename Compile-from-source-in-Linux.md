@@ -190,8 +190,16 @@ make install
 
 <h3>XTRX</h3>
 
-<pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python-cheetah python
-cd /opt/build
+<pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python python-cheetah
+</code></pre>
+Future prerequisites 18.04:
+<pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python3 python3-pip
+sudo pip3 install Cheetah3
+</code></pre>
+Future prerequisites 20.04:
+<pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python python3-cheetah
+</code></pre>
+<pre><code>cd /opt/build
 git clone https://github.com/xtrx-sdr/images.git xtrx-images
 cd xtrx-images
 git reset --hard 703cc42285b51e7b214e3b5d02c07f90b53c840e
