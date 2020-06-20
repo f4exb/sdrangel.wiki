@@ -37,7 +37,7 @@ You will find `flatpak` and `snap` folders in the source tree. They have been co
 <h2>Continuous Integration and Delivery</h2>
 
 At present this is done using [Appveyor](https://www.appveyor.com/) and is driven by the [.appveyor.yml](https://github.com/f4exb/sdrangel/blob/master/.appveyor.yml) file. The build is run at Appveyor premises on virtual machines which profile may be found here:
-  - [Linux (deprecated)](https://www.appveyor.com/docs/linux-images-software/) Ubuntu 18.04 up to v4.14.9 - there are installation issues. See my latest comments in https://github.com/f4exb/sdrangel/issues/524 for a workaround
+  - [Linux (deprecated)](https://www.appveyor.com/docs/linux-images-software/) Ubuntu 18.04 up to v4.14.9 - there are installation issues. See https://github.com/f4exb/sdrangel/issues/524#issuecomment-646966704 for a workaround
   - [Linux](https://www.appveyor.com/docs/linux-images-software/) Ubuntu 20.04 from v4.14.10
   - [Windows](https://www.appveyor.com/docs/windows-images-software/) with Visual Studio 2017
 
