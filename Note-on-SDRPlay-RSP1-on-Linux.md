@@ -1,0 +1,1 @@
+Most distributions will load the msi2500 driver by default that will come in the way of the direct access that SDRangel makes with libmirisdr (and libusb). You need to apply the same actions as for Pothos that are detailed [here](https://github.com/pothosware/SoapySDRPlay/wiki#troubleshooting)
