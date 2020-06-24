@@ -15,6 +15,8 @@
     * [Plugins for special devices](./Plugins-for-special-devices)
     * [Device Rx plugins](./Sample-source-plugins-(Rx-devices))
     * [Device Tx plugins](./Sample-sink-plugins-(Tx-devices))
+    * Notes
+      * [Note on SDRPlay RSP1 on Linux](./Note-on-SDRPlay-RSP1-on-Linux)
   * Advanced
     * [Developers notes](./Developers-notes)
   * Server and API
