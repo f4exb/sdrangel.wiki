@@ -1,4 +1,4 @@
-Most distributions will load the msi2500 driver by default that will come in the way of the direct access that SDRangel makes with libmirisdr (and libusb). 
+Most distributions will load the msi2500 driver by default that will come in the way of the direct access that SDRangel makes with libmirisdr (and libusb). Thus you will see the SDRPlay in the list of devices and you will be able to select it but it will fail at start time.
 
 Look at `dmesg` to see if your system has loaded device drivers for the SDR module. They are incompatible with the binary-only driver. Relevant output: 
 ```
