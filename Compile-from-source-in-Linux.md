@@ -4,7 +4,7 @@ Compiling from source can be done by building a Docker image with the [SDRangel 
 
 <h2>Instructions for manual build</h2>
 
-Compiling from source is assumed to be done in a Linux system with an Ubuntu 18.04 distribution and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
+Compiling from source is assumed to be done in a Linux system with an Ubuntu 20.04 distribution and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
 
 <pre><code>sudo mkdir -p /opt/build
 sudo chown user:users /opt/build
@@ -123,13 +123,13 @@ make -j4 install
 <pre><code>cd /opt/build
 git clone https://github.com/analogdevicesinc/libiio.git
 cd libiio
-git reset --hard 826563e41b5ce9890b75506f672017de8d76d52d
+git reset --hard v0.21
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OFF ..
 make -j4 install
 </code></pre>
 
-Please note that you will need version 0.29 (or higher) of the firmware.
+Please note that firmware 0.32 is broken with SDRangel you will need version 0.31, 0.30 or 0.29.
 
 <h3>BladeRF all versions</h3>
 
@@ -165,6 +165,8 @@ make -j4 install
 </code></pre>
 
 <h3>AirspyHF</h3>
+
+Warning: AirspyHF support is broken in Ubuntu 20.04 issue is still unresolved.
 
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyhf
