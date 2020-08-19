@@ -166,7 +166,7 @@ make -j4 install
 
 <h3>AirspyHF</h3>
 
-Warning: AirspyHF support is broken in Ubuntu 20.04 issue is still unresolved.
+Warning: AirspyHF support is broken in Ubuntu 20.04 [issue](https://github.com/f4exb/sdrangel/issues/600) is still unresolved.
 
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyhf
