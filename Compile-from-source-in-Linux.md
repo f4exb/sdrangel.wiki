@@ -129,7 +129,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OF
 make -j4 install
 </code></pre>
 
-Please note that firmware 0.32 is broken with SDRangel you will need version 0.31, 0.30 or 0.29.
+You will need firmware 0.29 or above.
 
 <h3>BladeRF all versions</h3>
 
