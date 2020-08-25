@@ -38,7 +38,7 @@ This plugin is used to produce a wide band FM signal (1 to 250 kHz) with deviati
 
 ## Remote source plugin
 
-This plugin can be used to receive samples from a distant instance of SDRangel that uses the remote output plugin to send its samples over the network. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/renotesource/readme.md)
+This plugin can be used to receive samples from a distant instance of SDRangel that uses the remote output plugin to send its samples over the network. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/remotesource/readme.md)
 
 ## UDP source plugin
 
