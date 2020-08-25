@@ -42,6 +42,6 @@ This plugin can be used to receive samples from a distant instance of SDRangel t
 
 ## UDP source plugin
 
-This plugin can be used to receive samples from an application over the network using UDP blocks. For example this can be used to make a connection from GNUradio using its UDP sink block. It can also be used with a UDP source block in a transponder configuration within SDRangel. Also some of the Rx plugins provide an optional UDP output with their audio that can be used for a similar purpose. Note that only the UDP source provides I/Q samples and is therefore suitable for a linear transponder. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/udpsink/readme.md)
+This plugin can be used to receive samples from an application over the network using UDP blocks. For example this can be used to make a connection from GNUradio using its UDP sink block. It can also be used with a UDP source block in a transponder configuration within SDRangel. Also some of the Rx plugins provide an optional UDP output with their audio that can be used for a similar purpose. Note that only the UDP source provides I/Q samples and is therefore suitable for a linear transponder. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/udpsource/readme.md)
 
 This is different from the Daemon sink which purpose is to send the full baseband with no further filtering and no interpolation other than powers of two.
