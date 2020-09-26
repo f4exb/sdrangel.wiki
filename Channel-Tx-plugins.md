@@ -28,6 +28,10 @@ This plugin can be used to generate a signal using the FreeDV digital mode (see:
 
 This plugin is used to produce a narrow band FM signal (1 to 40 kHz) with deviation up to 25 kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modnfm/readme.md)
 
+## Packet modulator plugin
+
+This plugin is used to transmit AX.25 Packet Radio frames. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modpacket/readme.md)
+
 ## SSB modulator plugin
 
 This plugin is used to produce SSB (or DSB, or CW) signal often used by Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modssb/readme.md)
