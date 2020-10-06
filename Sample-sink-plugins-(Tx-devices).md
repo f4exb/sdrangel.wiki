@@ -42,6 +42,10 @@ This output sample sink plugin sends its samples to a device interfaced with [So
 
 This output sample sink plugin displays the generated I/Q data in a spectrum display and can be used for testing to evaluate the resulting I/Q flow that would be sent to a real device. he user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/testsink/readme.md).
 
+## USRP output plugin
+
+This output sample sink plugin sends its samples to a USRP device. It was tested with a B210 model but may work with other radios. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/usrpoutput/readme.md).
+
 ## XTRX output plugin
 
 This output sample sink plugin sends its samples to a XTRX device. Support is experimental, designed for Linux and available only from source. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/xtrxoutput/readme.md).
