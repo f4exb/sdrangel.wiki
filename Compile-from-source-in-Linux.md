@@ -190,14 +190,40 @@ make
 make install
 </code></pre>
 
+<h3>USRP</h3>
+
+Prerequisites:
+<pre><code>install libboost-all-dev libusb-1.0-0-dev python-mako doxygen python-docutils cmake build-essential
+</code></pre>
+<pre><code>cd /opt/build
+git clone https://github.com/EttusResearch/uhd.git
+cd uhd/host
+git checkout v4.0.0.0
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/uhd ../
+make 
+make install
+/opt/install/uhd/lib/uhd/utils/uhd_images_downloader.py
+# The following aren't required if installed to /
+echo /opt/install/uhd/lib | sudo dd of=/etc/ld.so.conf.d/uhd.conf
+sudo ldconfig
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/install/uhd/lib/pkgconfig
+# Enable USB access from user accounts
+cd /opt/install/uhd/lib/uhd/utils
+sudo cp uhd-usrp.rules /etc/udev/rules.d/
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+</code></pre>
+
 <h3>XTRX</h3>
 
 Prerequisites:
+<pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python python3-cheetah
+</code></pre>
+Prerequisites 18.04:
 <pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python3 python3-pip
 sudo pip3 install Cheetah3
-</code></pre>
-Future prerequisites 20.04:
-<pre><code>sudo apt-get -y install build-essential libusb-1.0-0-dev cmake dkms python python3-cheetah
 </code></pre>
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/images.git xtrx-images
@@ -350,6 +376,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DPERSEUS_DIR=/opt/install/libperseus \
 -DXTRX_DIR=/opt/install/xtrx-images \
 -DSOAPYSDR_DIR=/opt/install/SoapySDR \
+-DUHD_DIR=/opt/install/uhd \
 -DCM256CC_DIR=/opt/install/cm256cc \
 -DDSDCC_DIR=/opt/install/dsdcc \
 -DSERIALDV_DIR=/opt/install/serialdv \
