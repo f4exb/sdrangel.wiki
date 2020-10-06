@@ -74,7 +74,11 @@ This input sample source plugin gets its samples from a device interfaced with [
 
 This plugin does not connect to any device. Instead it generates samples on its own for various testing purposes in the rest of the application. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/testsource/readme.md)
 
+## USRP input plugin
+
+This plugin is used to get the I/Q data from a USRP device. It was tested with a B210 model but may work with other radios. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/usrpinput/readme.md)
+
 ## XTRX input plugin
 
-This plugin is used to get the I/Q data from a  XTRX device. Support is experimental, designed for Linux and available only from source. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/xtrxinput/readme.md)
+This plugin is used to get the I/Q data from a XTRX device. Support is experimental, designed for Linux and available only from source. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/xtrxinput/readme.md)
 
