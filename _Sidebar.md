@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Quick start](./Quick-start)
   * [Hardware requirements](./Hardware-requirements) 
+  * [High DPI displays](./High-DPI-displays)
   * [Compile in Linux](./Compile-from-source-in-Linux)
   * [History and major releases](./History-and-major-releases)
   * Audio related
