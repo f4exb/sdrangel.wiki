@@ -24,6 +24,14 @@ This plugin is used to produce analog TV signals suitable for Amateur TeleVision
 
 This plugin can be used to generate a signal using the FreeDV digital mode (see: https://freedv.org). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modfreedv/readme.md)
 
+## IEEE 802.15.4 modulator plugin
+
+This plugin implements an IEEE 802.15.4 modulator. 802.15.4 is a low-rate, wireless personal area networking standard, used by ZigBee, 6LoWPAN and various Smart Energy networks.
+
+Supported PHYs include: 20kbps BPSK, 40kbps BPSK, 100kpbs <1GHZ O-QPSK, 250kpbs <1GHz O-QPSK and 250kbps 2.4GHz O-QPSK
+
+The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/mod802.15.4/readme.md)
+
 ## NFM modulator plugin
 
 This plugin is used to produce a narrow band FM signal (1 to 40 kHz) with deviation up to 25 kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modnfm/readme.md)
