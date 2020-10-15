@@ -8,7 +8,7 @@ This plugin is used to get the I/Q data from an Airspy device. User interface is
 
 ## AirspyHF plugin
 
-This plugin is used to get the I/Q data from an AirspyHF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/airspyhf/readme.md)
+This plugin is used to get the I/Q data from an AirspyHF device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/airspyhf/readme.md) There could be an issue running on some Linux configurations in particular on Ubuntu 20.04. This is apparently due to an issue in kernel 5.4.0. At least from 5.8.14 the issue seems to have disappeared. You can follow [these instructions](https://itsfoss.com/upgrade-linux-kernel-ubuntu/) for a kernel upgrade.
 
 ## BladeRF classic (v1) Input plugin
 
