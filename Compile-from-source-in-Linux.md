@@ -4,7 +4,13 @@ Compiling from source can be done by building a Docker image with the [SDRangel 
 
 <h2>Instructions for manual build</h2>
 
-Compiling from source is assumed to be done in a Linux system with an Ubuntu 20.04 distribution and assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
+Compiling from source is assumed to be done in a Linux system with an Ubuntu 20.10 distribution. 20.10 is preferred over the 20.04 LTS because it solves 2 nasty bugs:
+* [#615](https://github.com/f4exb/sdrangel/issues/615): resolved by Qt 5.14.2
+* [#600](https://github.com/f4exb/sdrangel/issues/600): resolved by kernel 5.8
+
+Be aware that if you choose a different distribution with earlier versions these bugs may re-appear. Compilation instructions are not different from 20.04. 
+
+It assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
 
 <pre><code>sudo mkdir -p /opt/build
 sudo chown user:users /opt/build
@@ -173,8 +179,6 @@ make -j4 install
 </code></pre>
 
 <h3>AirspyHF</h3>
-
-Warning: AirspyHF support is broken in Ubuntu 20.04 [issue](https://github.com/f4exb/sdrangel/issues/600) is still unresolved.
 
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyhf
