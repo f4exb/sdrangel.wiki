@@ -10,6 +10,8 @@ Compiling from source is assumed to be done in a Linux system with an Ubuntu 20.
 
 Be aware that if you choose a different distribution with earlier versions these bugs may re-appear. Compilation instructions are not different from 20.04. 
 
+The minimal standard required for the C++ compiler is c++14
+
 It assumes <code>/opt/build</code> is the base for the sources used to build and <code>/opt/installation</code> is the base for the installation directories. It is assumed these directories are owned by your user. Hence assuming the user is <code>user</code> in group <code>users</code> you would do the following to create them (once):
 
 <pre><code>sudo mkdir -p /opt/build
