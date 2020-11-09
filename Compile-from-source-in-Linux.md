@@ -92,6 +92,17 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..
 make -j $(nproc) install
 </code></pre>
 
+<h3>LibSigMF</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/f4exb/libsigmf.git
+cd libsigmf
+git checkout "new-namespaces"
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libsigmf .. 
+make -j $(nproc) install
+</code></pre>
+
 <h2>Hardware dependencies</h2>
 
 You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the directories that correspond to your hardware. 
@@ -394,6 +405,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DSERIALDV_DIR=/opt/install/serialdv \
 -DMBE_DIR=/opt/install/mbelib \
 -DCODEC2_DIR=/opt/install/codec2 \
+-DLIBSIGMF_DIR=/opt/install/libsigmf \
 -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
 make -j4 install
 </code></pre>
