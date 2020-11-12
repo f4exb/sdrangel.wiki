@@ -26,7 +26,7 @@ This plugin can be used to watch amateur analog television (ATV). This is black 
 
 ## Chirp Chat demod plugin
 
-Chirp Chat is an experimental mode developed only in SDRangel based on chirp modulation analogous to LoRa. In fact it cal also decode LoRa messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodchirpchat/readme.md)
+Chirp Chat is an experimental mode developed only in SDRangel based on chirp modulation analogous to LoRa. In fact it can also decode LoRa messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodchirpchat/readme.md)
 
 ## DATV demod plugin
 
@@ -79,6 +79,13 @@ This plugin sends I/Q samples from the baseband to a Local Input plugin source i
 ## Remote sink plugin
 
 This plugin sends I/Q samples to another SDRangel instance that uses a Remote input sample source plugin to receive the samples. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/remotesink/readme.md)
+
+## File sink plugin
+
+This plugin can be used to record channel I/Q data. Its functionality replaces the former I/Q recording from each device user interface. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/filesink/readme.md)
+## SigMF file sink plugin
+
+This plugin can be used to record channel I/Q data using the SigMF file format. It is only available when compiled from source. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/sigmffilesink/readme.md)
 
 ## UDP sink plugin
 
