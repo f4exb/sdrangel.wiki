@@ -12,6 +12,10 @@ This plugin has no audio output and is used to visualize and analyze signals. It
 
 Note that the old Channel Analyzer plugin was decommissioned in favor of the "New Generation" NG suffixed plugin that was renamed simply "Channel Analyzer"
 
+## ADS-B decoder plugin
+
+This plugin is used to decode and visualize ADS-B messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodadsb/readme.md)
+
 ## AM demod plugin
 
 This plugin is used to listen to AM stations such as air traffic or AM broadcast. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodam/readme.md)
@@ -19,6 +23,10 @@ This plugin is used to listen to AM stations such as air traffic or AM broadcast
 ## ATV demod plugin
 
 This plugin can be used to watch amateur analog television (ATV). This is black and white and there is no sound carrier. Low refresh rates (FPS) and small number of lines are implemented to support NBTV (Narrow Band TV). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodatv/readme.md)
+
+## Chirp Chat demod plugin
+
+Chirp Chat is an experimental mode developed only in SDRangel based on chirp modulation analogous to LoRa. In fact it cal also decode LoRa messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodchirpchat/readme.md)
 
 ## DATV demod plugin
 
