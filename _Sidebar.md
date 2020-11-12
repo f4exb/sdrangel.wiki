@@ -13,6 +13,7 @@
     * [Channel plugins with special conditions](./Channel-plugins-with-special-conditions)
     * [Channel Rx plugins](./Channel-Rx-plugins)
     * [Channel Tx plugins](./Channel-Tx-plugins)
+    * [Channel MIMO plugins](./Channel-MIMO-plugins)
     * [Plugins for special devices](./Plugins-for-special-devices)
     * [Device Rx plugins](./Sample-source-plugins-(Rx-devices))
     * [Device Tx plugins](./Sample-sink-plugins-(Tx-devices))
