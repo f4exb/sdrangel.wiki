@@ -16,6 +16,7 @@
     * [Plugins for special devices](./Plugins-for-special-devices)
     * [Device Rx plugins](./Sample-source-plugins-(Rx-devices))
     * [Device Tx plugins](./Sample-sink-plugins-(Tx-devices))
+    * [Device MIMO plugins](./Device-MIMO-plugins-(Multiple-In-Multiple-Out))
     * Notes
       * [SDRPlay RSP1 on Linux](./Note-on-SDRPlay-RSP1-on-Linux)
   * Advanced
