@@ -20,6 +20,10 @@ This plugin is used to produce a relatively narrowband (1 to 40 kHz) AM modulate
 
 This plugin is used to produce analog TV signals suitable for Amateur TeleVision. Some of the standards are compatible with commercial analog TV sets (PAL 625 lines and PAL 535 lines). Images are gray scale (Black and White) and there is no sound carrier. Low refresh rates (FPS) and small number of lines are implemented to support NBTV (Narrow Band TV). Interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modatv/readme.md)
 
+## Chirp Chat modulator plugin
+
+Chirp Chat is an experimental mode developed only in SDRangel based on chirp modulation analogous to LoRa. This version can work at extremely low SNR. In fact it can also encode LoRa messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channeltx/modchirpchat/readme.md)
+
 ## FreeDV modulator plugin
 
 This plugin can be used to generate a signal using the FreeDV digital mode (see: https://freedv.org). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modfreedv/readme.md)
