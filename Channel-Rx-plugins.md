@@ -26,7 +26,7 @@ This plugin can be used to watch amateur analog television (ATV). This is black 
 
 ## Chirp Chat demod plugin
 
-Chirp Chat is an experimental mode developed only in SDRangel based on chirp modulation analogous to LoRa. In fact it can also decode LoRa messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodchirpchat/readme.md)
+Chirp Chat is an experimental mode developed only in SDRangel based on chirp modulation analogous to LoRa. In fact it can also decode LoRa messages. This version can work at extremely low SNR. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodchirpchat/readme.md)
 
 ## DATV demod plugin
 
