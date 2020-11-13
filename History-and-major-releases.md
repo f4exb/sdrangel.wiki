@@ -34,3 +34,7 @@ Since version 4.1 the previously separated project SDRdaemon has been modified a
 <h2>MIMO support</h2>
 
 Since version 5 the capability to process multiple coherent channels for both Rx and Tx has been added.
+
+<h2>Feature plugins</h2>
+
+Although there were existing with the v4 and v5 latest minor releases. The merge back of v5 branch into master as v6 makes feature plugins a prominent new feature in v6
