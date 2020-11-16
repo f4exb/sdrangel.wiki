@@ -85,7 +85,7 @@ This plugin sends I/Q samples to another SDRangel instance that uses a Remote in
 This plugin can be used to record channel I/Q data. Its functionality replaces the former I/Q recording from each device user interface. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/filesink/readme.md)
 ## SigMF file sink plugin
 
-This plugin can be used to record channel I/Q data using the SigMF file format. It is only available when compiled from source. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/sigmffilesink/readme.md)
+This plugin can be used to record channel I/Q data using the SigMF file format. It is only available when compiled from source and with GCC. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/sigmffilesink/readme.md)
 
 ## UDP sink plugin
 
