@@ -30,7 +30,7 @@ The binary is built at CI/CD premises on a Windows server 2016 VM with MSVC 2017
 
 The archive is a self extracting installer *sdrangel-&lt;vesion&gt;-win64.exe* that you invoke by double clicking on the downloaded copy. You have to follow the different menus to install the program in a default location or a different location of your choice.
 
-<h4>Archive for Linux Ubuntu 18.04</h4>
+<h4>Archive for Linux Ubuntu 20.04</h4>
 
 The binary is built at CI/CD premises on a Linux Ubuntu 18.04 VM using gcc and thus applies in this context. This does not apply to any other Linux distribution including other releases of Ubuntu.
 
