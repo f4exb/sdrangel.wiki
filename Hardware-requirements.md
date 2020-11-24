@@ -4,6 +4,7 @@ SDRangel is a near real time application that is demanding on CPU power and cloc
 
 The GUI variant has also been reported to run successfully on an [Open Power](https://openpowerfoundation.org/) machine more specifically on a [Talos II from Raptor Computing Systems](https://raptorcs.com/content/TLSDS3/intro.html)  
 
+Binary distributions in the [releases](https://github.com/f4exb/sdrangel/releases) section are provided for x86_64 CPU architectures with at least extensions SSE 4.2 (Nehalem architecture).
 
 <h2>Running the Server</h2>
 
