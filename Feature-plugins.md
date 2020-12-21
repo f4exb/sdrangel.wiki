@@ -6,6 +6,10 @@ This type of plugin is different from device and channel plugins and apply a par
 
 This plugin makes the link between a frequency tracker and other channels in order to have them controlled by the frequency tracker. Thus it closes the loop to effectively make an automatic frequency control system. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/afc/readme.md) 
 
+## (De)modulator analyzer
+
+This plugin can be used to analyze the real demodulated signal from some Rx channel plugins. It can also be used to view the modulating signal of some Tx channel plugins. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/demodanalyzer/readme.md) 
+
 ## GS-232 Rotator Controller
 
 The GS-232 Rotator Controller feature plugin allows SDRangel to send commands to GS-232 rotators. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/gs232controller/readme.md)
