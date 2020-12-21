@@ -95,6 +95,9 @@ For an example of usage with `multimon-ng` to decode APRS look at https://github
 
 This is different from the Daemon sink which purpose is to send the full baseband with no further filtering nor decimating.
 
+## VOR receiver
+
+This plugin can be used to demodulate VOR (VHF omnidirectional range) navaids (navigation aids). VORs are radio naviation aids in the VHF 108 - 117.975MHz band commonly used for aircraft navigation. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodvorsc/readme.md)
 
 # Undocumented (yet) plugins
 
