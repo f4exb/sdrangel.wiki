@@ -21,3 +21,7 @@ The RigCtl server plugin allows SDRangel to be controlled via Hamlib's rigctld p
 ## Simple PTT
 
 This plugin controls switchover between a Rx (Device source) and Tx (Device sink). It is intentionally KISS in order to serve as a model to build other feature plugins. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/simpleptt/readme.md)
+
+## VOR localizer
+
+This plugin can control and receive information from single channel VOR demodulators (see [VOR single channel demodulator](../../channelrx/demodvorsc/readme.md) for details) and collate information from multiple VOR demodulators in order to show your position on a map. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/vorlocalizer/readme.md)
