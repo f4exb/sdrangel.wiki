@@ -21,6 +21,7 @@
     * [Feature plugins](./Feature-plugins)
     * Notes
       * [SDRPlay RSP1 on Linux](./Note-on-SDRPlay-RSP1-on-Linux)
+      * [SDRPlay and SoapySDR (obsolete)](./SDRPlay-and-SoapySDR-(obsolete)
   * Advanced
     * [Developers notes](./Developers-notes)
   * Server and API
