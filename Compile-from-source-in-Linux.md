@@ -27,7 +27,7 @@ As a general prerequisite you should have the following packages installed:
 <pre><code>sudo apt-get update && sudo apt-get -y install \
 git cmake g++ pkg-config autoconf automake libtool libfftw3-dev libusb-1.0-0-dev libusb-dev \
 qt5-default qtbase5-dev qtchooser libqt5multimedia5-plugins qtmultimedia5-dev libqt5websockets5-dev \
-qttools5-dev qttools5-dev-tools libqt5opengl5-dev qtbase5-dev libqt5quick5 \
+qttools5-dev qttools5-dev-tools libqt5opengl5-dev qtbase5-dev libqt5quick5 libqt5charts5-dev \
 qml-module-qtlocation  qml-module-qtlocation qml-module-qtpositioning qml-module-qtquick-window2 \
 qml-module-qtquick-dialogs qml-module-qtquick-controls qml-module-qtquick-layouts \
 libqt5serialport5-dev qtdeclarative5-dev qtpositioning5-dev qtlocation5-dev \
