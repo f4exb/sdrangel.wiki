@@ -1,6 +1,6 @@
 # Feature plugins
 
-This type of plugin is different from device and channel plugins and apply a particular piece of functionality that can interact and control device and channel plugins.
+This type of plugin is different from device and channel plugins and apply a particular piece of functionality that can interact and control device, channel and possibly other feature plugins.
 
 ## Automatic Frequency Control (AFC)
 
