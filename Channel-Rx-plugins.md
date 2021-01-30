@@ -60,6 +60,10 @@ This plugin can be used to visualize and decode LoRa (Long Range) modulation des
 
 This plugin is used to listen to a narrow band FM station such as PMR or Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodnfm/readme.md)
 
+## Packet radio demodulator plugin
+
+This plugin can be used to demodulate packet radio (APRS/AX.25) data packets. Received packets can be sent to the APRS Feature for decoding and display. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpacket/readme.md)
+
 ## SSB demod plugin
 
 This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodssb/readme.md)
