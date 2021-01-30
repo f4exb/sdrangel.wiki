@@ -6,6 +6,10 @@ This type of plugin is different from device and channel plugins and apply a par
 
 This plugin makes the link between a frequency tracker and other channels in order to have them controlled by the frequency tracker. Thus it closes the loop to effectively make an automatic frequency control system. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/afc/readme.md) 
 
+## APRS Feature Plugin
+
+The APRS plugin displays APRS (Automatic Packet Reporting System) packets. APRS packets can be received over RF via one or more [Packet Demodulator source channels](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpacket/readme.md) or from the Internet via an APRS-IS IGate. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/aprs/readme.md)
+
 ## (De)modulator analyzer
 
 This plugin can be used to analyze the real demodulated signal from some Rx channel plugins. It can also be used to view the modulating signal of some Tx channel plugins. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/demodanalyzer/readme.md) 
@@ -14,6 +18,16 @@ This plugin can be used to analyze the real demodulated signal from some Rx chan
 
 The GS-232 Rotator Controller feature plugin allows SDRangel to send commands to GS-232 rotators. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/gs232controller/readme.md)
 
+## Map Feature Plugin
+
+The Map Feature plugin displays a world map. It can display street maps, satellite imagery as well as custom map types. On top of this, it can plot data from other plugins, such as 
+
+  - APRS symbols from the [APRS Feature](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/aprs/readme.md), 
+  - aircraft from the [ADS-B Demodulator](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodadsb/readme.md) 
+  - or the Sun,Moon and Stars from the [Star Tracker](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/startracker/readme.md). 
+
+It can also display beacon locations based on the IARU Region 1 beacon database. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/map/readme.md)
+
 ## RigCtl server
 
 The RigCtl server plugin allows SDRangel to be controlled via Hamlib's rigctld protocol. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/rigctlserver/readme.md)
@@ -21,6 +35,10 @@ The RigCtl server plugin allows SDRangel to be controlled via Hamlib's rigctld p
 ## Simple PTT
 
 This plugin controls switchover between a Rx (Device source) and Tx (Device sink). It is intentionally KISS in order to serve as a model to build other feature plugins. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/simpleptt/readme.md)
+
+## Star Tracker Feature Plugin
+
+The Star Tracker feature plugin is for use in radio astronomy and EME (Earth-Moon-Earth) communication. It calculates the azimuth and elevation of celestial objects and can send them to the Rotator Controller or other plugins to point an antenna at that object. The overhead position of the Sun, Moon and selected star can be displayed on the Map Feature. It can display local Sidereal time, solar flux density and sky temperature. The plugin can communicate with Stellarium, allowing Stellarium to control SDRangel as though it was a telescope and for the direction the antenna is pointing to be displayed in Stellarium. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/startracker/readme.md)
 
 ## VOR localizer
 
