@@ -353,11 +353,13 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DXTRX_DIR=/opt/install/xtrx-images \
 -DSOAPYSDR_DIR=/opt/install/SoapySDR \
 -DUHD_DIR=/opt/install/uhd \
+-DAPT_DIR=/opt/install/aptdec \
 -DCM256CC_DIR=/opt/install/cm256cc \
 -DDSDCC_DIR=/opt/install/dsdcc \
 -DSERIALDV_DIR=/opt/install/serialdv \
 -DMBE_DIR=/opt/install/mbelib \
 -DCODEC2_DIR=/opt/install/codec2 \
+-DSGP4_DIR=/opt/install/sgp4 \
 -DLIBSIGMF_DIR=/opt/install/libsigmf \
 -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
 make -j4 install
