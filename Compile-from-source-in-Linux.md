@@ -38,6 +38,16 @@ ffmpeg libavcodec-dev libavformat-dev libopus-dev doxygen graphviz</code></pre>
 
 These are dependencies, and are required to build SDRangel properly. Since not all of these are distributed in upstream packages (or don't have the tested version upstream), it is required that these are also build from source.
 
+<h3>APT</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/dnwrnr/sgp4.git
+cd sgp4
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/sgp4 ..
+make -j $(nproc) install
+</code></pre>
+
 <h3>CM265cc</h3>
 
 <pre><code>cd /opt/build
@@ -91,6 +101,17 @@ cd codec2
 git reset --hard 76a20416d715ee06f8b36a9953506876689a3bd2
 mkdir build_linux; cd build_linux
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..
+make -j $(nproc) install
+</code></pre>
+
+<h3>SGP4</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/srcejon/aptdec.git
+cd aptdec
+git checkout libaptdec
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/aptdec ..
 make -j $(nproc) install
 </code></pre>
 
