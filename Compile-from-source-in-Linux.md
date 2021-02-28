@@ -36,7 +36,7 @@ ffmpeg libavcodec-dev libavformat-dev libopus-dev doxygen graphviz</code></pre>
 
 <h2>Non-hardware dependencies</h2>
 
-These are dependencies, and are required to build SDRangel properly. Since not all of these are distributed in upstream packages (or don't have the tested version upstream), it is required that these are also build from source.
+These are dependencies, and are required to build SDRangel properly with all its plugins. Since not all of these are distributed in upstream packages (or don't have the tested version upstream), it is required that these are also build from source.
 
 <h3>APT</h3>
 
