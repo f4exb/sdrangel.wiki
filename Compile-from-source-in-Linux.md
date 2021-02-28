@@ -41,10 +41,11 @@ These are dependencies, and are required to build SDRangel properly with all its
 <h3>APT</h3>
 
 <pre><code>cd /opt/build
-git clone https://github.com/dnwrnr/sgp4.git
-cd sgp4
+git clone https://github.com/srcejon/aptdec.git
+cd aptdec
+git checkout libaptdec
 mkdir build; cd build
-cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/sgp4 ..
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/aptdec ..
 make -j $(nproc) install
 </code></pre>
 
@@ -107,11 +108,10 @@ make -j $(nproc) install
 <h3>SGP4</h3>
 
 <pre><code>cd /opt/build
-git clone https://github.com/srcejon/aptdec.git
-cd aptdec
-git checkout libaptdec
+git clone https://github.com/dnwrnr/sgp4.git
+cd sgp4
 mkdir build; cd build
-cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/aptdec ..
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/sgp4 ..
 make -j $(nproc) install
 </code></pre>
 
