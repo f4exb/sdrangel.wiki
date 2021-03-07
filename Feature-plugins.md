@@ -32,6 +32,19 @@ It can also display beacon locations based on the IARU Region 1 beacon database.
 
 The RigCtl server plugin allows SDRangel to be controlled via Hamlib's rigctld protocol. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/rigctlserver/readme.md)
 
+## Satellite Tracker feature plugin
+
+The Satellite Tracker feature plugin can be used to:
+
+* Track satellites, pointing antennas at them via SDRangel's Rotator Controller Features
+* Control SDRangel by loading presets, starting/stopping acquisition and setting center frequencies on AOS (Acquisition of Signal) for each satellite
+* Adjust channels' input frequency offset to account for Doppler shift
+* Display polar and elevation/azimuth vs time plots for satellite passes
+* Display the overhead position of satellites on the Map Feature, along with the ground track of the satellites
+* Display a variety of information about the satellite
+
+Detailed instructions and user interface description is available [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/satellitetracker/readme.md)
+
 ## Simple PTT
 
 This plugin controls switchover between a Rx (Device source) and Tx (Device sink). It is intentionally KISS in order to serve as a model to build other feature plugins. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/simpleptt/readme.md)
