@@ -2,6 +2,10 @@
 
 SDRangel can produce I/Q samples to be sent to a hardware device or a file. The plugins documented here are:
 
+## Audio output
+
+his output plugin sends its samples to an audio device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/audiooutput/readme.md)
+
 ## BladeRF classic Output plugin
 
 This plugin is used to send the I/Q data to the transmitter (Tx) side of a BladeRF classic (v.1 or first generation) device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/bladerf1output/readme.md)
