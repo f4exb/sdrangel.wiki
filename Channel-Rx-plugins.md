@@ -28,7 +28,7 @@ This plugin can be used to receive NOAA satellite images transmitted using APT (
 
 This plugin can be used to watch amateur analog television (ATV). This is black and white and there is no sound carrier. Low refresh rates (FPS) and small number of lines are implemented to support NBTV (Narrow Band TV). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodatv/readme.md)
 
-## Chirp Chat demod plugin
+## Chirp Chat demod plugin (LoRa)
 
 Chirp Chat is an experimental mode developed only in SDRangel based on chirp modulation analogous to LoRa. In fact it can also decode LoRa messages. This version can work at extremely low SNR. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodchirpchat/readme.md)
 
@@ -55,10 +55,6 @@ This plugin can be used to record channel I/Q data. Its functionality replaces t
 ## FreeDV demodulator plugin
 
 This plugin can be used to demodulate and decode FreeDV signals (see: https://freedv.org). Not all modes are supported. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodfreedv/readme.md)
-
-## LoRa demod plugin
-
-This plugin can be used to visualize and decode LoRa (Long Range) modulation designed by Semtech. It comes from the original source code and decoding technique has been preserved as is. It has been reported that it works in some cases but there is no formal support for it.
 
 ## NFM demod plugin
 
