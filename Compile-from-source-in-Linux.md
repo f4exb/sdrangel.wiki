@@ -62,6 +62,17 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cm256cc ..
 make -j $(nproc) install
 </code></pre>
 
+<h3>LibDAB</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/f4exb/dab-cmdline
+cd dab-cmdline/library
+git checkout msvc
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libdab ..
+make -j $(nproc) install
+</code></pre>
+
 <h3>MBElib</h3>
 
 <pre><code>cd /opt/build
@@ -385,6 +396,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DCODEC2_DIR=/opt/install/codec2 \
 -DSGP4_DIR=/opt/install/sgp4 \
 -DLIBSIGMF_DIR=/opt/install/libsigmf \
+-DDAB_DIR=/opt/install/libdab \
 -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
 make -j4 install
 </code></pre>
