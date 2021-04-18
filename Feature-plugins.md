@@ -28,6 +28,10 @@ The Map Feature plugin displays a world map. It can display street maps, satelli
 
 It can also display beacon locations based on the IARU Region 1 beacon database. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/map/readme.md)
 
+## PER tester
+
+The Packet Error Rate (PER) Tester feature can be used to measure the packet error rate over digital, packet based protcols such as AX.25 (Packet mod/demod), LoRa (ChipChat mod/demod) and 802.15.4. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/pertester/readme.md)
+
 ## RigCtl server
 
 The RigCtl server plugin allows SDRangel to be controlled via Hamlib's rigctld protocol. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/rigctlserver/readme.md)
