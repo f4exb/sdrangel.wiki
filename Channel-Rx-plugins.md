@@ -32,9 +32,13 @@ This plugin can be used to watch amateur analog television (ATV). This is black 
 
 Chirp Chat is an experimental mode developed only in SDRangel based on chirp modulation analogous to LoRa. In fact it can also decode LoRa messages. This version can work at extremely low SNR. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodchirpchat/readme.md)
 
+## DAB/DAB+ demod plugin
+
+This plugin can be used to demodulate DAB and DAB+ broadcast. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demoddab/readme.md)
+
 ## DATV demod plugin
 
-This plugin can be used to watch digital amateur analog television (DATV). Accepted standards are DVB-S and DVB-S2. Please note that DVB-S2 does not perform very well and needs a high SNR (>20dB) to work properly. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demoddatv/readme.md)
+This plugin can be used to watch digital amateur analog television (DATV). Accepted standards are DVB-S and DVB-S2. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demoddatv/readme.md)
 
 ## DSD (Digital Speech Decoder) demod plugin
 
