@@ -65,7 +65,7 @@ make -j $(nproc) install
 <h3>LibDAB</h3>
 
 <pre><code>cd /opt/build
-git clone https://github.com/f4exb/dab-cmdline
+git clone https://github.com/srcejon/dab-cmdline
 cd dab-cmdline/library
 git checkout msvc
 mkdir build; cd build
