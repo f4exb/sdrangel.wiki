@@ -4,6 +4,7 @@
   * [High DPI displays](./High-DPI-displays)
   * [Compile in Linux](./Compile-from-source-in-Linux)
   * [Compile in Windows](./Compile-in-Windows)
+  * [Build for Mac using Macports](./Build-for-Mac-using-Macports)
   * [History and major releases](./History-and-major-releases)
   * Audio related
     * [Notes on Pulseaudio setup](./Notes-on-Pulseaudio-setup)
