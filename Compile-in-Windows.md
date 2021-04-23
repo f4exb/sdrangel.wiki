@@ -1,6 +1,6 @@
 ## Prerequisites
 
-  * Install Visual Studio 2019 for c++ development (Community edition is free - https://visualstudio.microsoft.com/vs/community/)
+  * Install Visual Studio 2019 with Desktop development for C++ (Community edition is free - https://visualstudio.microsoft.com/vs/community/)
   * Install Qt 5.15.x (including optional Qt Charts) for MSVC 2019 64-bit (https://www.qt.io/download-open-source)
   * Install Boost (https://www.boost.org/users/download/)
   * Install ninja (https://ninja-build.org/)  
