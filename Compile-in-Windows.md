@@ -6,7 +6,8 @@
   * Install ninja (https://ninja-build.org/)  
   * Install cmake (https://cmake.org/download/)
   * Install git (https://git-scm.com/download/win)
-  * Make sure git, cmake and ninja are in your PATH environment variable.
+  * Install NSIS (https://nsis.sourceforge.io/Download)
+  * Make sure git, cmake, nsis and ninja are in your PATH environment variable.
 
 ## Compile and build package
 
