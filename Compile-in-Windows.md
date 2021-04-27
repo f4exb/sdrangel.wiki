@@ -36,3 +36,7 @@ Passing  `-DCMAKE_BUILD_TYPE=Debug` or `-DCMAKE_BUILD_TYPE=RelWithDebInfo` (ligh
 To debug using Visual Studio, run:
 
     devenv /DebugExe .\bin\SDRangel.exe 
+
+## Notes
+
+MSVC compiles std::string incompatibly for Release and Debug builds, which means you can mix different builds of libraries that include std::string in their APIs such as the DAB and UHD libraries. DAB lib is built with SDRangel, so not a problem, but there's currently only a Release build of uhd.dll in the sdrangel-windows-externals repo. This will cause an exception if used with a Debug build of SDRangel. As a workaround, you'll need to either delete uhd.dll before debugging, or replace it with a Debug version you've built.
