@@ -2,6 +2,10 @@
 
 This type of plugin is different from device and channel plugins and apply a particular piece of functionality that can interact and control device, channel and possibly other feature plugins.
 
+## Antenna tools
+
+The Antenna Tools feature has a couple of calculators to help with antenna design and tuning. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/antennatools/readme.md)
+
 ## Automatic Frequency Control (AFC)
 
 This plugin makes the link between a frequency tracker and other channels in order to have them controlled by the frequency tracker. Thus it closes the loop to effectively make an automatic frequency control system. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/afc/readme.md) 
