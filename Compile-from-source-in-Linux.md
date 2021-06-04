@@ -6,9 +6,9 @@ If you choose to compile from source it is assumed that the machine on which you
 
 <h2>Instructions for manual build</h2>
 
-Compiling from source is assumed to be done in a Linux system with an Ubuntu 20.10 distribution. 20.10 is preferred over the 20.04 LTS because it solves 2 nasty bugs:
-* [#615](https://github.com/f4exb/sdrangel/issues/615): resolved by Qt 5.14.2
-* [#600](https://github.com/f4exb/sdrangel/issues/600): resolved by kernel 5.8
+Compiling from source is assumed to be done in a Linux system with an Ubuntu 21.04 distribution (originally 20.10 was required). 21.04 is preferred over the 20.04 LTS because it solves 2 nasty bugs:
+* [#615](https://github.com/f4exb/sdrangel/issues/615): resolved by Qt 5.14.2 (now Qt 5.15.2)
+* [#600](https://github.com/f4exb/sdrangel/issues/600): resolved by kernel 5.8 (now 5.11)
 
 Be aware that if you choose a different distribution with earlier versions these bugs may re-appear. Compilation instructions are not different from 20.04. 
 
@@ -30,7 +30,7 @@ As a general prerequisite you should have the following packages installed:
 
 <pre><code>sudo apt-get update && sudo apt-get -y install \
 git cmake g++ pkg-config autoconf automake libtool libfftw3-dev libusb-1.0-0-dev libusb-dev \
-qt5-default qtbase5-dev qtchooser libqt5multimedia5-plugins qtmultimedia5-dev libqt5websockets5-dev \
+qtbase5-dev qtchooser libqt5multimedia5-plugins qtmultimedia5-dev libqt5websockets5-dev \
 qttools5-dev qttools5-dev-tools libqt5opengl5-dev qtbase5-dev libqt5quick5 libqt5charts5-dev \
 qml-module-qtlocation  qml-module-qtlocation qml-module-qtpositioning qml-module-qtquick-window2 \
 qml-module-qtquick-dialogs qml-module-qtquick-controls qml-module-qtquick-controls2 qml-module-qtquick-layouts \
