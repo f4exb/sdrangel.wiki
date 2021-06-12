@@ -64,6 +64,10 @@ This plugin can be used to demodulate and decode FreeDV signals (see: https://fr
 
 This plugin is used to listen to a narrow band FM station such as PMR or Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodnfm/readme.md)
 
+## Noise figure measurement plugin
+
+This plugin can be used to calculate the noise figure (NF) of a receiver (SDR as well as optionally one or more LNAs). It uses the Y-factor method and requires a calibrated noise source. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/noisefigure/readme.md)
+
 ## Packet radio demodulator plugin
 
 This plugin can be used to demodulate packet radio (APRS/AX.25) data packets. Received packets can be sent to the APRS Feature for decoding and display. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpacket/readme.md)
