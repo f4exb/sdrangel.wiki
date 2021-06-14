@@ -31,7 +31,7 @@ After an initial build of 'ninja package', rather than repeatedly building the i
 
 Passing  `-DCMAKE_BUILD_TYPE=Debug` or `-DCMAKE_BUILD_TYPE=RelWithDebInfo` (lighter but may be less precise) to the cmake command will create a version that is easier to debug for yourself or the maintainers.
 
-Passing -DDEBUG_OUTPUT=ON will enable debug output (qDebug()) to the console.
+Passing -DHIDE_CONSOLE=OFF will enable debug output (qDebug()) to the command prompt.
 
 ## Debugging
 
