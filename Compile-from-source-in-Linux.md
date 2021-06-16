@@ -254,7 +254,7 @@ make install
 <h3>USRP</h3>
 
 Prerequisites:
-<pre><code>install libboost-all-dev libusb-1.0-0-dev python-mako doxygen python-docutils cmake build-essential
+<pre><code>sudo apt install libboost-all-dev libusb-1.0-0-dev python3-mako doxygen python3-docutils cmake build-essential
 </code></pre>
 <pre><code>cd /opt/build
 git clone https://github.com/EttusResearch/uhd.git
