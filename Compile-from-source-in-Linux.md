@@ -154,7 +154,7 @@ Specific versions of packages listed are the ones developers have tested, and ar
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/host.git libairspy
 cd libairspy
-git reset --hard bfb667080936ca5c2d23b3282f5893931ec38d3f
+git reset --hard v1.0.10
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspy ..
 make -j4 install
