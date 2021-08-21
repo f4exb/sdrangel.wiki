@@ -80,7 +80,7 @@ cd janus-gateway
 Build and install:
 ```
 sh autogen.sh
-./configure --prefix=/opt/install/janus
+./configure --prefix=/opt/install/janus --disable-aes-gcm
 make -j4
 make install
 ```
