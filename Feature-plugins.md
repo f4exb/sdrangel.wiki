@@ -10,6 +10,10 @@ The Antenna Tools feature has a couple of calculators to help with antenna desig
 
 This plugin makes the link between a frequency tracker and other channels in order to have them controlled by the frequency tracker. Thus it closes the loop to effectively make an automatic frequency control system. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/afc/readme.md) 
 
+## AIS Feature plugin
+
+The AIS feature displays a table containing the most recent information about vessels, base-stations and aids-to-navigation, based on messages received via AIS Demodulators. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/ais/readme.md)
+
 ## APRS Feature Plugin
 
 The APRS plugin displays APRS (Automatic Packet Reporting System) packets. APRS packets can be received over RF via one or more [Packet Demodulator source channels](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpacket/readme.md) or from the Internet via an APRS-IS IGate. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/aprs/readme.md)
