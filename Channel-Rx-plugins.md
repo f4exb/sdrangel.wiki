@@ -75,6 +75,10 @@ This plugin can be used to demodulate packet radio (APRS/AX.25) data packets. Re
 ## Pager plugin
 This plugin can be used to demodulate POCSAG pager messages. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpager/readme.md)
 
+## Radioastronomy plugin
+
+The Radio Astronomy plugin provides a number of tools to help make radio astronomy measurements. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/radioastronomy/readme.md)
+
 ## Radio clock plugin
 This plugin can be used to demodulate radio clock signals, such as MSF, DCF77, TDF and WWVB. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/radioclock/readme.md)
 
