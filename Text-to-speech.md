@@ -5,3 +5,8 @@ Some plugins feature a text to speech feature. Internally it uses the `QTextToSp
 Example with espeak engine in Ubuntu:
 
 `sudo apt install espeak libespeak1 speech-dispatcher-espeak`
+
+Plugins with text to speech feature:
+
+* ADSB demod
+* Satellite tracker feature
