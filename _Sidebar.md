@@ -12,6 +12,7 @@
     * [Networking audio](./Networking-audio)
     * [WSJT X](./WSJT-X)
     * [Decoding Morse from audio](./Decoding-Morse-code-from-audio)
+    * [Text to speech](./Text-to-speech)
   * Plugins
     * [Channel plugins with special conditions](./Channel-plugins-with-special-conditions)
     * [Channel Rx plugins](./Channel-Rx-plugins)
