@@ -26,9 +26,9 @@ This applies when neither of the two previous possibilities apply. Although it i
 
 <h4>Installer for Windows 10</h4>
 
-The binary is built at CI/CD premises on a Windows server 2016 VM with MSVC 2017 and thus applies in this context which also encompasses Windows 10 for the desktop environments. This does not apply to any other flavor of Windows.
+The binary is built with the Actions CI/CD pipeline using MSVC 2019 and thus applies in this context and is meant to run on Windows 10. This does not apply to any other flavor of Windows.
 
-The archive is a self extracting installer *sdrangel-&lt;vesion&gt;-win64.exe* that you invoke by double clicking on the downloaded copy. You have to follow the different menus to install the program in a default location or a different location of your choice.
+The archive contains a self extracting installer *sdrangel-&lt;vesion&gt;-win64.exe* that you invoke by double clicking on it. You have to follow the different menus to install the program in a default location or a different location of your choice.
 
 <h4>Archive for Linux Ubuntu 20.04</h4>
 
