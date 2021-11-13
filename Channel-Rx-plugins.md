@@ -16,6 +16,10 @@ Note that the old Channel Analyzer plugin was decommissioned in favor of the "Ne
 
 This plugin is used to decode and visualize ADS-B messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodadsb/readme.md)
 
+## AIS demod plugin
+
+This plugin is used to decode AIS messages. Messages can be sent to the AIS feature for display in the Map feature. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demodais/readme.md)
+
 ## AM demod plugin
 
 This plugin is used to listen to AM stations such as air traffic or AM broadcast. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodam/readme.md)
