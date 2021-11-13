@@ -16,6 +16,10 @@ This plugin is used to retrieve the samples sent from another device set in the 
 
 This plugin can be used to transmit IEEE 802.15.4 frames. The 802.15.4 PHY & RF layers are used by networking layers such as ZigBee, 6LoWPAN and others. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channeltx/mod802.15.4/readme.md)
 
+## AIS modulator plugin
+
+This plugin can be used to transmit AIS messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channeltx/modais/readme.md)
+
 ## AM modulator plugin
 
 This plugin is used to produce a relatively narrowband (1 to 40 kHz) AM modulated signal. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modam/readme.md)
