@@ -26,6 +26,15 @@ This plugin can be used to analyze the real demodulated signal from some Rx chan
 
 The GS-232 Rotator Controller feature plugin allows SDRangel to send commands to GS-232 rotators. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/gs232controller/readme.md)
 
+
+## Jogdial controller feature plugin
+
+This plugin aims at supporting frequency control via a "jog dial". A jog dial, jog wheel, shuttle dial, or shuttle wheel is a type of knob, ring, wheel, or dial which allows the user to shuttle or jog through audio or video media.
+
+It is designed to support the Contour ShuttleXpress and ShuttlePro products but as it is keyboard keys based any device capable of reproducing the same key sequences including a standard keyboard can interact with this plugin.
+
+The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/jogdialcontroller/readme.md)
+
 ## Map Feature Plugin
 
 The Map Feature plugin displays a world map. It can display street maps, satellite imagery as well as custom map types. On top of this, it can plot data from other plugins, such as 
