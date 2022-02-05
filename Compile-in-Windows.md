@@ -1,7 +1,7 @@
 ## Prerequisites
 
   * Install Visual Studio 2019 with Desktop development for C++ and MFC (Community edition is free - https://visualstudio.microsoft.com/vs/community/)
-  * Install Qt 5.15.x (including optional Qt Charts) for MSVC 2019 64-bit (https://www.qt.io/download-open-source)
+  * Install Qt 5.15.x (including optional Qt Charts and Qt WebEngine) for MSVC 2019 64-bit (https://www.qt.io/download-open-source)
   * Install Boost (https://www.boost.org/users/download/)
   * Install ninja (https://ninja-build.org/)  
   * Install cmake (https://cmake.org/download/) - May also be installed with Visual Studio
