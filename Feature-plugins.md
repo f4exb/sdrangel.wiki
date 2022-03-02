@@ -37,17 +37,25 @@ The user interface is described [here](https://github.com/f4exb/sdrangel/blob/ma
 
 ## Map Feature Plugin
 
-The Map Feature plugin displays a world map. It can display street maps, satellite imagery as well as custom map types. On top of this, it can plot data from other plugins, such as 
+The Map Feature plugin displays a world map in 2D and 3D. It can display street maps, satellite imagery as well as custom map types. On top of this, it can plot data from other plugins, such as 
 
   - APRS symbols from the [APRS Feature](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/aprs/readme.md), 
   - aircraft from the [ADS-B Demodulator](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodadsb/readme.md) 
-  - or the Sun,Moon and Stars from the [Star Tracker](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/startracker/readme.md). 
+  - ships from the [AIS Feature](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/ais/readme.md) 
+  - satellites from the [Satellite Tracker](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/satellitetracker/readme.md) 
+  - weather balloons from the [Radiosonde Feature](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/radiosonde/readme.md). 
+  - satellite weather imagery from the [APT Demodulator](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodapt/readme.md) 
+  - or the Sun, Moon and Stars from the [Star Tracker](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/startracker/readme.md). 
 
-It can also display beacon locations based on the IARU Region 1 beacon database. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/map/readme.md)
+It can also display beacon locations based on the IARU Region 1 beacon database as well as radio time transmitters. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/map/readme.md)
 
 ## PER tester
 
 The Packet Error Rate (PER) Tester feature can be used to measure the packet error rate over digital, packet based protcols such as AX.25 (Packet mod/demod), LoRa (ChipChat mod/demod) and 802.15.4. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/pertester/readme.md)
+
+## Radiosonde
+
+The Radiosonde feature combines and displays data from Radiosonde demodulators. It can plot charts showing how altitude, PTU (Pressure, Temperature and Humidity) vary over the flight of the weather balloons.  The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/radiosonde/readme.md)
 
 ## RigCtl server
 
