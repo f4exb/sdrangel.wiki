@@ -90,6 +90,9 @@ The Radio Astronomy plugin provides a number of tools to help make radio astrono
 ## Radio clock plugin
 This plugin can be used to demodulate radio clock signals, such as MSF, DCF77, TDF and WWVB. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/radioclock/readme.md)
 
+## Radiosonde demodulator plugin
+This plugin can be used to demodulate RS41 radiosonde signals from weather balloons. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodradiosonde/readme.md)
+
 ## SSB demod plugin
 
 This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodssb/readme.md)
