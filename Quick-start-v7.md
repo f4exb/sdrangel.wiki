@@ -133,7 +133,7 @@ To reduce the size to its minimum (shrink window) click on the "shrink" icon:
 
 More controls and menus are available that will not be detailed in this quick start. For more details please check
 
-  - Device window controls
+  - [Device window controls](https://github.com/f4exb/sdrangel/tree/v7/sdrgui/device)
   - Main spectrum window controls
   - Channel window controls
   - Feature window controls
