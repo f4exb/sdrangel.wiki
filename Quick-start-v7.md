@@ -135,7 +135,7 @@ More controls and menus are available that will not be detailed in this quick st
   - [Device window controls](https://github.com/f4exb/sdrangel/blob/v7/sdrgui/device/readme.md)
   - [Main spectrum window controls](https://github.com/f4exb/sdrangel/blob/v7/sdrgui/mainspectrum/readme.md)
   - [Channel window controls](https://github.com/f4exb/sdrangel/blob/v7/sdrgui/channel/readme.md)
-  - [Feature window controls]((https://github.com/f4exb/sdrangel/blob/v7/sdrgui/feature/readme.md))
+  - [Feature window controls](https://github.com/f4exb/sdrangel/blob/v7/sdrgui/feature/readme.md)
 
 Now you will add a channel to the receiver that will process samples in the bandwidth of the receiver that depends on device sample rate and decimation. In our example the bandwidth is 64 kHz and is displayed below the start button of the device window:
 
