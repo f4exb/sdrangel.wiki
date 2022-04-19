@@ -161,6 +161,8 @@ After some tuning you can eventually see something like this and hear some sound
 
 ![Quick 15](images/quick_v7/quick_15.png)
 
+Note that your setup will be saved and restored across program stop/start cycles as the default configuration. If you want to restart from scratch you have to specify the `--scratch` option on the command line. You can also save different configurations by opening a dialog from the `Preferences` / `Configuration` menu.
+
 This is a very brief introduction on how to get you started quickly. Please read the other pages of the Wiki in particular to get the details of device and channel plugins.
 
 You can also create transmitters and MIMO devices with the following buttons in the top bar of the workspace window:
