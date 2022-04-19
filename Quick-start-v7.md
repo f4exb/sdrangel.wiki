@@ -112,7 +112,7 @@ Open the drop down list or flip through with the mouse wheel and select RTL-SDR 
 
 ![Quick 05](images/quick_v7/quick_05.png)
 
-Click `OK` and the receiver UI and its corresponding main spectrum is put on the workspace
+Click `OK` and the receiver UI and its corresponding main spectrum is added to the workspace
 
 ![Quick 06](images/quick_v7/quick_06.png)
 
@@ -124,7 +124,6 @@ You can move the windows with drag/drop seizing the top left index display, titl
 
 ![Quick 08](images/quick_v7/quick_08.png)
 
-
 Spectrum, channel and feature windows have the same resize and move options
 
 To reduce the size to its minimum (shrink window) click on the "shrink" icon:
@@ -134,9 +133,9 @@ To reduce the size to its minimum (shrink window) click on the "shrink" icon:
 More controls and menus are available that will not be detailed in this quick start. For more details please check
 
   - [Device window controls](https://github.com/f4exb/sdrangel/blob/v7/sdrgui/device/readme.md)
-  - Main spectrum window controls
+  - [Main spectrum window controls](https://github.com/f4exb/sdrangel/blob/v7/sdrgui/mainspectrum/readme.md)
   - [Channel window controls](https://github.com/f4exb/sdrangel/blob/v7/sdrgui/channel/readme.md)
-  - Feature window controls
+  - [Feature window controls]((https://github.com/f4exb/sdrangel/blob/v7/sdrgui/feature/readme.md))
 
 Now you will add a channel to the receiver that will process samples in the bandwidth of the receiver that depends on device sample rate and decimation. In our example the bandwidth is 64 kHz and is displayed below the start button of the device window:
 
