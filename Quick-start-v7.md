@@ -116,10 +116,6 @@ Click `OK` and the receiver UI and its corresponding main spectrum is added to t
 
 ![Quick 06](images/quick_v7/quick_06.png)
 
-You can resize the windows using the gray size grips on the top right or bottom right corners:
-
-![Quick 07](images/quick_v7/quick_07.png)
-
 You can move the windows with drag/drop seizing the top left index display, title on the top or the status, absolute frequency (or empty) display at the bottom:
 
 ![Quick 08](images/quick_v7/quick_08.png)
