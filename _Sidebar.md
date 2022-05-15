@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [Quick start](./Quick-start)
+  * [Quick start legacy (v6)](./Quick-start)
   * [Quick start v7 - experimental](https://github.com/f4exb/sdrangel/wiki/Quick-start-v7)
   * [Hardware requirements](./Hardware-requirements) 
   * [High DPI displays](./High-DPI-displays)
