@@ -1,6 +1,5 @@
   * [Home](./Home)
-  * [Quick start legacy (v6)](./Quick-start-legacy-(v6))
-  * [Quick start v7 - experimental](https://github.com/f4exb/sdrangel/wiki/Quick-start-v7)
+  * [Quick start](https://github.com/f4exb/sdrangel/wiki/Quick-start)
   * [Hardware requirements](./Hardware-requirements) 
   * [High DPI displays](./High-DPI-displays)
   * [Compile in Linux](./Compile-from-source-in-Linux)
