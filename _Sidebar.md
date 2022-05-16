@@ -5,7 +5,7 @@
   * [High DPI displays](./High-DPI-displays)
   * [Compile in Linux](./Compile-from-source-in-Linux)
   * [Compile in Windows](./Compile-in-Windows)
-  * [Compile in MacOs](./Compile-in-MacOS)
+  * [Compile in MacOS](./Compile-in-MacOS)
   * [History and major releases](./History-and-major-releases)
   * Audio related
     * [Notes on Pulseaudio setup](./Notes-on-Pulseaudio-setup)
