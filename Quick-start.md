@@ -97,6 +97,8 @@ Click on `Workspaces` then `New` to create a new workspace:
 
 ![Quick 02](images/quick_v7/quick_02.png)
 
+You may want to toggle the "AS" button on the top bar of the workspace so that items will be placed automatically in a layout similar to what existed previously. You can trigger auto placement anytime by clicking on the "S" (stack) button. The rest of the document assumes a freehand layout (no "AS" nor "S" clicked).
+
 Create a receiver by clicking on the receiving antenna icon:
 
 ![Quick 03](images/quick_v7/quick_03.png)
