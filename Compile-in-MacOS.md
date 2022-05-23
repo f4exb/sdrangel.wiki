@@ -88,3 +88,5 @@ If there are SSL certificate errors fetching third party code, use -DCMAKE_TLS_V
 If you have multiple versions of Python installed, you can specify which has the required packages with -DPYTHON_EXECUTABLE=/Library/Frameworks/Python.framework/Versions/3.8/bin/python3
 
 Use -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON to get make to display commands it is executing.
+
+When building a release, use -DARCH_OPT=nehalem so that AVX instructions aren't used, as some older CPUs do not have them (Will require SSE4_2).
