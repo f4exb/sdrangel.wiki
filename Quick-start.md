@@ -34,6 +34,8 @@ The archive contains a self extracting installer *sdrangel-&lt;vesion&gt;-win64.
 
 <h4>Archive for Linux Ubuntu 20.04</h4>
 
+<h1>Yes this is for UBUNTU 20.04</h1>
+
 The binary is built in a Ubuntu 20.04 based Docker image using gcc and thus applies in this context. This does not apply to any other Linux distribution including other releases of Ubuntu.
 
 The archive is a tar gzipped archive *sdrangel-&lt;run&gt;-master.tar.gz* of a *sdrangel-&lt;run&gt;-master* directory where the following files can be found:
