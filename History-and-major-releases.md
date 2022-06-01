@@ -38,3 +38,7 @@ Since version 5 the capability to process multiple coherent channels for both Rx
 <h2>Feature plugins</h2>
 
 Although there were existing with the v4 and v5 latest minor releases. The merge back of v5 branch into master as v6 makes feature plugins a prominent new feature in v6
+
+<h2>Main UI complete revamping</h2>
+
+The major change concerns the top level UI which is built around workspaces where the user can arrange the different component windows freely. This is radically parting from the rather rigid design imposed by the default Qt application main window with a central window that used to support the main spectrum and docking areas on the sides. With this update the essential of the screen space is what is called a MDI area standing for Multiple Document Interface which allows a lot more flexibility. As component windows become more autonomous they can also receive controls that match their own functionality. For example you will create a device from a workspace then add channels from the device. Flexibility in the arrangement of components allows you to compose the workspaces it the way it best fits your needs making a radio that is software defined rather than software defined by radio which I think used to be the case.
