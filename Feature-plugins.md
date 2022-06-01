@@ -1,10 +1,14 @@
 # Feature plugins
 
-This type of plugin is different from device and channel plugins and apply a particular piece of functionality that can interact and control device, channel and possibly other feature plugins.
+This type of plugin is different from device and channel plugins and apply a particular piece of functionality that can interact and control device, channel and possibly other feature plugins. DV serial devices are supported using the [SerialDV](https://github.com/f4exb/serialDV) library that is a mandatory requirement for this feature to be compiled. 
 
 ## Antenna tools
 
 The Antenna Tools feature has a couple of calculators to help with antenna design and tuning. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/antennatools/readme.md)
+
+## AMBE devices control
+
+Control AMBE3000 serial a.k.a. DV serial devices or AMBE server addresses to use for AMBE digital voice processing. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/ambe/readme.md)
 
 ## Automatic Frequency Control (AFC)
 
@@ -34,6 +38,10 @@ This plugin aims at supporting frequency control via a "jog dial". A jog dial, j
 It is designed to support the Contour ShuttleXpress and ShuttlePro products but as it is keyboard keys based any device capable of reproducing the same key sequences including a standard keyboard can interact with this plugin.
 
 The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/jogdialcontroller/readme.md)
+
+## LimeRFE controller
+
+This plugin supports the [LimeRFE](https://github.com/myriadrf/LimeRFE) board. This board hosts a hardware power amplifier (PA) module with appropriate filtering and support circuitry to augment primarily but not only the LimeSDR, LimeSDR Mini, and LimeNET Micro platforms, providing a complete solution that addresses real life applications ranging from HAM radio to standards-compliant cellular network implementations. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/limerfe/readme.md)
 
 ## Map Feature Plugin
 
