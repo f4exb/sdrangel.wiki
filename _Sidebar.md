@@ -1,6 +1,8 @@
   * [Home](./Home)
   * [Quick start](https://github.com/f4exb/sdrangel/wiki/Quick-start)
   * [Quick start legacy (v6)](https://github.com/f4exb/sdrangel/wiki/Quick-start---Legacy-(v6))
+    * [Main Window](https://github.com/f4exb/sdrangel/blob/master/sdrgui/readme.md)
+    * [Spectrum](https://github.com/f4exb/sdrangel/blob/master/sdrgui/mainspectrum/readme.md)
   * [Hardware requirements](./Hardware-requirements) 
   * [High DPI displays](./High-DPI-displays)
   * [Compile in Linux](./Compile-from-source-in-Linux)
