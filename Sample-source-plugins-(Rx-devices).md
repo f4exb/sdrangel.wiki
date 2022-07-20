@@ -63,6 +63,10 @@ This plugin is used to get the I/Q data from a PlutoSDR device in Rx mode. The u
 
 This plugin is used to get the I/Q data from a distant instance of SDRangel. This instance must have a remote sink channel defined to which the remote input is connected. Transfer uses UDP packets with FEC to recover possible lost blocks. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/remoteinput/readme.md)
 
+## Remote TCP input plugin
+
+This plugin is used to get the I/Q data from a distant instance of SDRangel or rtl_tcp. Transfer uses TCP stream.The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/remotetcpinput/readme.md)
+
 ## RTL-SDR plugin
 
 This plugin is used to get the I/Q data from a RTL-SDR device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/rtlsdr/readme.md)
