@@ -54,6 +54,10 @@ Not supported.
 
 Not supported directly. Please contact the maintainer of these packages.
 
+<h4>Mac O/S</h4>
+
+For most releases you will find a `.dmg` file.
+
 <h2>Before you run</h2>
 
 <h3>Prerequisite for Windows distribution</h3>
