@@ -32,11 +32,9 @@ The binary is built with the Actions CI/CD pipeline using MSVC 2022 and thus app
 
 The archive contains a self extracting installer *sdrangel-&lt;vesion&gt;-win64.exe* that you invoke by double clicking on it. You have to follow the different menus to install the program in a default location or a different location of your choice.
 
-<h4>Archive for Linux Ubuntu 20.04</h4>
+<h4>Archive for Linux Ubuntu 22.04</h4>
 
-<h1>Yes this is for UBUNTU 20.04</h1>
-
-The binary is built in a Ubuntu 20.04 based Docker image using gcc and thus applies in this context. This does not apply to any other Linux distribution including other releases of Ubuntu.
+The binary is built in a Ubuntu 22.04 based Docker image using gcc and thus applies in this context. This does not apply to any other Linux distributions including other releases of Ubuntu.
 
 The archive is a tar gzipped archive *sdrangel-&lt;run&gt;-master.tar.gz* of a *sdrangel-&lt;run&gt;-master* directory where the following files can be found:
   - *sdrangel_&lt;version&gt;-amd64.deb* is a Debian package that can be installed with *sudo apt-get install sdrangel_&lt;version&gt;-amd64.deb* command. Occasionnally after this command you may have to force the installation of dependencies with the *sudo apt-get -f install* command.
