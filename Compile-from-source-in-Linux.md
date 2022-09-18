@@ -255,8 +255,7 @@ Prerequisites:
 </code></pre>
 <pre><code>cd /opt/build
 git clone https://github.com/EttusResearch/uhd.git
-git fetch origin UHD-4.0
-git checkout UHD-4.0
+git reset --hard v4.3.0.0
 cd uhd/host
 mkdir build
 cd build
