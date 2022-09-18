@@ -28,7 +28,6 @@ A SDR application is complex having close interaction with hardware devices most
 
 This corresponds to the reference development environment and environments for which the artifacts are built:
   - Linux Ubuntu 22.04
-  - Linux Ubuntu 20.04 
   - Windows 10
 
 <h2>Snap and Flatpak</h2>
