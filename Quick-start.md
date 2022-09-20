@@ -26,7 +26,7 @@ This is the other recommended way and applies to a Linux system with Docker inst
 
 This applies when neither of the two previous possibilities apply. Although it is possible to build an installer for Windows on your own system most Windows users will rather use the distributed installer. For each release from the `master` branch the CI/CD system will ship two archives for the corresponding release in the [releases](https://github.com/f4exb/sdrangel/releases) section.
 
-<h4>Installer for Windows 10</h4>
+<h4>Installer for Windows 10 & 11</h4>
 
 The binary is built with the Actions CI/CD pipeline using MSVC 2022 and thus applies in this context and is meant to run on Windows 10. This does not apply to any other flavor of Windows.
 
@@ -47,6 +47,12 @@ Note that for some releases a *sdrangel-&lt;run&gt;-dev.tar.gz* archive is produ
 <h4>Snap, Flatpak and the like</h4>
 
 Not supported.
+
+<h4>Fedora</h4>
+
+Install from the command line, with: `dnf install sdrangel`
+
+Note that the following plugins are not yet included: Satellite Tracker, DAB Demod, APT Demod
 
 <h4>Other distributions (OpenSuSE, Arch...)</h4>
 
