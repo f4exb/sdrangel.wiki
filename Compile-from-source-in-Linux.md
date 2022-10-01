@@ -41,10 +41,12 @@ These are dependencies, and are required to build SDRangel properly with all its
 
 <h3>APT</h3>
 
-<pre><code>cd /opt/build
+<pre><code># Optionally: sudo apt-get install libsndfile-dev
+cd /opt/build
 git clone https://github.com/srcejon/aptdec.git
 cd aptdec
 git checkout libaptdec
+git submodule update --init --recursive
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/aptdec ..
 make -j $(nproc) install
