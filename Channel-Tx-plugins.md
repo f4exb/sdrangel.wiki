@@ -4,10 +4,6 @@ These plugins live on the transmission (Tx) side. Plugins can be used as a sink 
 
 The plugins documented here are:
 
-## File source plugin
-
-This plugin can be used to read I/Q samples from a file recorded in `.sdriq` format. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/filesource/readme.md) 
-
 ## AIS modulator plugin
 
 This plugin can be used to transmit AIS messages. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channeltx/modais/readme.md)
@@ -28,6 +24,10 @@ Chirp Chat is an experimental mode developed only in SDRangel based on chirp mod
 
 This plugin can be used to generate DVB-S signals for Digital Amateur TeleVision. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/moddatv/readme.md)
 
+## File source plugin
+
+This plugin can be used to read I/Q samples from a file recorded in `.sdriq` format. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/filesource/readme.md) 
+
 ## FreeDV modulator plugin
 
 This plugin can be used to generate a signal using the FreeDV digital mode (see: https://freedv.org). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modfreedv/readme.md)
@@ -40,6 +40,14 @@ Supported PHYs include: 20kbps BPSK, 40kbps BPSK, 100kpbs <1GHZ O-QPSK, 250kpbs 
 
 The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/mod802.15.4/readme.md)
 
+## Local source plugin
+
+This plugin is used to retrieve the samples sent from another device set in the same instance of SDRangel that uses a local output plugin. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/localsource/readme.md) 
+
+## M17 modulator plugin
+
+This plugin encodes and modulates transmissions made in the [M17 protocol](https://spec.m17project.org/). M17 is a fully Open Source and Open Source audio codec based project (Codec2) for FM based digital voice amateur radio. More information is available [here](https://m17project.org/). The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modm17/readme.md)
+
 ## NFM modulator plugin
 
 This plugin is used to produce a narrow band FM signal (1 to 40 kHz) with deviation up to 25 kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modnfm/readme.md)
@@ -48,20 +56,21 @@ This plugin is used to produce a narrow band FM signal (1 to 40 kHz) with deviat
 
 This plugin is used to transmit AX.25 Packet Radio frames. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modpacket/readme.md)
 
-## SSB modulator plugin
-
-This plugin is used to produce SSB (or DSB, or CW) signal often used by Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modssb/readme.md)
-
-## WFM modulator plugin
-
-This plugin is used to produce a wide band FM signal (1 to 250 kHz) with deviation up to 100kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modwfm/readme.md)
-
 ## Remote source plugin
 
 This plugin can be used to receive samples from a distant instance of SDRangel that uses the remote output plugin to send its samples over the network. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/remotesource/readme.md)
+
+## SSB modulator plugin
+
+This plugin is used to produce SSB (or DSB, or CW) signal often used by Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modssb/readme.md)
 
 ## UDP source plugin
 
 This plugin can be used to receive samples from an application over the network using UDP blocks. For example this can be used to make a connection from GNUradio using its UDP sink block. It can also be used with a UDP source block in a transponder configuration within SDRangel. Also some of the Rx plugins provide an optional UDP output with their audio that can be used for a similar purpose. Note that only the UDP source provides I/Q samples and is therefore suitable for a linear transponder. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/udpsource/readme.md)
 
 This is different from the Daemon sink which purpose is to send the full baseband with no further filtering and no interpolation other than powers of two.
+
+## WFM modulator plugin
+
+This plugin is used to produce a wide band FM signal (1 to 250 kHz) with deviation up to 100kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channeltx/modwfm/readme.md)
+
