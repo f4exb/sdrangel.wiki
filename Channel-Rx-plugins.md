@@ -68,6 +68,10 @@ This plugin can be used to record channel I/Q data. Its functionality replaces t
 
 This plugin can be used to demodulate and decode FreeDV signals (see: https://freedv.org). Not all modes are supported. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodfreedv/readme.md)
 
+## M17 demod plugin
+
+This plugin demodulates and decodes transmissions made in the [M17 protocol](https://spec.m17project.org/) M17 is a fully Open Source and Open Source audio codec based project (Codec2) for FM based digital voice amateur radio. More information is available [here](https://m17project.org/). The user interface is describled [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodm17/readme.md)
+
 ## NFM demod plugin
 
 This plugin is used to listen to a narrow band FM station such as PMR or Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodnfm/readme.md)
