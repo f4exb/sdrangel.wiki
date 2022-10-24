@@ -18,7 +18,7 @@ In a terminal, run:
 
 ## Prerequisites
 
-  * Install XCode from AppStore (Need Xcode 11.3.1 for Mojave from Apple developer website, rather than App Store)
+  * Install XCode from AppStore (If building on Mojave, use Xcode 11.3.1 from Apple developer website, rather than App Store)
   * Install Qt 5.15.2 from https://www.qt.io/download  (Installed in $HOME/Qt) (This includes cmake)
   * Install git from https://git-scm.com/download/mac if using latest XCode - not needed for XCode 11.3.1
   * Install SDRPlay API from SDRplay.com (Catalina version SDRplay_RSP_API-MaxOSX-3.07.3.pkg) - Installs headers in to /usr/local
