@@ -402,6 +402,40 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 make -j $(nproc) install
 </code></pre>
 
+<h4>Build for Qt6</h4>
+
+Since version 7.8.4 the code is compatible with Qt6 but is still experimental. First you have to install Qt6 dependencies:
+
+<pre><code>sudo apt-get update && sudo apt-get -y install \
+    qt6-base-dev \
+    libqt6websockets6-dev \
+    qt6-multimedia-dev \
+    libqt6serialport6-dev \
+    libqt6core5compat6-dev \
+    libqt6multimedia6 \
+    libqt6opengl6-dev \
+    libqt6quick6 \
+    libqt6charts6-dev \
+    qml6-module-qtpositioning \
+    qml6-module-qtquick-window \ 
+    qml6-module-qtquick-dialogs \
+    qml6-module-qtquick-controls \
+    qml6-module-qtquick-layouts \
+    libqt6serialport6-dev \
+    qt6-declarative-dev \
+    qt6-webengine-dev \
+    qt6-base-private-dev    
+    qt6-webengine-dev-tools
+</code></pre>
+
+Then you can use the cmake Qt6 preset:
+
+<pre><code>cd /opt/build/sdrangel
+cmake --preset default-qt6
+cd build-qt6
+make -j $(nproc) install
+</code></pre>
+
 <h2>Developer Docs</h2>
 
 There is always a balance between spending time working on developer documentation and a focus on getting functional software. SDRAngel developers (like most developers) give working software a higher priority than comprehensive documentation. End user documentation is found on this wiki. Developer documentation is created on your machine. To do this, ensure that these additional packages are installed before the additional <code>cmake</code> step above.
