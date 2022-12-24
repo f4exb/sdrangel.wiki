@@ -62,6 +62,10 @@ Not supported directly. Please contact the maintainer of these packages.
 
 For most releases you will find a `.dmg` file.
 
+<h4>Android</h4>
+
+Install from [Play Store](https://play.google.com/store/apps/details?id=org.sdrangel)
+
 <h2>Before you run</h2>
 
 <h3>Prerequisite for Windows distribution</h3>
