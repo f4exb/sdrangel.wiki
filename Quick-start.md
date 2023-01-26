@@ -52,7 +52,7 @@ Not supported.
 
 Install from the command line, with: `dnf install sdrangel`
 
-Note that the following plugins are not yet included: Satellite Tracker, DAB Demod, APT Demod
+Note that the following plugins are not yet included: Satellite Tracker, DAB Demod, APT Demod, DSD Demod.
 
 <h4>Other distributions (OpenSuSE, Arch...)</h4>
 
