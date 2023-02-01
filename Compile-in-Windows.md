@@ -1,17 +1,17 @@
 ## Prerequisites
 
-  * Install Visual Studio 2019 with Desktop development for C++ and MFC (Community edition is free - https://visualstudio.microsoft.com/vs/community/)
-  * Install Qt 5.15.x (including optional Qt Charts and Qt WebEngine) for MSVC 2019 64-bit (https://www.qt.io/download-open-source)
+  * Install Visual Studio 2022 with Desktop development for C++ and MFC (Community edition is free - https://visualstudio.microsoft.com/vs/community/)
+  * Install Qt 5.15.2 (including optional Qt Charts and Qt WebEngine) for MSVC 2019 64-bit (https://www.qt.io/download-open-source)
   * Install Boost (https://www.boost.org/users/download/)
-  * Install ninja (https://ninja-build.org/)  
-  * Install cmake (https://cmake.org/download/) - May also be installed with Visual Studio
+  * Install ninja (https://ninja-build.org/) - May also be installed with Qt
+  * Install cmake (https://cmake.org/download/) - May also be installed with Visual Studio or Qt
   * Install git (https://git-scm.com/download/win)
   * Install NSIS (https://nsis.sourceforge.io/Download)
   * Make sure git, cmake, nsis and ninja are in your PATH environment variable.
 
 ## Compile and build package
 
-Run Visual Studio shell: `Start > Visual Studio 2019 > x64 Native Tools Command Prompt for VS 2019` Then:
+Run Visual Studio shell: `Start > Visual Studio 2022 > x64 Native Tools Command Prompt for VS 2022` Then:
 
     cd %userprofile% (or wherever you want to build that has 10GB free space)
     git clone https://github.com/f4exb/sdrangel.git
@@ -19,7 +19,7 @@ Run Visual Studio shell: `Start > Visual Studio 2019 > x64 Native Tools Command 
     git submodule update --init --recursive
     mkdir build
     cd build
-    cmake -Wno-dev -G Ninja -DCMAKE_BUILD_TYPE=Release -DRX_SAMPLE_24BIT=ON -DCMAKE_PREFIX_PATH=C:\Qt\5.15.2\msvc2019_64;C:\boost_1_74_0 ..
+    cmake -Wno-dev -G Ninja -DCMAKE_BUILD_TYPE=Release -DRX_SAMPLE_24BIT=ON -DCMAKE_PREFIX_PATH=C:\Qt\5.15.2\msvc2019_64;C:\boost_1_81_1 ..
     ninja
     ninja package
 
