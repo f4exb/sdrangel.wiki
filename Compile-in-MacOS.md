@@ -21,6 +21,7 @@ In a terminal, run:
   * Install XCode from AppStore (If building on Mojave, use Xcode 11.3.1 from Apple developer website, rather than App Store)
   * Install Qt 5.15.2 from https://www.qt.io/download  (Installed in $HOME/Qt) (This includes cmake)
   * Install git from https://git-scm.com/download/mac if using latest XCode - not needed for XCode 11.3.1
+  * Install svn (Subversion) if not installed as part of XCode
   * Install SDRPlay API from SDRplay.com (Catalina version SDRplay_RSP_API-MaxOSX-3.07.3.pkg) - Installs headers in to /usr/local
   * Install Python 3 from https://www.python.org/downloads/
   * Install pip and other python packages:
