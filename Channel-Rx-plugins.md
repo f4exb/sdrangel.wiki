@@ -72,6 +72,10 @@ This plugin can be used to demodulate and decode FreeDV signals (see: https://fr
 
 This plugin demodulates and decodes transmissions made in the [M17 protocol](https://spec.m17project.org/) M17 is a fully Open Source and Open Source audio codec based project (Codec2) for FM based digital voice amateur radio. More information is available [here](https://m17project.org/). The user interface is describled [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodm17/readme.md)
 
+## Navtex demod plugin
+
+This plugin demodulates Navtex marine navigational and meteorological warnings and forecasts broadcast worldwide on 518kHz. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodnavtex/readme.md)
+
 ## NFM demod plugin
 
 This plugin is used to listen to a narrow band FM station such as PMR or Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodnfm/readme.md)
@@ -96,6 +100,9 @@ This plugin can be used to demodulate radio clock signals, such as MSF, DCF77, T
 
 ## Radiosonde demodulator plugin
 This plugin can be used to demodulate RS41 radiosonde signals from weather balloons. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodradiosonde/readme.md)
+
+## RTTY demodulator plugin
+This plugin can be used to demodulate Radioteletype. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodrtty/readme.md)
 
 ## SSB demod plugin
 
