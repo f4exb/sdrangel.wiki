@@ -30,9 +30,9 @@ The Remote Control plugin allows control of Smart Home / IoT devices, such as pl
 
 This plugin can be used to analyze the real demodulated signal from some Rx channel plugins. It can also be used to view the modulating signal of some Tx channel plugins. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/demodanalyzer/readme.md) 
 
-## GS-232 Rotator Controller
+## Rotator Controller
 
-The GS-232 Rotator Controller feature plugin allows SDRangel to send commands to GS-232 rotators. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/gs232controller/readme.md)
+The Rotator Controller feature plugin allows SDRangel to send commands to GS-232, SPID and rotctrld rotators. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/feature/gs232controller/readme.md)
 
 
 ## Jogdial controller feature plugin
