@@ -48,6 +48,10 @@ This plugin can be used to demodulate DAB and DAB+ broadcast. The user interface
 
 This plugin can be used to watch digital amateur analog television (DATV). Accepted standards are DVB-S and DVB-S2. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demoddatv/readme.md)
 
+## DSC (Digital Selective Calling) demod plugin
+
+This plugin can be used to demodulate DSC (Digital Selective Calling) transmissions, which are short, pre-defined digital messages transmitted by marine radios. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demoddsc/readme.md)
+
 ## DSD (Digital Speech Decoder) demod plugin
 
 This plugin is used to listen to digital voice transmissions. At present it covers the following digital speech formats:
