@@ -173,7 +173,7 @@ make -j $(nproc) install
 Either download the API from: [SDRplay](https://www.sdrplay.com/downloads/) or run:
 <pre><code>git clone https://github.com/srcejon/sdrplayapi.git
 cd sdrplayapi
-sudo install_lib.sh
+sudo ./install_lib.sh
 </code></pre>
 
 <h3>RTL-SDR</h3>
