@@ -111,7 +111,7 @@ make -j $(nproc) install
 
 <pre><code>sudo apt-get -y install libspeexdsp-dev libsamplerate0-dev
 cd /opt/build
-git clone https://github.com/drowe67/codec2-dev.git
+git clone https://github.com/drowe67/codec2-dev.git codec2
 cd codec2
 git reset --hard "v1.0.3"
 mkdir build_linux; cd build_linux
