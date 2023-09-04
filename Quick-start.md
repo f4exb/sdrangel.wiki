@@ -30,7 +30,7 @@ This applies when neither of the two previous possibilities apply. Although it i
 
 The binary is built with the Actions CI/CD pipeline using MSVC 2022 and thus applies in this context and is meant to run on Windows 10. This does not apply to any other flavor of Windows.
 
-The archive contains a self extracting installer *sdrangel-&lt;vesion&gt;-win64.exe* that you invoke by double clicking on it. You have to follow the different menus to install the program in a default location or a different location of your choice.
+The archive contains a self extracting installer *sdrangel-&lt;version&gt;-win64.exe* that you invoke by double clicking on it. You have to follow the different menus to install the program in a default location or a different location of your choice.
 
 <h4>Archive for Linux Ubuntu 22.04</h4>
 
