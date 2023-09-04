@@ -25,7 +25,7 @@ Since version 4 a REST API is available to interact with the SDRangel applicatio
 
 <h2>Server instance</h2>
 
-Since version 4 the `sdrangelsrv` binary launches a server mode SDRangel instance that runs wihout the GUI. More information is provided in the Readme file of the `sdrsrv` folder.
+Since version 4 the `sdrangelsrv` binary launches a server mode SDRangel instance that runs without the GUI. More information is provided in the Readme file of the `sdrsrv` folder.
 
 <h2>Detached RF head server</h2>
 
