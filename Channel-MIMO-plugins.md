@@ -8,7 +8,7 @@ This MIMO reception only (MI) plugin can be used to study phase difference betwe
 
 ## Beam Steering Continuous Wave plugin
 
-This MIMO transmission only (MO) plugin can be used to drive a 2 channel MO device in order to produce a continuous wave signal (CW) with a control of hte phase between the two streams. When the MO device is connected to a two antenna system the resulting beam can be steered in direction using the phase difference. Control is made directly in angle units. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelmimo/beamsteeringcwmod/readme.md)
+This MIMO transmission only (MO) plugin can be used to drive a 2 channel MO device in order to produce a continuous wave signal (CW) with a control of the phase between the two streams. When the MO device is connected to a two antenna system the resulting beam can be steered in direction using the phase difference. Control is made directly in angle units. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelmimo/beamsteeringcwmod/readme.md)
 
 ## Two source DOA plugin
 
