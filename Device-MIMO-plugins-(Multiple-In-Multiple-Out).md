@@ -8,7 +8,7 @@ This plugin is used to receive or send the I/Q data streams of a BladeRF 2.0 mic
 
 ## LimeSDR MIMO plugin
 
-This plugin is used to to receive or send the I/Q data streams of a LimeSDR device. It works with Lime USB and Lime Mini but Lime Mini has only one Rx and one Tx stream so using the MIMO plugin has no real interest. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/samplemimo/limesdrmimo/readme.md)
+This plugin is used to receive or send the I/Q data streams of a LimeSDR device. It works with Lime USB and Lime Mini but Lime Mini has only one Rx and one Tx stream so using the MIMO plugin has no real interest. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/samplemimo/limesdrmimo/readme.md)
 
 ## Metis (HPSDR) MISO plugin
 
@@ -24,5 +24,5 @@ This plugin is used to simulate a 2x MO device respecting the synchronization of
 
 ## XTRX MIMO plugin
 
-This plugin is used to to receive or send the I/Q data streams of a XTRX device. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/samplemimo/xtrxmimo/readme.md)
+This plugin is used to receive or send the I/Q data streams of a XTRX device. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/samplemimo/xtrxmimo/readme.md)
 
