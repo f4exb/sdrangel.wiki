@@ -36,7 +36,7 @@ This plugin is used to send the I/Q data to the transmitter (Tx) side of a Pluto
 
 ## Remote output plugin
 
-This plugin is used to send the generated I/Q data to a remote SDRangel instance where a remote source channel is receiving the smaples. Transmission is done over UDP with FEC protection against possible lost blocks. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/remoteoutput/readme.md).
+This plugin is used to send the generated I/Q data to a remote SDRangel instance where a remote source channel is receiving the samples. Transmission is done over UDP with FEC protection against possible lost blocks. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/remoteoutput/readme.md).
 
 ## SoapySDR output plugin
 
@@ -44,7 +44,7 @@ This output sample sink plugin sends its samples to a device interfaced with [So
 
 ## Test sink plugin
 
-This output sample sink plugin displays the generated I/Q data in a spectrum display and can be used for testing to evaluate the resulting I/Q flow that would be sent to a real device. he user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/testsink/readme.md).
+This output sample sink plugin displays the generated I/Q data in a spectrum display and can be used for testing to evaluate the resulting I/Q flow that would be sent to a real device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesink/testsink/readme.md).
 
 ## USRP output plugin
 
