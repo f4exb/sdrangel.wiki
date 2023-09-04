@@ -63,7 +63,7 @@ It can also display beacon locations based on the IARU Region 1 beacon database 
 
 ## PER tester
 
-The Packet Error Rate (PER) Tester feature can be used to measure the packet error rate over digital, packet based protcols such as AX.25 (Packet mod/demod), LoRa (ChipChat mod/demod) and 802.15.4. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/pertester/readme.md)
+The Packet Error Rate (PER) Tester feature can be used to measure the packet error rate over digital, packet based protocols such as AX.25 (Packet mod/demod), LoRa (ChipChat mod/demod) and 802.15.4. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/pertester/readme.md)
 
 ## Radiosonde
 
