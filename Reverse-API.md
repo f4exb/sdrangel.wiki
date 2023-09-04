@@ -21,7 +21,8 @@ Your targeted application can use this data to talk back to the right plugin (de
 Examples:
 
 HackRF (in R0) change of frequency:
-```{
+```
+{
   "deviceHwType": "HackRF", 
   "hackRFInputSettings": {
     "centerFrequency": 434000000
