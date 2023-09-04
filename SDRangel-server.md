@@ -35,7 +35,7 @@ armv8 images are available (thus for ARM 64 bit based devices) at Docker Hub:
   - Web client: https://hub.docker.com/r/f4exb06/sdrangelcli/tags Note that you have to tag the client image as `sdrangelcli:latest` to be able to run it using the `run.sh` script in compose folder with default options (see next).
 
 
-You can also build your image after cloning the SDRangel Docker Github repository: https://github.com/f4exb/sdrangel-docker follwing instructions from the different readme's
+You can also build your image after cloning the SDRangel Docker Github repository: https://github.com/f4exb/sdrangel-docker following instructions from the different readme's
 
 To start the server and the client you may use the `run.sh` script available in the `compose` folder: https://github.com/f4exb/sdrangel-docker/tree/master/compose With default options you can launch the server and client with the command: `./run.sh -f server16 -c sdrangel`
 
