@@ -20,10 +20,10 @@ In a terminal, run:
 
   * Install XCode from AppStore (If building on Mojave, use Xcode 11.3.1 from Apple developer website, rather than App Store)
   * Install Qt 5.15.2 from https://www.qt.io/download  (Installed in $HOME/Qt) (This includes cmake)
-  * Install git from https://git-scm.com/download/mac if using latest XCode - not needed for XCode 11.3.1
-  * Install svn (Subversion) if not installed as part of XCode
+  * Install git from https://git-scm.com/download/mac if not included with XCode
+  * Install svn (Subversion) if not installed as part of Xcode (From brew, macports or build from source see below)
   * Install SDRPlay API from SDRplay.com (Catalina version SDRplay_RSP_API-MaxOSX-3.07.3.pkg) - Installs headers in to /usr/local
-  * Install Python 3 from https://www.python.org/downloads/
+  * Install Python 3 from https://www.python.org/downloads/ (If not already installed)
   * Install pip and other python packages:
 
 ```apache
@@ -39,8 +39,32 @@ In a terminal, run:
     sudo mkdir -p /opt/install
     sudo chown $USER:staff /opt/install
 ```
+  * Compile Subversion
 
-  * Install nasm (needed for FFMpeg)
+```apache
+    cd /opt/install
+    curl -Ok http://../subversion-1.14.2.tar.gz
+    tar xf subversion-1.14.2.tar.gz
+    cd subversion-1.14.2
+    (Edit get-deps.sh and increase APR_VERSION to 1.7.4)
+    ./get-deps.sh   
+    mkdir build-apr
+    cd build-apr
+    ../apr/configure --prefix=/opt/install/apr
+    make all install
+    cd ..
+    mkdir build-apr-util
+    cd build-apr-util
+    ../apr-util/configure --prefix=/opt/install/apr --with-apr=/opt/install/apr
+    make all install
+    cd ../
+    mkdir build
+    cd build
+    ../configure --prefix=/opt/install/subversion-1.14.2 --with-apr=/opt/install/apr --with-apr-util=/opt/install/apr-util
+    make all install
+```apache
+
+  * Install nasm (needed for FFMpeg on x86)
 
 ```apache
     cd /opt/install
@@ -67,6 +91,7 @@ In a terminal, run:
     export QT_DIR=$HOME/Qt/
     export PATH=$QT_DIR/5.15.2/clang_64/bin:$PATH
     export PATH=$QT_DIR/Tools/CMake/CMake.app/Contents/bin:$PATH
+    export PATH=/opt/install/subversion-1.14.2/bin:$PATH
     export PATH=/opt/install/pkg-config-0.29.2/bin:$PATH
     export PATH=/opt/install/nasm-2.15.05:$PATH
 ```
@@ -76,7 +101,7 @@ In a terminal, run:
     cd /opt/build
     git clone https://github.com/f4exb/sdrangel.git
     cd sdrangel
-    git submodule update --init --recursive
+    #git submodule update --init --recursive
     mkdir build
     cd build
     cmake -Wno-dev -DDEBUG_OUTPUT=ON -DENABLE_RTLSDR=ON -DENABLE_BLADERF=ON -DENABLE_AIRSPY=ON -DENABLE_AIRSPYHF=ON -DENABLE_FUNCUBE=ON -DENABLE_HACKRF=ON -DENABLE_IIO=OFF -DENABLE_LIMESUITE=ON -DENABLE_MIRISDR=ON -DENABLE_PERSEUS=ON -DENABLE_SDRPLAY=ON -DENABLE_SOAPYSDR=OFF -DENABLE_XTRX=ON -DENABLE_USRP=ON -DENABLE_EXTERNAL_LIBRARIES=ON -DBUNDLE=ON -DRX_SAMPLE_24BIT=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel -DPKG_CONFIG_USE_CMAKE_PREFIX_PATH=TRUE -DCMAKE_PREFIX_PATH="$QT_DIR/5.15.2/clang_64" ..
