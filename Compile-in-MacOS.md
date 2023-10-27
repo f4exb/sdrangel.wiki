@@ -39,14 +39,26 @@ In a terminal, run:
     sudo mkdir -p /opt/install
     sudo chown $USER:staff /opt/install
 ```
-  * Compile Subversion
+  * Compile Subversion if binary not available (E.g. on arm):
 
 ```apache
+    cd /opt/build
+    curl -L -Ok https://www.openssl.org/source/openssl-1.1.1w.tar.gz
+    tar xf openssl-1.1.1w.tar.gz
+    cd openssl-1.1.1w
+    perl ./Configure --prefix=/opt/install/opensll --openssldir=/opt/install/opensll/openssl no-ssl3 no-ssl3-method darwin64-arm64-cc
+    make 
+    make install
     cd /opt/install
-    curl -Ok http://../subversion-1.14.2.tar.gz
+    curl -L -Ok http://downloads.sourceforge.net/project/scons/scons-local/4.5.2/scons-local-4.5.2.tar.gz
+    mkdir scons-local-4.5.2
+    cd scons-local-4.5.2
+    tar xf ../scons-local-4.5.2.tar.gz
+    cd /opt/build
+    curl -Ok https://dlcdn.apache.org/subversion/subversion-1.14.2.tar.gz
     tar xf subversion-1.14.2.tar.gz
     cd subversion-1.14.2
-    (Edit get-deps.sh and increase APR_VERSION to 1.7.4)
+    (Edit get-deps.sh and increase APR_VERSION to 1.7.4 and SERF_VERSION to 1.3.10 to build with arm)
     ./get-deps.sh   
     mkdir build-apr
     cd build-apr
@@ -58,13 +70,17 @@ In a terminal, run:
     ../apr-util/configure --prefix=/opt/install/apr --with-apr=/opt/install/apr
     make all install
     cd ../
+    cd serf
+    python3 /opt/install/scons-local-4.5.2/scons.py APR=/opt/install/apr APU=/opt/install/apr-util PREFIX=/opt/install/serf OPENSSL=/opt/install/openssl
+    python3 /opt/install/scons-local-4.5.2/scons.py install
+    cd ..
     mkdir build
     cd build
-    ../configure --prefix=/opt/install/subversion-1.14.2 --with-apr=/opt/install/apr --with-apr-util=/opt/install/apr-util
+    ../configure --prefix=/opt/install/subversion-1.14.2 --with-apr=/opt/install/apr --with-apr-util=/opt/install/apr-util --with-serf=/opt/install/serf --with-lz4=internal --with-utf8proc=internal
     make all install
 ```apache
 
-  * Install nasm (needed for FFMpeg on x86)
+  * Install nasm (needed for FFMpeg on x86, not on arm)
 
 ```apache
     cd /opt/install
