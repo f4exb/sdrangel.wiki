@@ -78,7 +78,7 @@ In a terminal, run:
     cd build
     ../configure --prefix=/opt/install/subversion-1.14.2 --with-apr=/opt/install/apr --with-apr-util=/opt/install/apr-util --with-serf=/opt/install/serf --with-lz4=internal --with-utf8proc=internal
     make all install
-```apache
+```
 
   * Install nasm (needed for FFMpeg on x86, not on arm)
 
