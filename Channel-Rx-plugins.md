@@ -72,6 +72,10 @@ This plugin can be used to record channel I/Q data. Its functionality replaces t
 
 This plugin can be used to demodulate and decode FreeDV signals (see: https://freedv.org). Not all modes are supported. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodfreedv/readme.md)
 
+## Frequency Scanner plugin
+
+This plugin can be used to scan a range of frequencies looking for a transmission and then tune another channel (such as an AM or DSD Demod) to that frequency. Interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/freqscanner/readme.md)
+
 ## ILS demodulator plugin
 
 This plugin can be used to demodulate ILS (Instrument Landing System) signals used by aircraft to fly precision approaches and auto-lands. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodils/readme.md)
