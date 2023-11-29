@@ -135,7 +135,7 @@ In a terminal, run:
 
 On Arm, use the make options:
 
-    -DENABLE_QT6=ON -DPYTHON_EXECUTABLE=/usr/bin/python3 -DENABLE_USRP=OFF -DCMAKE_PREFIX_PATH="$QT_DIR/6.6.0/macOS"
+    -DENABLE_QT6=ON -DPYTHON_EXECUTABLE=/usr/bin/python3 -DENABLE_USRP=OFF -DSDRPLAY_INCLUDE_DIR=/Library/SDRplayAPI/3.12.0/inc/ -DCMAKE_PREFIX_PATH="$QT_DIR/6.6.0/macOS"
 
 -DBUNDLE=ON is the option to create a .dmg
 
