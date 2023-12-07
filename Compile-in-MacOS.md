@@ -135,7 +135,7 @@ In a terminal, run:
 
 On Arm, use the make options:
 
-    -DENABLE_QT6=ON -DPYTHON_EXECUTABLE=/usr/bin/python3 -DENABLE_USRP=OFF -DSDRPLAY_INCLUDE_DIR=/Library/SDRplayAPI/3.12.1/inc/ -DCMAKE_PREFIX_PATH="$QT_DIR/6.6.0/macOS"
+    -DENABLE_QT6=ON -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_PREFIX_PATH="$QT_DIR/6.6.0/macOS"
 
 -DBUNDLE=ON is the option to create a .dmg
 
@@ -145,4 +145,4 @@ If you have multiple versions of Python installed, you can specify which has the
 
 Use -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON to get make to display commands it is executing.
 
-When building a release, use -DARCH_OPT=nehalem so that AVX instructions aren't used, as some older CPUs do not have them (Will require SSE4_2).
+When building a x64 release, use -DARCH_OPT=nehalem so that AVX instructions aren't used, as some older CPUs do not have them (Will require SSE4_2).
