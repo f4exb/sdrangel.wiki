@@ -6,7 +6,7 @@ Conversely SDRangel uses [sample sink plugins](https://github.com/f4exb/sdrangel
 
 The UI is organized in workspaces inside which you place the different components UIs: device, main spectrum, channels, features. These UIs can be resized and moved freely to let you compose the global UI at your convenience. You can have multiple workspaces and move components across workspaces. By default workspaces are stacked upon each other and can be switched using the side tabs to bring up the selected workspace on the top of the display. Workspaces are placed in a docking area and therefore can be docked out to be moved to another screen in a multiple screen setup for example.
 
-You can check out the [discussion group](https://groups.io/g/sdrangel)
+You can check out the [discussion group](https://groups.io/g/sdrangel) or [forum](https://sdrangel.org/forum/)
 
 The Main Window interface is described [here](https://github.com/f4exb/sdrangel/blob/master/sdrgui/readme.md)
 
