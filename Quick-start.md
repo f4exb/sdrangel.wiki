@@ -103,15 +103,13 @@ It is also possible to invoke `sdrangel.exe` from the command line in the direct
 
 <h2>Running the program</h2>
 
-You will start with an empty window like this:
+You will start with an empty workspace like this:
 
-![Quick 01](images/quick_v7/quick_01.png)
+![image](https://github.com/f4exb/sdrangel/assets/57259258/50a131ce-a443-4470-b0d4-58c4ced044bb)
 
-Click on `Workspaces` then `New` to create a new workspace:
+(If the toolbar is not visible, you can create a workspace by clicking on `Workspaces` then `New`.
 
-![Quick 02](images/quick_v7/quick_02.png)
-
-You may want to right-click the ![Auto-stack](https://github.com/f4exb/sdrangel/blob/master/sdrgui/resources/stackcolumns.png?raw=true) button on the toolbar of the workspace so that items will be placed automatically in a layout similar to what existed in earlier versions of SDRangel. You can trigger auto placement anytime by left clicking the button. The rest of the document assumes a freehand layout (Autostack unchecked).
+You may want to right-click the ![Stack](https://github.com/f4exb/sdrangel/assets/57259258/28931d0a-88e0-458c-b278-0b9ccd181391) button on the toolbar so that sub-windows will be placed and sized automatically in a layout similar to earlier versions of SDRangel. You can trigger auto placement anytime by left clicking the Stack button. The rest of the document assumes a freehand layout (Stack unchecked).
 
 Create a receiver by clicking on the receiving antenna icon:
 
