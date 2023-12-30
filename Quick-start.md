@@ -109,7 +109,7 @@ You will start with an empty workspace like this:
 
 If the toolbar is not visible, you can create a workspace by clicking on `Workspaces` then `New`.
 
-You may want to right-click the ![Stack](https://github.com/f4exb/sdrangel/assets/57259258/28931d0a-88e0-458c-b278-0b9ccd181391) button on the toolbar so that sub-windows will be placed and sized automatically in a layout similar to earlier versions of SDRangel. You can trigger auto placement anytime by left clicking the Stack button. The rest of the document assumes a freehand layout (Stack unchecked).
+You may want to right-click the Stack ![Stack](https://github.com/f4exb/sdrangel/assets/57259258/28931d0a-88e0-458c-b278-0b9ccd181391) button on the toolbar so that sub-windows will be placed and sized automatically in a layout similar to earlier versions of SDRangel. You can trigger auto placement anytime by left clicking the Stack button. The rest of the document assumes a freehand layout (Stack unchecked).
 
 Create a receiver by clicking on the receiving antenna icon:
 
