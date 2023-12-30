@@ -111,7 +111,7 @@ Click on `Workspaces` then `New` to create a new workspace:
 
 ![Quick 02](images/quick_v7/quick_02.png)
 
-You may want to right-click the ![Auto-stack](https://github.com/f4exb/sdrangel/blob/master/sdrgui/resources/stackcolumns.png) button on the toolbar of the workspace so that items will be placed automatically in a layout similar to what existed in earlier versions of SDRangel. You can trigger auto placement anytime by left clicking the button. The rest of the document assumes a freehand layout (Autostack unchecked).
+You may want to right-click the ![Auto-stack](https://raw.githubusercontent.com/f4exb/sdrangel/blob/master/sdrgui/resources/stackcolumns.png) button on the toolbar of the workspace so that items will be placed automatically in a layout similar to what existed in earlier versions of SDRangel. You can trigger auto placement anytime by left clicking the button. The rest of the document assumes a freehand layout (Autostack unchecked).
 
 Create a receiver by clicking on the receiving antenna icon:
 
