@@ -105,9 +105,9 @@ It is also possible to invoke `sdrangel.exe` from the command line in the direct
 
 You will start with an empty workspace like this:
 
-![image](https://github.com/f4exb/sdrangel/assets/57259258/50a131ce-a443-4470-b0d4-58c4ced044bb)
+![Empty workspace](https://github.com/f4exb/sdrangel/assets/57259258/50a131ce-a443-4470-b0d4-58c4ced044bb)
 
-(If the toolbar is not visible, you can create a workspace by clicking on `Workspaces` then `New`.
+If the toolbar is not visible, you can create a workspace by clicking on `Workspaces` then `New`.
 
 You may want to right-click the ![Stack](https://github.com/f4exb/sdrangel/assets/57259258/28931d0a-88e0-458c-b278-0b9ccd181391) button on the toolbar so that sub-windows will be placed and sized automatically in a layout similar to earlier versions of SDRangel. You can trigger auto placement anytime by left clicking the Stack button. The rest of the document assumes a freehand layout (Stack unchecked).
 
