@@ -16,7 +16,7 @@ Doing the first steps with this program is presented in paragraph "Running the p
 
 <h3>Compiling from source</h3>
 
-This is one of the recommended ways. Instructions assume the operating system is Linux with a Ubuntu 18.04 distribution. Detailed instructions can be found [here](https://github.com/f4exb/sdrangel/wiki/Compile-from-source-in-Linux).
+This is one of the recommended ways. Detailed instructions can be found for [Ubuntu Linux](https://github.com/f4exb/sdrangel/wiki/Compile-from-source-in-Linux), [Windows](https://github.com/f4exb/sdrangel/wiki/Compile-in-Windows) and [Mac](https://github.com/f4exb/sdrangel/wiki/Compile-in-MacOS).
 
 <h3>Building a Docker image</h3>
 
@@ -28,7 +28,7 @@ This applies when neither of the two previous possibilities apply. Although it i
 
 <h4>Installer for Windows 10 & 11</h4>
 
-The binary is built with the Actions CI/CD pipeline using MSVC 2022 and thus applies in this context and is meant to run on Windows 10. This does not apply to any other flavor of Windows.
+The binary is built with the Actions CI/CD pipeline using MSVC 2022 and thus applies in this context and is meant to run on Windows 10 or 11. This does not apply to any other flavor of Windows.
 
 The archive contains a self extracting installer *sdrangel-&lt;version&gt;-win64.exe* that you invoke by double clicking on it. You have to follow the different menus to install the program in a default location or a different location of your choice.
 
@@ -100,6 +100,10 @@ An icon should appear in the menu. The binary is in `/usr/bin` so it can also ru
 Assuming you have installed the software with the distributed installer an icon should appear in the recently installed applications. You can then move this icon to a convenient place for you. The program is invoked by clicking on the icon.
 
 It is also possible to invoke `sdrangel.exe` from the command line in the directory where it has been installed or prefixed with the path where it has been installed.
+
+<h3>Mac</h3>
+
+Use Finder and browse to Applications. The first time you run SDRangel, you must hold the Control key and click the SDRangel icon and select Open from the menu, then press the Open button in the dialog that asks if you are sure you want to open it. Subsequentially, you can just double-click the SDRangel icon. 
 
 <h2>Running the program</h2>
 
