@@ -60,7 +60,7 @@ Not supported directly. Please contact the maintainer of these packages.
 
 <h4>Mac O/S</h4>
 
-For most releases you will find a `.dmg` file.
+For most releases you will find a `.dmg` file. After downloading, click the .dmg file, then drag the SDRangel icon in to Applications.
 
 <h4>Android</h4>
 
