@@ -62,6 +62,8 @@ Not supported directly. Please contact the maintainer of these packages.
 
 For most releases you will find a `.dmg` file. After downloading, click the .dmg file, then drag the SDRangel icon in to Applications.
 
+For the arm64 build, MacOS Ventura 13.6.1 or newer is required.
+
 <h4>Android</h4>
 
 Install from [Play Store](https://play.google.com/store/apps/details?id=org.sdrangel)
