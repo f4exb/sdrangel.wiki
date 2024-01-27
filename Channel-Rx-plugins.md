@@ -76,6 +76,11 @@ This plugin can be used to demodulate and decode FreeDV signals (see: https://fr
 
 This plugin can be used to scan a range of frequencies looking for a transmission and then tune another channel (such as an AM or DSD Demod) to that frequency. Interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/freqscanner/readme.md)
 
+## Heat Map plugin
+
+This plugin can be used to generate a heat map based on RF channel power.
+More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/heatmap/readme.md)
+
 ## ILS demodulator plugin
 
 This plugin can be used to demodulate ILS (Instrument Landing System) signals used by aircraft to fly precision approaches and auto-lands. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodils/readme.md)
