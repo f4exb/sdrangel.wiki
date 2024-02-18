@@ -28,7 +28,7 @@ In a terminal, run:
 
 ```apache
     python3 -m pip install --upgrade pip 
-    pip3 install numpy mako requests Cheetah3
+    pip3 install numpy mako requests Cheetah3 setuptools
 ```
 
   * Create directories:
