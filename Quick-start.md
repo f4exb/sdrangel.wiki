@@ -46,16 +46,18 @@ Note that for some releases a *sdrangel-&lt;run&gt;-dev.tar.gz* archive is produ
 
 <h4>Snap</h4>
 
+The Snap Store contains a binary that can run on a variety of Linux distributions with Snap installed, including Ubuntu, Arch, Fedora, openSUSE, Debian, CentOS and RHEL.
+
 [![Install from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/sdrangel)
 
-In order to use USB SDRs or record audio, permissions need to be granter either under Settings > Apps > SDRangel, check "Access USB hardware directly" and "Record Audio", or from a terminal, run:
+In order to use USB SDRs or record audio, permissions need to be granted either under Settings > Apps > SDRangel (check "Access USB hardware directly" and "Record Audio"), or from a terminal, by running:
 
     sudo snap connect sdrangel:raw-usb
     sudo snap connect sdrangel:audio-record
 
-SDRs not currently supported in the snap include SDRplay, Perseus, XTRX.
+SDRs not currently supported in the snap include SDRplay, Perseus and XTRX.
 
-Snap's sandboxing can potentially interfere with some SDRangel features. If you see any problems, please try enabling additional permissions. If that doesn't help, open an [issue](https://github.com/f4exb/sdrangel/issues).
+Snap's sandboxing can potentially interfere with some of SDRangel's functionality. If you see any problems, please try enabling additional relevant permissions. If that doesn't help, open an [issue](https://github.com/f4exb/sdrangel/issues).
 
 <h4>Flatpak</h4>
 
