@@ -44,7 +44,20 @@ The archive is a tar gzipped archive *sdrangel-&lt;run&gt;-master.tar.gz* of a *
 
 Note that for some releases a *sdrangel-&lt;run&gt;-dev.tar.gz* archive is produced instead but since it is at a point where dev and master branches join it is the exact same thing as master
 
-<h4>Snap, Flatpak and the like</h4>
+<h4>Snap</h4>
+
+[![Install from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/sdrangel)
+
+In order to use USB SDRs or record audio, permissions need to be granter either under Settings > Apps > SDRangel, vheck "Access USB hardware directly" and "Record Audio", or from a terminal, run:
+
+    sudo snap connect sdrangel:raw-usb
+    sudo snap connect sdrangel:audio-record
+
+SDRs not currently supported in the snap include SDRplay, Perseus, XTRX.
+
+Snap's sandboxing can potentially interfere with some SDRangel features. If you see any problems, please try enabling additional permissions. If that doesn't help, open an [issue](https://github.com/f4exb/sdrangel/issues).
+
+<h4>Flatpak</h4>
 
 Not supported.
 
