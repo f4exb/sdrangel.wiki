@@ -61,7 +61,7 @@ Snap's sandboxing can potentially interfere with some of SDRangel's functionalit
 
 <h4>Flatpak</h4>
 
-An [SDRangel flatpak](https://flathub.org/apps/org.sdrangel.SDRangel) can be installed with: `flatpak install flathub org.sdrangel.SDRangel` and then run with `flatpak run org.sdrangel.SDRangel`
+An [SDRangel flatpak](https://flathub.org/apps/org.sdrangel.SDRangel) that can run on a variety of Linux distributions can be installed with: `flatpak install flathub org.sdrangel.SDRangel` and then run with `flatpak run org.sdrangel.SDRangel`
 
 Flatpak specific issues should be reported [here](https://github.com/flathub/org.sdrangel.SDRangel/issues)
 
