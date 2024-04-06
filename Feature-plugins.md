@@ -88,7 +88,7 @@ Detailed instructions and user interface description is available [here](https:/
 
 ## SID (Sudden Ionospheric Disturbance)
 
-SID (Sudden Ionospheric Disturbance) Feature. SIDs can occur where there are solar flares, CMEs (Coronal Mass Ejections) and very powerful GRBs (Gamma Ray Bursts). They can be detected by monitoring how the received power of naval VLF transmitters changes. This feature includes a chart for plotting power vs time, as well as images and data from a number of satellites, such as Solar Dynamics Observatory, SOHO, GOES, Fermi and the Solar Orbiter, in order to help determine the cause. User interface is described [here]((https://github.com/f4exb/sdrangel/blob/master/plugins/feature/sid/readme.md))
+SID (Sudden Ionospheric Disturbance) Feature. SIDs can occur where there are solar flares, CMEs (Coronal Mass Ejections) and very powerful GRBs (Gamma Ray Bursts). They can be detected by monitoring how the received power of naval VLF transmitters changes. This feature includes a chart for plotting power vs time, as well as images and data from a number of satellites, such as Solar Dynamics Observatory, SOHO, GOES, Fermi and the Solar Orbiter, in order to help determine the cause. User interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/sid/readme.md)
 
 ## Simple PTT
 
