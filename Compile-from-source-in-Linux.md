@@ -426,15 +426,17 @@ Since version 7.8.4 the code is compatible with Qt6 but is still experimental. F
     libqt6quick6 \
     libqt6charts6-dev \
     qml6-module-qtpositioning \
-    qml6-module-qtquick-window \ 
+    qml6-module-qtquick-window \
     qml6-module-qtquick-dialogs \
     qml6-module-qtquick-controls \
     qml6-module-qtquick-layouts \
     libqt6serialport6-dev \
     qt6-declarative-dev \
     qt6-webengine-dev \
-    qt6-base-private-dev    
-    qt6-webengine-dev-tools
+    qt6-base-private-dev \
+    qt6-webengine-dev-tools \
+    qt6-svg-dev \
+    qt6-location
 </code></pre>
 
 Then you can use the cmake Qt6 preset:
