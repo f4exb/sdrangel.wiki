@@ -270,6 +270,8 @@ make install
 
 <h3>USRP</h3>
 
+Warning: this is quite heavy. Compile it only if you plan to use a USRP (UHD) device.
+
 Prerequisites:
 <pre><code>sudo apt install libboost-all-dev libusb-1.0-0-dev python3-mako doxygen python3-docutils cmake build-essential
 </code></pre>
