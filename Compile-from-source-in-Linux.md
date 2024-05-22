@@ -140,6 +140,16 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libsigmf ..
 make -j $(nproc) install
 </code></pre>
 
+<h3>GGMorse</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/f4exb/ggmorse.git
+cd ggmorse
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/ggmorse -DGGMORSE_BUILD_TESTS=OFF -DGGMORSE_BUILD_EXAMPLES=OFF ..
+make -j $(nproc) install
+</code></pre>
+
 <h2>Hardware dependencies</h2>
 
 You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the directories that correspond to your hardware. 
