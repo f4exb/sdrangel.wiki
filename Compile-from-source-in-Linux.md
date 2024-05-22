@@ -417,6 +417,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DSGP4_DIR=/opt/install/sgp4 \
 -DLIBSIGMF_DIR=/opt/install/libsigmf \
 -DDAB_DIR=/opt/install/libdab \
+-DGGMORSE_DIR=/opt/install/ggmorse \
 -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
 make -j $(nproc) install
 </code></pre>
