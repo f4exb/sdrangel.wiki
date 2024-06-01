@@ -143,7 +143,7 @@ make -j $(nproc) install
 <h3>GGMorse</h3>
 
 <pre><code>cd /opt/build
-git clone https://github.com/f4exb/ggmorse.git
+git clone https://github.com/ggerganov/ggmorse.git
 cd ggmorse
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/ggmorse -DGGMORSE_BUILD_TESTS=OFF -DGGMORSE_BUILD_EXAMPLES=OFF ..
