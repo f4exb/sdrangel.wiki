@@ -54,7 +54,7 @@ A Github Action is used to build x64 and arm64 dmgs for each release.
 
 A Github Action is used to build an amd64 snap for each release. This is automatically uploaded to the [Snap Store](https://snapcraft.io/sdrangel) on the stable branch.
 
-</h3>Flatpak</h3>
+<h3>Flatpak</h3>
 
 Flatpaks are built by [Flathub](https://flathub.org/apps/org.sdrangel.SDRangel) for each release. Flatpak specific issues can be reported [here](https://github.com/flathub/org.sdrangel.SDRangel)
 
