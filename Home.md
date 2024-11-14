@@ -28,11 +28,7 @@ A SDR application is complex having close interaction with hardware devices most
 
 This corresponds to the reference development environment and environments for which the artifacts are built:
   - Linux Ubuntu 22.04
-  - Windows 10
-
-<h2>Snap and Flatpak</h2>
-
-You will find `flatpak` and `snap` folders in the source tree. They have been contributed and kept in case someone finds it useful. However Flatpak and Snap are not supported and even not recommended.
+  - Windows 11
 
 <h2>Continuous Integration</h2>
 
@@ -46,7 +42,21 @@ You can check [SDRangel project](https://ci.appveyor.com/project/f4exb/sdrangel)
 
 <h3>Windows</h3>
 
-This is done via the Actions Github feature and based on [this file](https://github.com/f4exb/sdrangel/blob/master/.github/workflows/sdrangel.yml) The build is based on MSVC 2019 and Qt 5.15.2
+This is done via the Github Actions feature and based on [this file](https://github.com/f4exb/sdrangel/blob/master/.github/workflows/sdrangel.yml) The build is based on MSVC 2022 and Qt 6.7.3
+
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/). 
+
+<h3>Mac</h3>
+
+A Github Action is used to build x64 and arm64 dmgs for each release.
+
+<h2>Snap</h2>
+
+A Github Action is used to build an amd64 snap for each release. This is automatically uploaded to the [Snap Store](https://snapcraft.io/sdrangel) on the stable branch.
+
+</h2>Flatpak</h2>
+
+Flatpaks are built by [Flathub](https://flathub.org/apps/org.sdrangel.SDRangel). Flatpak specific issues can be reported [here](https://github.com/flathub/org.sdrangel.SDRangel)
 
 <h2>Repository branches</h2>
 
