@@ -50,13 +50,13 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 
 A Github Action is used to build x64 and arm64 dmgs for each release.
 
-<h2>Snap</h2>
+<h3>Snap</h3>
 
 A Github Action is used to build an amd64 snap for each release. This is automatically uploaded to the [Snap Store](https://snapcraft.io/sdrangel) on the stable branch.
 
-</h2>Flatpak</h2>
+</h3>Flatpak</h3>
 
-Flatpaks are built by [Flathub](https://flathub.org/apps/org.sdrangel.SDRangel). Flatpak specific issues can be reported [here](https://github.com/flathub/org.sdrangel.SDRangel)
+Flatpaks are built by [Flathub](https://flathub.org/apps/org.sdrangel.SDRangel) for each release. Flatpak specific issues can be reported [here](https://github.com/flathub/org.sdrangel.SDRangel)
 
 <h2>Repository branches</h2>
 
