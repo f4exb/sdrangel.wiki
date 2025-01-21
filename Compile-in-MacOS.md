@@ -126,7 +126,7 @@ In a terminal, run:
     export QT_DIR=$HOME/Qt/
     export PATH=$QT_DIR/5.15.2/clang_64/bin:$PATH
     export PATH=$QT_DIR/Tools/CMake/CMake.app/Contents/bin:$PATH
-    export PATH=/opt/install/subversion-1.14.2/bin:$PATH
+    export PATH=/opt/install/subversion-1.14.5/bin:$PATH
     export PATH=/opt/install/pkg-config-0.29.2/bin:$PATH
     export PATH=/opt/install/nasm-2.15.05:$PATH
 ```
@@ -135,9 +135,9 @@ In a terminal, run:
 
 ```apache
     export QT_DIR=$HOME/Qt/
-    export PATH=$QT_DIR/6.6.0/macOS/bin:$PATH
+    export PATH=$QT_DIR/6.7.3/macOS/bin:$PATH
     export PATH=$QT_DIR/Tools/CMake/CMake.app/Contents/bin:$PATH
-    export PATH=/opt/install/subversion-1.14.2/bin:$PATH
+    export PATH=/opt/install/subversion-1.14.5/bin:$PATH
     export PATH=/opt/install/pkg-config-0.29.2/bin:$PATH
 ```
 
