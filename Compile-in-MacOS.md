@@ -46,7 +46,7 @@ In a terminal, run:
     curl -L -Ok https://www.openssl.org/source/openssl-1.1.1w.tar.gz
     tar xf openssl-1.1.1w.tar.gz
     cd openssl-1.1.1w
-    perl ./Configure --prefix=/opt/install/opensll --openssldir=/opt/install/opensll/openssl no-ssl3 no-ssl3-method darwin64-arm64-cc
+    perl ./Configure --prefix=/opt/install/openssl --openssldir=/opt/install/opensll/openssl no-ssl3 no-ssl3-method darwin64-arm64-cc
     make 
     make install
     cd /opt/install
