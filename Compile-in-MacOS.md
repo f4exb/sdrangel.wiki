@@ -55,9 +55,9 @@ In a terminal, run:
     cd scons-local-4.5.2
     tar xf ../scons-local-4.5.2.tar.gz
     cd /opt/build
-    curl -Ok https://dlcdn.apache.org/subversion/subversion-1.14.2.tar.gz
-    tar xf subversion-1.14.2.tar.gz
-    cd subversion-1.14.2
+    curl -Ok https://dlcdn.apache.org/subversion/subversion-1.14.5.tar.gz
+    tar xf subversion-1.14.5.tar.gz
+    cd subversion-1.14.5
     (Edit get-deps.sh and increase APR_VERSION to 1.7.4 and SERF_VERSION to 1.3.10 to build with arm)
     ./get-deps.sh   
     mkdir build-apr
