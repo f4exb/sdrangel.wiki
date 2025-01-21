@@ -74,8 +74,8 @@ In a terminal, run:
     python3 /opt/install/scons-local-4.5.2/scons.py APR=/opt/install/apr APU=/opt/install/apr-util PREFIX=/opt/install/serf OPENSSL=/opt/install/openssl
     python3 /opt/install/scons-local-4.5.2/scons.py install
     cd ..
-    mkdir build
-    cd build
+    mkdir build_svn
+    cd build_svn
     ../configure --prefix=/opt/install/subversion-1.14.5 --with-apr=/opt/install/apr --with-apr-util=/opt/install/apr-util --with-serf=/opt/install/serf --with-lz4=internal --with-utf8proc=internal
     make all install
 ```
