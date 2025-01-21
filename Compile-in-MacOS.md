@@ -97,7 +97,7 @@ In a terminal, run:
     cd pkg-config-0.29.2
     mkdir build
     cd build
-    ../configure --prefix=/opt/install/pkg-config-0.29.2 --with-internal-glib
+    CFLAGS="-O2 -g -Wno-int-conversion" ../configure --prefix=/opt/install/pkg-config-0.29.2 --with-internal-glib
     make all install
 ```
 
