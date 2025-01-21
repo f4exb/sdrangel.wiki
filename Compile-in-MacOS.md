@@ -67,7 +67,7 @@ In a terminal, run:
     cd ..
     mkdir build-apr-util
     cd build-apr-util
-    ../apr-util/configure --prefix=/opt/install/apr --with-apr=/opt/install/apr
+    ../apr-util/configure --prefix=/opt/install/apr-util --with-apr=/opt/install/apr
     make all install
     cd ../
     cd serf
