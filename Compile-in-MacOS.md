@@ -35,9 +35,9 @@ In a terminal, run:
 
 ```apache
     sudo mkdir -p /opt/build
-    sudo chown $USER:staff /opt/build
+    sudo chown ${USER}:staff /opt/build
     sudo mkdir -p /opt/install
-    sudo chown $USER:staff /opt/install
+    sudo chown ${USER}:staff /opt/install
 ```
   * Compile Subversion if binary not available (E.g. on arm):
 
