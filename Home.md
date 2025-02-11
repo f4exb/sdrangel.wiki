@@ -34,7 +34,7 @@ This corresponds to the reference development environment and environments for w
 
 <h3>Linux and Docker</h3>
 
-This is done using [Appveyor](https://www.appveyor.com/) and is driven by the [.appveyor.yml](https://github.com/f4exb/sdrangel/blob/master/.appveyor.yml) file. The builds are run at the owner premises.
+This is done via Github Actions based on [this file](https://github.com/f4exb/sdrangel/blob/master/.github/workflows/linux.yml) and [Appveyor](https://www.appveyor.com/) driven by the [.appveyor.yml](https://github.com/f4exb/sdrangel/blob/master/.appveyor.yml) file. The Appveyor builds are run at the owner premises.
 
 The Docker image is built using [this Dockerfile](https://github.com/f4exb/sdrangel-docker/blob/master/sdrangel/Dockerfile).
 
