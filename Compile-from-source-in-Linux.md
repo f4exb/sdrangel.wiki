@@ -227,7 +227,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/greatscottgadgets/hackrf.git
 cd hackrf/host
-git reset --hard "v2022.09.1"
+git reset --hard "v2024.02.1"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libhackrf -DINSTALL_UDEV_RULES=OFF ..
 make -j $(nproc) install
