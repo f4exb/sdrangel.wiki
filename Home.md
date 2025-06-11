@@ -27,7 +27,7 @@ A SDR application is complex having close interaction with hardware devices most
 <h3>Reference environments</h3>
 
 This corresponds to the reference development environment and environments for which the artifacts are built:
-  - Linux Ubuntu 22.04
+  - Linux Ubuntu 24.04
   - Windows 11
 
 <h2>Continuous Integration</h2>
