@@ -124,7 +124,7 @@ It is also possible to invoke `sdrangel.exe` from the command line in the direct
 
 <h3>Mac</h3>
 
-Use Finder and browse to Applications. The first time you run SDRangel, you must hold the Control key and click the SDRangel icon and select Open from the menu, then press the Open button in the dialog that asks if you are sure you want to open it. Subsequentially, you can just double-click the SDRangel icon. 
+Use Finder and browse to Applications. The first time you run SDRangel, you may see a message saying "Apple could not verify SDRangel is free of malware", because the application is not signed. To skip this, go to System Settings > Privacy & Security > Security and click Run Anyway next to SDRangel.
 
 <h2>Running the program</h2>
 
