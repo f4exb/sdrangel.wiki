@@ -59,6 +59,8 @@ SDRs not currently supported in the snap include SDRplay, Perseus and XTRX.
 
 Snap's sandboxing can potentially interfere with some of SDRangel's functionality. If you see any problems, please try enabling additional relevant permissions. If that doesn't help, open an [issue](https://github.com/f4exb/sdrangel/issues).
 
+Run with `/snap/bin/sdrangel`
+
 <h4>Flatpak</h4>
 
 An [SDRangel flatpak](https://flathub.org/apps/org.sdrangel.SDRangel) that can run on a variety of Linux distributions can be installed with: `flatpak install flathub org.sdrangel.SDRangel` and then run with `flatpak run org.sdrangel.SDRangel`
