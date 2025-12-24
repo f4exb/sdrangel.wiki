@@ -85,6 +85,10 @@ More information and user interface description can be found [here](https://gith
 
 This plugin can be used to demodulate ILS (Instrument Landing System) signals used by aircraft to fly precision approaches and auto-lands. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodils/readme.md)
 
+## Inmarsat C demodulator plugin
+
+This plugin can be used to demodulate Inmarsat C signals. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodinmarsat/readme.md)
+
 ## M17 demod plugin
 
 This plugin demodulates and decodes transmissions made in the [M17 protocol](https://spec.m17project.org/) M17 is a fully Open Source and Open Source audio codec based project (Codec2) for FM based digital voice amateur radio. More information is available [here](https://m17project.org/). The user interface is describled [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodm17/readme.md)
