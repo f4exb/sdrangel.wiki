@@ -150,6 +150,16 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/ggmorse -DGGMORSE_BUILD_TESTS
 make -j $(nproc) install
 </code></pre>
 
+<h3>InmarsatC</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/srcejon/inmarsatc.git
+cd inmarsatc
+mkdir build; cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/inmarsatc ..
+make -j $(nproc) install
+</code></pre>
+
 <h2>Hardware dependencies</h2>
 
 You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the directories that correspond to your hardware. 
@@ -422,6 +432,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DLIBSIGMF_DIR=/opt/install/libsigmf \
 -DDAB_DIR=/opt/install/libdab \
 -DGGMORSE_DIR=/opt/install/ggmorse \
+-DINMARSATC_DIR=/opt/install/inmarsatc \
 -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
 make -j $(nproc) install
 </code></pre>
