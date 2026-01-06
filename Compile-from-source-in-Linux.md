@@ -155,6 +155,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/srcejon/inmarsatc.git
 cd inmarsatc
+git switch msvc
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/inmarsatc ..
 make -j $(nproc) install
