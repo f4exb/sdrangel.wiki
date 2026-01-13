@@ -153,7 +153,7 @@ make -j $(nproc) install
 <h3>RNnoise</h3>
 
 <pre><code>cd /opt/build
-git clone https://github.com/d4exb/rnnoise
+git clone https://github.com/f4exb/rnnoise
 cd rnnoise
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/rnnoise -DRNN_ENABLE_X86_RTCD=ON ..
