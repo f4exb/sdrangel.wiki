@@ -150,6 +150,16 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/ggmorse -DGGMORSE_BUILD_TESTS
 make -j $(nproc) install
 </code></pre>
 
+<h3>RNnoise</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/d4exb/rnnoise
+cd rnnoise
+mkdir build; cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/rnnoise -DRNN_ENABLE_X86_RTCD=ON ..
+make -j $(nproc) install
+</code></pre>
+
 <h3>InmarsatC</h3>
 
 <pre><code>cd /opt/build
