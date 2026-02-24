@@ -443,6 +443,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DLIBSIGMF_DIR=/opt/install/libsigmf \
 -DDAB_DIR=/opt/install/libdab \
 -DGGMORSE_DIR=/opt/install/ggmorse \
+-DRNNOISE_DIR=/opt/install/rnnoise \
 -DINMARSATC_DIR=/opt/install/inmarsatc \
 -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
 make -j $(nproc) install
