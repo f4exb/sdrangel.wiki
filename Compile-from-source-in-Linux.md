@@ -129,6 +129,17 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/sgp4 ..
 make -j $(nproc) install
 </code></pre>
 
+<h3>SPICE</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/srcejon/cspice-cmake.git
+cd cspice-cmake
+git switch msvc
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cspice ..
+make -j $(nproc) install
+</code></pre>
+
 <h3>LibSigMF</h3>
 
 <pre><code>cd /opt/build
