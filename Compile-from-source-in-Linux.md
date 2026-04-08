@@ -129,7 +129,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/sgp4 ..
 make -j $(nproc) install
 </code></pre>
 
-<h3>SPICE</h3>
+<h3>CSPICE</h3>
 
 <pre><code>cd /opt/build
 git clone https://github.com/srcejon/cspice-cmake.git
