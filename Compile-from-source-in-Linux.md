@@ -451,6 +451,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DMBE_DIR=/opt/install/mbelib \
 -DCODEC2_DIR=/opt/install/codec2 \
 -DSGP4_DIR=/opt/install/sgp4 \
+-DCSPICE_DIR=/opt/install/cspice \
 -DLIBSIGMF_DIR=/opt/install/libsigmf \
 -DDAB_DIR=/opt/install/libdab \
 -DGGMORSE_DIR=/opt/install/ggmorse \
