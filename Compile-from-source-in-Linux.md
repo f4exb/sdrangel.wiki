@@ -136,7 +136,7 @@ git clone https://github.com/srcejon/cspice-cmake.git
 cd cspice-cmake
 git switch msvc
 mkdir build; cd build
-cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cspice ..
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cspice -DCSPICE_BUILD_STATIC_LIBRARY=OFF ..
 make -j $(nproc) install
 </code></pre>
 
