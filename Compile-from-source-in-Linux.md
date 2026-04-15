@@ -235,9 +235,9 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/analogdevicesinc/libiio.git
 cd libiio
-git reset --hard v0.21
+git reset --hard v0.26
 mkdir build; cd build
-cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OFF ..
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libiio -DINSTALL_UDEV_RULE=OFF -DWITH_AIO=OFF -DHAVE_DNS_SD=OFF ..
 make -j $(nproc) install
 </code></pre>
 
