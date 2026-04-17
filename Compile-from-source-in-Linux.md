@@ -201,6 +201,15 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspy ..
 make -j $(nproc) install
 </code></pre>
 
+<h3>HydraSDR (Work In Progress)</h3>
+
+<pre><code>cd /opt/build
+git clone https://github.com/hydrasdr/hydrasdr-host.git
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libhydrasdr -DINSTALL_UDEV_RULES=OFF ..
+make -j $(nproc) install
+</code></pre>
+
 <h3>SDRplay RSP1</h3>
 
 <pre><code>cd /opt/build
