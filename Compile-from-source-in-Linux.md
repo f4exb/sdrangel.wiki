@@ -205,6 +205,7 @@ make -j $(nproc) install
 
 <pre><code>cd /opt/build
 git clone https://github.com/hydrasdr/hydrasdr-host.git
+cd hydrasdr-host
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libhydrasdr -DINSTALL_UDEV_RULES=OFF ..
 make -j $(nproc) install
