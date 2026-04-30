@@ -71,7 +71,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/cm256cc.git
 cd cm256cc
-git reset --hard 25d6ebcdb4be14d8a5cdb2f4c9c4cd12def1f0c4
+git reset --hard "v1.1.2"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cm256cc ..
 make -j $(nproc) install
@@ -91,9 +91,9 @@ make -j $(nproc) install
 <h3>MBElib</h3>
 
 <pre><code>cd /opt/build
-git clone https://github.com/szechyjs/mbelib.git
+git clone https://github.com/srcejon/mbelib.git
 cd mbelib
-git reset --hard 9a04ed5c78176a9965f3d43f7aa1b1f5330e771f
+git reset --hard 0cf0604433d1409576073d0656926a13287d0de5
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/mbelib ..
 make -j $(nproc) install
