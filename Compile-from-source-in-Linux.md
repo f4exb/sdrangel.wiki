@@ -127,7 +127,7 @@ make -j $(nproc) install
 cd /opt/build
 git clone https://github.com/drowe67/codec2-dev.git codec2
 cd codec2
-git reset --hard "v1.0.3"
+git reset --hard "v1.1.1"
 mkdir build_linux; cd build_linux
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/codec2 ..
 make -j $(nproc) install
