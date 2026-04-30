@@ -71,7 +71,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/cm256cc.git
 cd cm256cc
-git reset --hard 6f4a51802f5f302577d6d270a9fc0cb7a1ee28ef
+git reset --hard 25d6ebcdb4be14d8a5cdb2f4c9c4cd12def1f0c4
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cm256cc ..
 make -j $(nproc) install
