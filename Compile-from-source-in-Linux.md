@@ -42,7 +42,6 @@ qtwebengine5-dev qtbase5-private-dev libqt5gamepad5-dev libqt5svg5-dev</code></p
 Or Qt6:
 
 <pre><code>sudo apt-get update && sudo apt-get -y install \
-sudo apt-get update && sudo apt-get -y install \
 qt6-base-dev qt6-base-private-dev \
 qt6-multimedia-dev qt6-positioning-dev qt6-location-dev qt6-websockets-dev qt6-webengine-dev \
 qt6-serialport-dev qt6-speech-dev qt6-charts-dev qt6-svg-dev qt6-declarative-dev \
