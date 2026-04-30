@@ -42,7 +42,7 @@ qtwebengine5-dev qtbase5-private-dev libqt5gamepad5-dev libqt5svg5-dev</code></p
 Or Qt6:
 
 <pre><code>sudo apt-get update && sudo apt-get -y install \
-qt6-base-dev qt6-base-private-dev \
+qt6-base-dev qt6-base-private-dev qt6-scxml-dev \
 qt6-multimedia-dev qt6-positioning-dev qt6-location-dev qt6-websockets-dev qt6-webengine-dev \
 qt6-serialport-dev qt6-speech-dev qt6-charts-dev qt6-svg-dev qt6-declarative-dev \
 qtchooser qt6-tools-dev qt6-tools-dev-tools libqt6quick6 \
@@ -442,11 +442,11 @@ make -j $(nproc) install
 
 <h3>Build SDRangel</h3>
 
-  - This is for a 24 bit samples build. For 16 bit use <code>-DRX_SAMPLE_24BIT=OFF</code>
-
-Additional options on cmake line for partial compilation:
+Additional cmake options:
   - <code>-DBUILD_SERVER=OFF</code> to compile the GUI variant only
   - <code>-DBUILD_GUI=OFF</code> to compile the server variant only
+  - <code>-DENABLE_QT6=ON</code> to compile for Qt6
+  - <code>-DRX_SAMPLE_24BIT=OFF</code> to compile using 16-bit samples, rather than 24-bit.
 
 Commands are:
 
@@ -485,41 +485,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 make -j $(nproc) install
 </code></pre>
 
-<h4>Build for Qt6</h4>
 
-Since version 7.8.4 the code is compatible with Qt6 but is still experimental. First you have to install Qt6 dependencies:
-
-<pre><code>sudo apt-get update && sudo apt-get -y install \
-    qt6-base-dev \
-    libqt6websockets6-dev \
-    qt6-multimedia-dev \
-    libqt6serialport6-dev \
-    libqt6core5compat6-dev \
-    libqt6multimedia6 \
-    libqt6opengl6-dev \
-    libqt6quick6 \
-    libqt6charts6-dev \
-    qml6-module-qtpositioning \
-    qml6-module-qtquick-window \
-    qml6-module-qtquick-dialogs \
-    qml6-module-qtquick-controls \
-    qml6-module-qtquick-layouts \
-    libqt6serialport6-dev \
-    qt6-declarative-dev \
-    qt6-webengine-dev \
-    qt6-base-private-dev \
-    qt6-webengine-dev-tools \
-    qt6-svg-dev \
-    qt6-location
-</code></pre>
-
-Then you can use the cmake Qt6 preset:
-
-<pre><code>cd /opt/build/sdrangel
-cmake --preset default-qt6
-cd build-qt6
-make -j $(nproc) install
-</code></pre>
 
 <h2>Developer Docs</h2>
 
