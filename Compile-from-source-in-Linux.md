@@ -209,7 +209,7 @@ Specific versions of packages listed are the ones developers have tested, and ar
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyone_host.git libairspy
 cd libairspy
-git reset --hard 37c768ce9997b32e7328eb48972a7fda0a1f8554
+git reset --hard c6721000f19601512e9ba6b0340e5d9ced22a900
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspy ..
 make -j $(nproc) install
