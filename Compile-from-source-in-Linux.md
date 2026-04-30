@@ -272,7 +272,7 @@ You will need firmware 0.29 or above.
 <pre><code>cd /opt/build
 git clone https://github.com/Nuand/bladeRF.git
 cd bladeRF/host
-git reset --hard "2023.02"
+git reset --hard "2024.05"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libbladeRF -DINSTALL_UDEV_RULES=OFF ..
 make -j $(nproc) install
@@ -283,7 +283,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/greatscottgadgets/hackrf.git
 cd hackrf/host
-git reset --hard "v2024.02.1"
+git reset --hard "adc537331c5bc3165f47648043c570063518ef79"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libhackrf -DINSTALL_UDEV_RULES=OFF ..
 make -j $(nproc) install
@@ -294,7 +294,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
 cd LimeSuite
-git reset --hard "v20.01.0"
+git reset --hard 524cd2e548b11084e6f739b2dfe0f958c2e30354
 mkdir builddir; cd builddir
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/LimeSuite ..
 make -j $(nproc) install
@@ -305,7 +305,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyhf
 cd airspyhf
-git reset --hard 1af81c0ca18944b8c9897c3c98dc0a991815b686
+git reset --hard 87cf12a30f3a0f10f313aab8e54999ca69b753af
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libairspyhf ..
 make -j $(nproc) install
@@ -387,7 +387,7 @@ First let's compile the main SoapySDR stuff:
 <pre><code>cd /opt/build
 git clone https://github.com/pothosware/SoapySDR.git
 cd SoapySDR
-git reset --hard "soapy-sdr-0.7.1"
+git reset --hard 1667b4e6301d7ad47b340dcdcd6e9969bf57d843
 mkdir build; cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR ..
 make -j $(nproc) install
@@ -405,7 +405,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/opt/install/SoapySDR  -DRTLSDR_INCLUDE_DIR=/opt/in
 make -j $(nproc) install
 </pre></code>
 
-The support libraries are installed in <code>/opt/install/SoapySDR/lib/SoapySDR/modules0.7</code> (for the 0.7 version). 
+The support libraries are installed in <code>/opt/install/SoapySDR/lib/SoapySDR/modules0.8</code> (for the 0.8 version). 
 
 <h4>HackRF</h4>
 
