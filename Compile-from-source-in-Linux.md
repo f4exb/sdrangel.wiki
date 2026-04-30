@@ -104,7 +104,7 @@ make -j $(nproc) install
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/serialDV.git
 cd serialDV
-git reset --hard "v1.1.4"
+git reset --hard "v1.1.5"
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/serialdv ..
 make -j $(nproc) install
