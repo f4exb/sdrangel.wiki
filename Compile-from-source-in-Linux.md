@@ -54,6 +54,7 @@ qml-module-qtquick-dialogs qml-module-qtquick-controls qml-module-qtquick-contro
 These are dependencies, and are required to build SDRangel properly with all its plugins. Since not all of these are distributed in upstream packages (or don't have the tested version upstream), it is required that these are also build from source.
 
 <h3>APT</h3>
+Required for decoding images transmitted by [NOAA weather](https://en.wikipedia.org/wiki/Automatic_picture_transmission) satellites.
 
 <pre><code># Optionally: sudo apt-get install libsndfile-dev
 cd /opt/build
@@ -78,6 +79,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>LibDAB</h3>
+Required for [Digital Audio Broadcasting (DAB)](https://en.wikipedia.org/wiki/Digital_Audio_Broadcasting), a digital radio standard for broadcasting digital audio radio services in many countries around the world.
 
 <pre><code>cd /opt/build
 git clone https://github.com/srcejon/dab-cmdline
@@ -89,6 +91,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>MBElib</h3>
+Requried to decode [Project 25 ](https://en.wikipedia.org/wiki/Project_25) Land mobile radio system (LMR) systems.
 
 <pre><code>cd /opt/build
 git clone https://github.com/srcejon/mbelib.git
@@ -122,6 +125,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>Codec2/FreeDV</h3>
+Required for decoding [Codec 2](https://en.wikipedia.org/wiki/Codec_2), an open source low bit rate speech codec.
 
 <pre><code>sudo apt-get -y install libspeexdsp-dev libsamplerate0-dev
 cd /opt/build
@@ -134,6 +138,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>SGP4</h3>
+Required for satellite tracking, used for [calculating orbital state vectors of satellites](https://en.wikipedia.org/wiki/Simplified_perturbations_models).
 
 <pre><code>cd /opt/build
 git clone https://github.com/dnwrnr/sgp4.git
@@ -144,6 +149,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>CSPICE</h3>
+Also required for tracking and interacting with NASA "SPICE" (Spacecraft, Planet, Instrument, C-matrix, Events) data, observation geometry information system to assist scientists in planning and interpreting scientific observations from space-based instruments aboard robotic planetary spacecraft.
 
 <pre><code>cd /opt/build
 git clone https://github.com/srcejon/cspice-cmake.git
@@ -155,6 +161,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>LibSigMF</h3>
+Needed to interact with [SigMF](https://en.wikipedia.org/wiki/SigMF) data. SigMF specifies a way to describe sets of recorded digital signal samples with metadata. SigMF can be used to describe general information about a collection of samples, the characteristics of the system that generated the samples, features of signals themselves, and the relationship between different recordings.
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/libsigmf.git
@@ -166,6 +173,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>GGMorse</h3>
+Required to interact with [Morse code](https://en.wikipedia.org/wiki/Morse_code) data.
 
 <pre><code>cd /opt/build
 git clone https://github.com/ggerganov/ggmorse.git
@@ -176,6 +184,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>RNnoise</h3>
+RNNoise is a noise suppression library based on a recurrent neural network.
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/rnnoise
@@ -186,6 +195,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>InmarsatC</h3>
+Required to interact with [Inmarsat C](https://en.wikipedia.org/wiki/Inmarsat-C) systems, a two-way, data-only satellite communication system that operates globally. It is a cornerstone of maritime safety, universally approved for the Global Maritime Distress and Safety System (GMDSS) to transmit critical distress alerts, emails, and safety broadcasts.
 
 <pre><code>cd /opt/build
 git clone https://github.com/srcejon/inmarsatc.git
@@ -205,6 +215,7 @@ For those installations instructions that include something similar to: <code>-D
 Specific versions of packages listed are the ones developers have tested, and are known to work. If you use more up to date versions you are basically on your own.
 
 <h3>Airspy</h3>
+[Airspy](https://airspy.com/) is a line of Popular Software-Defined Radio (SDR) receivers developed to achieve High Performance and Affordability.
 
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyone_host.git libairspy
@@ -216,6 +227,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>HydraSDR (Work In Progress)</h3>
+[HydraSDR RFOne](https://hydrasdr.com/)  is an advanced Software Defined Radio receiver.
 
 <pre><code>cd /opt/build
 git clone https://github.com/hydrasdr/hydrasdr-host.git
@@ -226,6 +238,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>SDRplay RSP1</h3>
+The [RSP1](https://www.sdrplay.com/rsp1/) is a powerful wideband full featured SDR.
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/libmirisdr-4.git
@@ -244,6 +257,7 @@ sudo ./install_lib.sh
 </code></pre>
 
 <h3>RTL-SDR</h3>
+[RTL-SDR](](https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/) is a low cost USB dongle that can be used as a computer based radio scanner for receiving live radio signals in your area.
 
 <pre><code>cd /opt/build
 git clone https://github.com/osmocom/rtl-sdr.git librtlsdr
@@ -255,6 +269,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>Pluto SDR</h3>
+The easy to use [ADALM-PLUTO](https://www.analog.com/plutosdr) active learning module (PlutoSDR) helps introduce electrical engineering students to the fundamentals of software-defined radio (SDR), radio frequency (RF), and wireless communications.
 
 <pre><code>cd /opt/build
 git clone https://github.com/analogdevicesinc/libiio.git
@@ -268,6 +283,7 @@ make -j $(nproc) install
 You will need firmware 0.29 or above.
 
 <h3>BladeRF all versions</h3>
+[bladeRF](https://www.nuand.com/) is a Software Defined Radio (SDR) platform designed to enable a community of hobbyists, and professionals to explore and experiment with the multidisciplinary facets of RF communication.
 
 <pre><code>cd /opt/build
 git clone https://github.com/Nuand/bladeRF.git
@@ -279,6 +295,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>HackRF</h3>
+[HackRF](https://greatscottgadgets.com/hackrf/) is open source hardware for software-defined radio.
 
 <pre><code>cd /opt/build
 git clone https://github.com/greatscottgadgets/hackrf.git
@@ -290,6 +307,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>LimeSDR</h3>
+[LimeSDR](https://limemicro.com/boards/limesdr/) is a low cost, open source, software defined radio (SDR) platform that can be used to support just about any type of wireless communication standard.
 
 <pre><code>cd /opt/build
 git clone https://github.com/myriadrf/LimeSuite.git
@@ -301,6 +319,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>AirspyHF</h3>
+[Airspy HF](https://airspy.com/airspy-hf-plus/) is a paradigm shift in HF radio design.
 
 <pre><code>cd /opt/build
 git clone https://github.com/airspy/airspyhf
@@ -312,6 +331,7 @@ make -j $(nproc) install
 </code></pre>
 
 <h3>Perseus</h3>
+[Perseus](https://microtelecom.it/en) is a VLF-LF-MF-HF receiver based on an exceptional direct sampling digital architecture. 
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/libperseus-sdr.git
@@ -325,6 +345,7 @@ make install
 </code></pre>
 
 <h3>USRP</h3>
+[USRP](https://www.ettus.com/products/) (Universal Software Radio Peripheral) is a line of software-defined radios (SDRs) created by Ettus Research (a National Instruments company) (a Emerson company). 
 
 Warning: this is quite heavy. Compile it only if you plan to use a USRP (UHD) device.
 
@@ -354,6 +375,7 @@ sudo udevadm trigger
 </code></pre>
 
 <h3>XTRX</h3>
+[XTRX](https://xtrx.io/) is the smallest, easily embeddable software-defined radio (SDR). It is both affordable and high-performance.
 
 Warning: XTRX is not supported on Raspberry Pi
 
