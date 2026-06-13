@@ -22,8 +22,11 @@ This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF
 
 This plugin is used to get the I/Q data from the receiver (Rx) side of a BladeRF 2.0 micro (second generation) device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/bladerf2input/readme.md)
 
-## FunCube Dongle (FCD) Pro input plugin
+## FobosSDR
 
+This plugin gets its samples from a [Fobos SDR device](https://rigexpert.com/products/software-defined-radio-sdr/). Check the plugin description [here](https://github.com/f4exb/sdrangel/tree/master/plugins/samplesource/fobos)
+
+## FunCube Dongle (FCD) Pro input plugin
 
 This plugin is used to get the I/Q data from a FCD Pro device. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/samplesource/fcdpro/readme.md)
 
