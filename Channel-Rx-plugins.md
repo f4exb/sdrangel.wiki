@@ -168,3 +168,7 @@ This is different from the Daemon sink which purpose is to send the full baseban
 
 This plugin can be used to demodulate VOR (VHF omnidirectional range) navaids (navigation aids). VORs are radio naviation aids in the VHF 108 - 117.975MHz band commonly used for aircraft navigation. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodvor/readme.md)
 
+## WDSP receiver
+
+AM/FM/SSB demodulator based on WDSP library. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/wdsprx/readme.md)
+
