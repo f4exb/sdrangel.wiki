@@ -37,7 +37,7 @@ The archive contains a self extracting installer *sdrangel-&lt;version&gt;-win64
 The binary is built in a **Ubuntu 22.04** based Docker image using gcc and thus applies in this context. This does not apply to any other Linux distributions including other releases of Ubuntu.
 
 The archive is a tar gzipped archive *sdrangel-&lt;run&gt;-master.tar.gz* of a *sdrangel-&lt;run&gt;-master* directory where the following files can be found:
-  - *sdrangel_&lt;version&gt;-amd64.deb* is a Debian package that can be installed with *sudo apt-get install ./sdrangel_&lt;version&gt;-amd64.deb* command. Occasionnally after this command you may have to force the installation of dependencies with the *sudo apt-get -f install* command.
+  - *sdrangel_&lt;version&gt;-amd64.deb* is a Debian package that can be installed with *sudo apt-get install ./sdrangel_&lt;version&gt;-amd64.deb* command. Occasionally after this command you may have to force the installation of dependencies with the *sudo apt-get -f install* command.
   - *sdrangel_&lt;version&gt;-amd64.changes* is a formatted text file with the changelog and other pieces of information related to the release. You may find a MD5 checksum of the files contained in the release.
   - *sdrangel_&lt;version&gt;-amd64.buildinfo* is a list of all dependencies and environment variables used during the build
   - *sdrangel_&lt;version&gt;-amd64.build* is the complete log of the build
