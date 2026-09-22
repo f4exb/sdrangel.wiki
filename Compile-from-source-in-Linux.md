@@ -559,3 +559,18 @@ These docs will end up in your build directory, and can be viewed with your favo
 For the GUI variant in a terminal do <code>/opt/install/sdrangel/bin/sdrangel</code>
 
 For the server variant the best is to use Docker particularly in the `armv8` architecture. It is also possible to use supervisor see the Wiki pages "SDRangel server with supervisor...".
+
+<h3>GNOME Integration</h3>
+
+If you install SDRangel in to /opt/install/sdrangel as described above, if you want the correct icon on Gnome desktops, do:
+
+    mkdir -p "$HOME/.local/share/applications"
+    desktop-file-install \
+      --dir="$HOME/.local/share/applications" \
+      --set-key=Exec \
+      --set-value=/opt/install/sdrangel/bin/sdrangel \
+      /opt/install/sdrangel/share/applications/sdrangel.desktop
+    install -Dm644 \
+      /opt/install/sdrangel/share/icons/hicolor/scalable/apps/sdrangel_icon.svg \
+      "$HOME/.local/share/icons/hicolor/scalable/apps/sdrangel_icon.svg"
+    update-desktop-database "$HOME/.local/share/applications"
