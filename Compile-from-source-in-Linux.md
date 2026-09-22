@@ -574,3 +574,5 @@ If you install SDRangel in to /opt/install/sdrangel as described above, if you w
       /opt/install/sdrangel/share/icons/hicolor/scalable/apps/sdrangel_icon.svg \
       "$HOME/.local/share/icons/hicolor/scalable/apps/sdrangel_icon.svg"
     update-desktop-database "$HOME/.local/share/applications"
+
+This isn't needed if you install to /usr/local
