@@ -22,6 +22,11 @@ The AIS feature displays a table containing the most recent information about ve
 
 The APRS plugin displays APRS (Automatic Packet Reporting System) packets. APRS packets can be received over RF via one or more [Packet Demodulator source channels](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpacket/readme.md) or from the Internet via an APRS-IS IGate. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/aprs/readme.md)
 
+## Denoiser Feature plugin
+
+The denoiser feature plugin can be used to remove noise demodulated audio, or apply VST3 effects, such as EQs.
+The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/denoiser/readme.md)
+
 ## Frequency Display plugin
 
 The Frequency Display plugin displays a selected channel's centre frequency and/or power in a font that can be scaled as large as necessary to see the text from a distance. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/freqdisplay/readme.md)
