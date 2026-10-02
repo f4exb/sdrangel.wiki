@@ -175,3 +175,6 @@ This plugin can be used to demodulate VOR (VHF omnidirectional range) navaids (n
 
 AM/FM/SSB demodulator based on WDSP library. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/wdsprx/readme.md)
 
+## WEFAX receiver
+
+WEFAX (Weather Fax) demodulator. The user interface description and more details can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/wefax/readme.md)
