@@ -126,7 +126,7 @@ This plugin can be used to calculate the noise figure (NF) of a receiver (SDR as
 This plugin can be used to demodulate packet radio (APRS/AX.25) data packets. Received packets can be sent to the APRS Feature for decoding and display. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpacket/readme.md)
 
 ## Pager plugin
-This plugin can be used to demodulate POCSAG pager messages. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpager/readme.md)
+This plugin can be used to demodulate POCSAG and FLEX pager messages. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpager/readme.md)
 
 ## PSK31 demodulator plugin
 This plugin can be used to demodulate PSK31 messages. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodpsk31/readme.md)
