@@ -26,7 +26,7 @@ As a general prerequisite you should have the following packages installed:
 
 <pre><code>sudo apt-get update && sudo apt-get -y install \
 git cmake g++ pkg-config autoconf automake libtool libfftw3-dev libusb-1.0-0-dev libusb-dev libhidapi-dev libopengl-dev \
-libfaad-dev libflac-dev zlib1g-dev libboost-all-dev libasound2-dev pulseaudio libopencv-dev libxml2-dev bison flex \
+libfaad-dev libflac-dev libfdk-aac-dev zlib1g-dev libboost-all-dev libasound2-dev pulseaudio libopencv-dev libxml2-dev bison flex \
 ffmpeg libavcodec-dev libavformat-dev libavfilter-dev libopus-dev doxygen graphviz libunwind-dev</code></pre>
 
 And either Qt5:
