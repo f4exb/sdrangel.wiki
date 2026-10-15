@@ -79,19 +79,6 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cm256cc ..
 make -j $(nproc) install
 </code></pre>
 
-<h3>LibDAB</h3>
-
-Required for [Digital Audio Broadcasting (DAB)](https://en.wikipedia.org/wiki/Digital_Audio_Broadcasting), a digital radio standard for broadcasting digital audio radio services in many countries around the world.
-
-<pre><code>cd /opt/build
-git clone https://github.com/srcejon/dab-cmdline
-cd dab-cmdline/library
-git checkout msvc
-mkdir build; cd build
-cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libdab ..
-make -j $(nproc) install
-</code></pre>
-
 <h3>MBElib</h3>
 
 Requried to decode [Project 25 ](https://en.wikipedia.org/wiki/Project_25) Land mobile radio system (LMR) systems.
