@@ -64,6 +64,10 @@ This plugin is used to listen to digital voice transmissions. At present it cove
 
 More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demoddsd/readme.md)
 
+## DVB demod plugin
+
+Terrestrial (DVB-T, DVB-T2) and satellite (DVB-S, DVB-S2) TV demodulator, with EPG and HbbTV. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/dvb/readme.md)
+
 ## File sink plugin
 
 This plugin can be used to record channel I/Q data. Its functionality replaces the former I/Q recording from each device user interface. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/filesink/readme.md)
