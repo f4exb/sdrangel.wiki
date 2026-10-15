@@ -66,11 +66,11 @@ More information and user interface description can be found [here](https://gith
 
 ## DRM demod plugin
 
-Digital Radio Mondiale (DRM) demodulator. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/drm/readme.md)
+Digital Radio Mondiale (DRM) demodulator. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demoddrm/readme.md)
 
 ## DVB demod plugin
 
-Terrestrial (DVB-T, DVB-T2) and satellite (DVB-S, DVB-S2) TV demodulator, with EPG and HbbTV. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/dvb/readme.md)
+Terrestrial (DVB-T, DVB-T2) and satellite (DVB-S, DVB-S2) TV demodulator, with EPG and HbbTV. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demoddvb/readme.md)
 
 ## File sink plugin
 
