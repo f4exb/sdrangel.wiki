@@ -203,6 +203,18 @@ cmake -DCMAKE_INSTALL_PREFIX=/opt/install/inmarsatc ..
 make -j $(nproc) install
 </code></pre>
 
+<h3>FDK AAC</h3>
+
+For xHE-AAC audio in DRM demodulator. Note trying to use libfdk-aac2 package will crash.
+
+<pre><code>cd /opt/build
+git clone --branch v2.0.3 https://github.com/mstorsjo/fdk-aac.git
+cd fdk-aac
+mkdir build; cd build
+cmake --DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DCMAKE_INSTALL_PREFIX=/opt/install/fdk-aac
+make -j $(nproc) install
+</code></pre>
+
 <h2>Hardware dependencies</h2>
 
 You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the directories that correspond to your hardware. 
@@ -513,6 +525,7 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DGGMORSE_DIR=/opt/install/ggmorse \
 -DRNNOISE_DIR=/opt/install/rnnoise \
 -DINMARSATC_DIR=/opt/install/inmarsatc \
+-DFDKAAC_DIR=/opt/install/fdk-aac \
 -DCMAKE_INSTALL_PREFIX=/opt/install/sdrangel ..
 make -j $(nproc) install
 </code></pre>
