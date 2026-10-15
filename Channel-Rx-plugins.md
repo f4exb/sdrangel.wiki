@@ -72,6 +72,10 @@ Digital Radio Mondiale (DRM) demodulator. The user interface is described [here]
 
 Terrestrial (DVB-T, DVB-T2) and satellite (DVB-S, DVB-S2) TV demodulator, with EPG and HbbTV. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demoddvb/readme.md)
 
+## DJI DroneID demodulator plugin
+
+This plugin demodulates DJI DroneID signals and can plot DJI drones on the map. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/demoddroneie/readme.md)
+
 ## File sink plugin
 
 This plugin can be used to record channel I/Q data. Its functionality replaces the former I/Q recording from each device user interface. The user interface is described [here](https://github.com/f4exb/sdrangel/tree/master/plugins/channelrx/filesink/readme.md)
