@@ -89,6 +89,10 @@ This plugin can be used to scan a range of frequencies looking for a transmissio
 This plugin can be used to generate a heat map based on RF channel power.
 More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/heatmap/readme.md)
 
+## IEEE 802.15.4 demodulator plugin
+
+This plugin can be used to demodulate 802.15.4 frames, used by networking protocols such as ZigBee, Thread, 6LoWPAN, WirelessHART. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demod802.15.4/readme.md)
+
 ## ILS demodulator plugin
 
 This plugin can be used to demodulate ILS (Instrument Landing System) signals used by aircraft to fly precision approaches and auto-lands. More information and user interface description can be found [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodils/readme.md)
