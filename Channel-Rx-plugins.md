@@ -140,6 +140,10 @@ This plugin can be used to demodulate RS41 radiosonde signals from weather ballo
 ## RTTY demodulator plugin
 This plugin can be used to demodulate Radioteletype. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodrtty/readme.md)
 
+## SELCAL demod plugin
+
+This plugin decodes aviation SELCAL (selective calling) transmissions from HF USB and VHF AM signals. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodselcal/readme.md)
+
 ## SSB demod plugin
 
 This plugin is used to listen to SSB (possibly DSB) or CW stations such as Amateur Radio. The user interface is described [here](https://github.com/f4exb/sdrangel/blob/master/plugins/channelrx/demodssb/readme.md)
