@@ -215,6 +215,19 @@ cmake --DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DCMAKE_POSITION_INDEP
 make -j $(nproc) install
 </code></pre>
 
+<h3>libacars</h3>
+
+Required for ACARS demodulator.
+
+<pre><code>cd /opt/build
+git clone https://github.com/szpajder/libacars
+cd libacars
+git switch v2.2.1
+mkdir build; cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/install/libacars ..
+make -j $(nproc) install
+</code></pre>
+
 <h2>Hardware dependencies</h2>
 
 You can choose to compile only the plugins corresponding to your hardware. In the final step to build SDRangel specify only the directories that correspond to your hardware. 
