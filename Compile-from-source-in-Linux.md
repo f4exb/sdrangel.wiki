@@ -47,7 +47,8 @@ qt6-multimedia-dev qt6-positioning-dev qt6-location-dev qt6-websockets-dev qt6-w
 qt6-serialport-dev qt6-speech-dev qt6-charts-dev qt6-svg-dev qt6-declarative-dev \
 qtchooser qt6-tools-dev qt6-tools-dev-tools libqt6quick6 qt6-location-plugins \
 qml-module-qtlocation qml-module-qtpositioning qml-module-qtquick-window2 \
-qml-module-qtquick-dialogs qml-module-qtquick-controls qml-module-qtquick-controls2 qml-module-qtquick-layouts</code></pre>
+qml-module-qtquick-dialogs qml-module-qtquick-controls qml-module-qtquick-controls2 qml-module-qtquick-layouts \
+qml6-module-qtquick-effects</code></pre>
 
 <h2>Non-hardware dependencies</h2>
 
