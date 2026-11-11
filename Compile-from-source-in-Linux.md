@@ -110,6 +110,7 @@ make -j $(nproc) install
 
 For Angel61 voice encoding and decoding.
 
+<pre><code>cd /opt/build
 git clone https://github.com/srcejon/vocoscodec.git
 cd vocoscodec
 git checkout v1
