@@ -191,6 +191,8 @@ cmake -DCMAKE_INSTALL_PREFIX=/opt/install/rnnoise -DRNN_ENABLE_X86_RTCD=ON ..
 make -j $(nproc) install
 </code></pre>
 
+Don't use `-DRNN_ENABLE_X86_RTCD=ON` on arm.
+
 <h3>InmarsatC</h3>
 
 Required to interact with [Inmarsat C](https://en.wikipedia.org/wiki/Inmarsat-C) systems, a two-way, data-only satellite communication system that operates globally. It is a cornerstone of maritime safety, universally approved for the Global Maritime Distress and Safety System (GMDSS) to transmit critical distress alerts, emails, and safety broadcasts.
