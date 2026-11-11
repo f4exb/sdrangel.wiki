@@ -80,7 +80,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/cm256cc ..
 make -j $(nproc) install
 </code></pre>
 
-<h3>MBElib</h3>
+<h3>MBElib (Before v8.2)</h3>
 
 Requried to decode [Project 25 ](https://en.wikipedia.org/wiki/Project_25) Land mobile radio system (LMR) systems.
 
@@ -90,6 +90,31 @@ cd mbelib
 git reset --hard 0cf0604433d1409576073d0656926a13287d0de5
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/mbelib ..
+make -j $(nproc) install
+</code></pre>
+
+<h3>mbevocoder (After v8.2)</h3>
+
+For s/w AMBE & IMBE voice encoding and decoding.
+
+<pre><code>cd /opt/build
+git clone https://github.com/srcejon/mbevocoder.git
+cd mbevocoder
+git checkout v3.0.0
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/mbevocoder ..
+make -j $(nproc) install
+</code></pre>
+
+<h3>vocoscodec</h3>
+
+For Angel61 voice encoding and decoding.
+
+git clone https://github.com/srcejon/vocoscodec.git
+cd vocoscodec
+git checkout v1
+mkdir build; cd build
+cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/vocoscodec ..
 make -j $(nproc) install
 </code></pre>
 
@@ -533,6 +558,8 @@ cmake -Wno-dev -DDEBUG_OUTPUT=ON -DRX_SAMPLE_24BIT=ON \
 -DDSDCC_DIR=/opt/install/dsdcc \
 -DSERIALDV_DIR=/opt/install/serialdv \
 -DMBE_DIR=/opt/install/mbelib \
+-DMBEVOCODER_DIR=/opt/install/mbevocoder \
+-DVOCOSCODEC_DIR=/opt/install/vocoscodec \
 -DCODEC2_DIR=/opt/install/codec2 \
 -DSGP4_DIR=/opt/install/sgp4 \
 -DCSPICE_DIR=/opt/install/cspice \
