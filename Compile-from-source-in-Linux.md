@@ -130,7 +130,7 @@ cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/serialdv ..
 make -j $(nproc) install
 </code></pre>
 
-<h3>DSDcc</h3>
+<h3>DSDcc (Before 8.2)</h3>
 
 <pre><code>cd /opt/build
 git clone https://github.com/f4exb/dsdcc.git
