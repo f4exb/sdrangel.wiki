@@ -295,8 +295,8 @@ make -j $(nproc) install
 The [RSP1](https://www.sdrplay.com/rsp1/) is a powerful wideband full featured SDR.
 
 <pre><code>cd /opt/build
-git clone https://github.com/f4exb/libmirisdr-4.git
-cd libmirisdr-4
+git clone https://github.com/BertoldVdb/libmirisdr-6
+cd libmirisdr-6
 mkdir build; cd build
 cmake -Wno-dev -DCMAKE_INSTALL_PREFIX=/opt/install/libmirisdr ..
 make -j $(nproc) install
